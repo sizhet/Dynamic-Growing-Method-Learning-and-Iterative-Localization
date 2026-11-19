@@ -1,0 +1,36 @@
+{
+  "title": "DGML-IFL: Dynamic and Growing Method Learning through Iterative Falsification and Localization",
+  "description": "<p>DGML-IFL is a specification-first research program investigating whether residual-driven iterative falsification and localization, consequential-question selection, and preservation of method-discovery Calling Paths can improve future method selection and cross-task transfer.</p><p>The v0.1.0 research release documents a proposed RIFL loop, Method Episodes and Growing Method Graphs, LLM–SI implicit–explicit interfaces, recursive method learning, Collective Relay, and a proposed Residual Intelligence Service Layer (RISL). It includes research papers, specifications, three experimental case designs (PRD/ERD engineering meetings, pattern-counting method discovery, and investment-model iterative falsification), extensions, figures, and evidence-governance documents.</p><p><strong>Research status:</strong> conceptual architecture, specifications, and falsifiable experimental protocols; no claim of empirically validated implementation, superior predictive performance, or successful cross-task transfer is made. The release follows Spec-First, Conformance Before Runtime, and Explicit Leftover principles.</p>",
+  "creators": [
+    {
+      "name": "Tan, Sizhe"
+    },
+    {
+      "name": "GPT-Obot"
+    }
+  ],
+  "version": "0.1.0",
+  "publication_date": "2026-11-19",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "structural intelligence",
+    "method learning",
+    "dynamic method growth",
+    "iterative falsification",
+    "residual localization",
+    "RIFL",
+    "calling path memory",
+    "method episodes",
+    "growing method graphs",
+    "autonomous questioning",
+    "LLM-SI bridge",
+    "collective relay",
+    "RISL",
+    "reproducible research"
+  ],
+  "notes": "Initial specification-first research release. Authors: Sizhe Tan & GPT-Obot. No DOI has been assigned or claimed in this metadata. Verify the final GitHub release tag and archive metadata before DOI publication."
+}
