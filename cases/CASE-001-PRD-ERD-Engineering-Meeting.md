@@ -115,11 +115,11 @@ status: "proposed; not verified"
 
 A minimal state is:
 
-\[
+$$
 X_t=(P_t,S_t,M_t,E_t,H_t,B_t)
-\]
+$$
 
-where \(P\) is problem/scope, \(S\) decision state, \(M\) active method configuration, \(E\) evidence registry, \(H\) event history, and \(B\) remaining question/time budget. A conforming round follows:
+where $P$ is problem/scope, $S$ decision state, $M$ active method configuration, $E$ evidence registry, $H$ event history, and $B$ remaining question/time budget. A conforming round follows:
 
 1. **Observe:** Read current scope, accepted decisions, open residuals, and evidence.
 2. **Localize:** Select the highest-value unresolved residual within scope.
@@ -136,11 +136,11 @@ where \(P\) is problem/scope, \(S\) decision state, \(M\) active method configur
 
 A simple **heuristic**, not a calibrated probability model, is:
 
-\[
+$$
 Q(q)=\frac{I(q)\,U(q)\,T(q)}{C(q)+\epsilon}-\lambda D(q)
-\]
+$$
 
-where \(I\) is expected decision impact, \(U\) uncertainty, \(T\) testability, \(C\) investigation cost, \(D\) duplication/irrelevance penalty, and \(\epsilon>0\). Each quantity may be rated on a documented ordinal scale; ordinal scores must not be interpreted as precise expected utilities. If questions have different safety or business criticality, mandatory checks may override this ranking. Candidate questions and scores should be logged, including rejected alternatives.
+where $I$ is expected decision impact, $U$ uncertainty, $T$ testability, $C$ investigation cost, $D$ duplication/irrelevance penalty, and $\epsilon>0$. Each quantity may be rated on a documented ordinal scale; ordinal scores must not be interpreted as precise expected utilities. If questions have different safety or business criticality, mandatory checks may override this ranking. Candidate questions and scores should be logged, including rejected alternatives.
 
 ### 5.2 Evidence-state discipline
 

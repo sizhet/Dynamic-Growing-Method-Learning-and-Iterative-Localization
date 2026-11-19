@@ -297,20 +297,20 @@ Each transition has a precondition, a responsible actor, and an audit record. `V
 
 For round `t`, let `S_t` be the scoped state, `R_t` candidate residuals, `Q_t` the selected discriminator, `E_t` externally assessed evidence, and `D_t` the authorized decision:
 
-\[
-R_t = \operatorname{Detect}(S_t, \pi_t), \quad
-Q_t = \operatorname{Select}(R_t, B_t, \pi_t)
-\]
+$$
+R_t = \mathrm{Detect}(S_t, \pi_t), \quad
+Q_t = \mathrm{Select}(R_t, B_t, \pi_t)
+$$
 
-\[
-E_t = \operatorname{Verify}(Q_t, \mathcal{V}_t), \quad
-D_t = \operatorname{Authorize}(S_t, E_t, \pi_t)
-\]
+$$
+E_t = \mathrm{Verify}(Q_t, \mathcal{V}_t), \quad
+D_t = \mathrm{Authorize}(S_t, E_t, \pi_t)
+$$
 
-\[
-S_{t+1} = \operatorname{Apply}(S_t, D_t), \quad
-M_{t+1} = \operatorname{Record}(M_t, S_t, Q_t, E_t, D_t)
-\]
+$$
+S_{t+1} = \mathrm{Apply}(S_t, D_t), \quad
+M_{t+1} = \mathrm{Record}(M_t, S_t, Q_t, E_t, D_t)
+$$
 
 Here `B_t` is a budget, `π_t` a versioned control policy, `V_t` a domain verifier, and `M_t` episode memory. `Apply` may be the identity operation when no change is justified. The equations are a conceptual contract, not a claim of optimality.
 
@@ -324,10 +324,10 @@ Stop when: budget is exhausted; no testable candidate exceeds a declared priorit
 
 A possible priority function is:
 
-\[
+$$
 P(q) = w_I I(q) + w_D D(q) + w_T T(q) + w_R R(q)
        - w_C C(q) - w_F F(q)
-\]
+$$
 
 where `I` is expected decision impact, `D` discriminative power, `T` testability, `R` relevance to unresolved residuals, `C` cost, and `F` expected false-alarm or disruption risk. Each term must have a domain-specific definition and calibration; no universal weights are assumed.
 

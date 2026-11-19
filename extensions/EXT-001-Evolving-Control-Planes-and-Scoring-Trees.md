@@ -66,30 +66,30 @@ A tree is useful because the provenance of a decision can be inspected. A tree i
 
 Let the task state be
 
-\[
+$$
 X_t=(P_t,S_t,G_t,C_t,E_t,R_t,H_t,B_t),
-\]
+$$
 
-where \(P\) is the problem definition, \(S\) the working state, \(G\) goals, \(C\) constraints, \(E\) evidence, \(R\) residuals, \(H\) path history, and \(B\) remaining budget. Let \(\pi_{\theta,v}\) be the versioned control policy with parameters and structure \(\theta\), and let \(m_t\) be a Method Unit.
+where $P$ is the problem definition, $S$ the working state, $G$ goals, $C$ constraints, $E$ evidence, $R$ residuals, $H$ path history, and $B$ remaining budget. Let $\pi_{\theta,v}$ be the versioned control policy with parameters and structure $\theta$, and let $m_t$ be a Method Unit.
 
 The ordinary loop is
 
-\[
+$$
 (m_t,a_t)=\pi_{\theta,v}(X_t),\qquad X_{t+1}=T(X_t,m_t,a_t,e_{t+1}).
-\]
+$$
 
 The proposed *outer* evolution loop is
 
-\[
-\theta' = \operatorname{ProposeMutation}(\theta,\mathcal{D}_{\mathrm{episodes}}),
-\]
+$$
+\theta' = \mathrm{ProposeMutation}(\theta,\mathcal{D}_{\mathrm{episodes}}),
+$$
 
-\[
+$$
 \theta_{v+1}=\begin{cases}
 \theta' & \text{if independent validation and governance gates pass},\\
 \theta_v & \text{otherwise.}
 \end{cases}
-\]
+$$
 
 The outer loop is deliberately slower and more constrained than the inner execution loop.
 
@@ -205,11 +205,11 @@ The eligibility gate is not just another soft weight. If an action is unauthoriz
 
 For eligible actions, an illustrative scoring rule is
 
-\[
+$$
 Q(a\mid X)=\frac{\widehat{\Delta V}(a\mid X)\,\widehat{p}_{\mathrm{valid}}(a\mid X)}{\epsilon+\widehat{C}(a\mid X)}-\lambda\widehat{R}(a\mid X),
-\]
+$$
 
-where \(\widehat{\Delta V}\) is estimated decision value, \(\widehat{p}_{\mathrm{valid}}\) is the estimated probability that the proposed test yields usable evidence, \(\widehat{C}\) is investigation cost, and \(\widehat{R}\) is downside risk. These estimates are uncertain and should be calibrated or stress-tested; they are not established probabilities merely because an LLM supplied numbers.
+where $\widehat{\Delta V}$ is estimated decision value, $\widehat{p}_{\mathrm{valid}}$ is the estimated probability that the proposed test yields usable evidence, $\widehat{C}$ is investigation cost, and $\widehat{R}$ is downside risk. These estimates are uncertain and should be calibrated or stress-tested; they are not established probabilities merely because an LLM supplied numbers.
 
 ### 5.1 Why a tree rather than a single score?
 
@@ -350,12 +350,12 @@ A rejected candidate records a failure boundary: the evidence that seemed to jus
 
 An evolving Scoring Tree can grow indefinitely unless growth has a price. Each new leaf, branch, and aggregation rule increases estimation burden, validation cost, and interpretability risk. The system should therefore impose explicit complexity budgets:
 
-\[
+$$
 J(\pi)=\widehat{V}_{\mathrm{holdout}}(\pi)
--\lambda_1\operatorname{Complexity}(\pi)
--\lambda_2\operatorname{Cost}(\pi)
--\lambda_3\operatorname{Risk}(\pi).
-\]
+-\lambda_1\mathrm{Complexity}(\pi)
+-\lambda_2\mathrm{Cost}(\pi)
+-\lambda_3\mathrm{Risk}(\pi).
+$$
 
 The expression is a proposed design objective, not a calibrated universal formula. It illustrates that a more complex policy should be accepted only when its independently measured value justifies the added complexity and risk.
 

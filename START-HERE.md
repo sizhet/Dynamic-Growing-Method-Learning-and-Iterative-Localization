@@ -96,12 +96,12 @@ Define task, scope, decision authority, evidence rules, budget
 
 A simple question-selection heuristic is:
 
-\[
+$$
 Q^* = \arg\max_{q \in Q_{\mathrm{admissible}}}
-\left[\operatorname{ExpectedDecisionValue}(q)
-- \lambda\operatorname{Cost}(q)
-- \mu\operatorname{Risk}(q)\right].
-\]
+\left[\mathrm{ExpectedDecisionValue}(q)
+- \lambda\mathrm{Cost}(q)
+- \mu\mathrm{Risk}(q)\right].
+$$
 
 This is a **design heuristic**, not a measured or universally optimal scoring function. A first implementation can use a transparent rubric instead of estimating expected values precisely. The selected question should be *discriminating*: plausible answers should lead to meaningfully different decisions or model updates.
 

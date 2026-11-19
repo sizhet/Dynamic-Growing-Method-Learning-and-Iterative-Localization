@@ -79,25 +79,25 @@ The Method Graph may contain cycles or contingent re-entry edges, but **the exec
 
 Let the current session be
 
-\[
+$$
 X_t=(P_t,S_t,G_t,C_t,E_t,H_t,B_t),
-\]
+$$
 
 where:
 
-- \(P_t\): problem definition, goals, and constraints;
-- \(S_t\): current problem state;
-- \(G_t\): active typed Method Graph;
-- \(C_t\): versioned Control Plane and scoring policy;
-- \(E_t\): evidence ledger with provenance and verification status;
-- \(H_t\): append-only execution and decision history;
-- \(B_t\): remaining time, computation, risk, and intervention budgets.
+- $P_t$: problem definition, goals, and constraints;
+- $S_t$: current problem state;
+- $G_t$: active typed Method Graph;
+- $C_t$: versioned Control Plane and scoring policy;
+- $E_t$: evidence ledger with provenance and verification status;
+- $H_t$: append-only execution and decision history;
+- $B_t$: remaining time, computation, risk, and intervention budgets.
 
-A candidate graph edit \(\delta_t\) is proposed under the current residual \(R_t\):
+A candidate graph edit $\delta_t$ is proposed under the current residual $R_t$:
 
-\[
-(G_{t+1},S_{t+1})=\operatorname{Apply}(G_t,S_t,\delta_t)
-\]
+$$
+(G_{t+1},S_{t+1})=\mathrm{Apply}(G_t,S_t,\delta_t)
+$$
 
 only if eligibility checks, resource constraints, and applicable verification gates are satisfied. *Proposing* an edit and *promoting* an edit are separate events. In a high-risk setting, promotion can require human approval.
 
@@ -157,17 +157,17 @@ This is a *servo* only insofar as the feedback actually affects later action sel
 
 ### 5.1 Illustrative selection criterion
 
-For candidate action \(a\), a heuristic utility may be written as:
+For candidate action $a$, a heuristic utility may be written as:
 
-\[
+$$
 U(a\mid X_t)=w_1\,\widehat{\Delta V}(a)
 +w_2\,\widehat{IG}(a)
 -w_3\,\widehat{Cost}(a)
 -w_4\,\widehat{Risk}(a)
 -w_5\,\widehat{Complexity}(a).
-\]
+$$
 
-Here \(\widehat{\Delta V}\) is estimated downstream decision improvement, \(\widehat{IG}\) is expected information gain, and the remaining terms penalize resource use, safety risk, and structural expansion. The estimates are *uncertain predictions*, not measured gains. Their weights and meanings must be declared before evaluation and must not be altered opportunistically to declare success.
+Here $\widehat{\Delta V}$ is estimated downstream decision improvement, $\widehat{IG}$ is expected information gain, and the remaining terms penalize resource use, safety risk, and structural expansion. The estimates are *uncertain predictions*, not measured gains. Their weights and meanings must be declared before evaluation and must not be altered opportunistically to declare success.
 
 For tasks where information gain cannot be quantified, ordinal scoring with explicit evidence and uncertainty intervals is preferable to fabricated numerical precision.
 

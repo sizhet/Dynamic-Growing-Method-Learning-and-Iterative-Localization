@@ -185,11 +185,11 @@ A credible C-013 test must compare the same underlying model with (1) ordinary p
 
 ### 8.2 CASE-002 — Patterns Counting method discovery
 
-The mathematical distinction is critical. Suppose a finite deck has remaining rank counts \(n_1,\ldots,n_k\), total \(N=\sum_i n_i\), and is sampled uniformly without replacement. Then
+The mathematical distinction is critical. Suppose a finite deck has remaining rank counts $n_1,\ldots,n_k$, total $N=\sum_i n_i$, and is sampled uniformly without replacement. Then
 
-\[
+$$
 P(X_{t+1}=i\mid n_1,\ldots,n_k,\text{observed order})=\frac{n_i}{N}.
-\]
+$$
 
 Under these assumptions, the **order of already observed cards** provides no additional information about the next card once exact remaining composition is known. A coarser running-count statistic may discard useful composition information, and richer patterns may recover some of that lost information. Patterns can also matter under explicitly non-exchangeable dealing/shuffling processes, but those assumptions must be tested rather than inferred from anecdotal sequences.
 

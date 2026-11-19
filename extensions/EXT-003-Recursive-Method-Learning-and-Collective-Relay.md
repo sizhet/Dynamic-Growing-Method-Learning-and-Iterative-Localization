@@ -152,21 +152,21 @@ The useful learning artifact is not “always use one-to-many payment relationsh
 
 Let a unit at level `k` maintain:
 
-\[
+$$
 X_t^{(k)} = (P_t^{(k)}, S_t^{(k)}, M_t^{(k)}, E_t^{(k)}, H_t^{(k)}, B_t^{(k)})
-\]
+$$
 
 where `P` is the problem representation, `S` the working state, `M` the active method configuration, `E` the evidence ledger, `H` the episode history, and `B` the remaining resource and recursion budget. A child call is a typed transformation:
 
-\[
+$$
 D_{k \to k-1}: (X_t^{(k)}, r, b) \mapsto (X_0^{(k-1)}, C)
-\]
+$$
 
 where `r` is a scoped residual, `b` is an allocated budget, and `C` is the child contract. The child's result is integrated by a parent-controlled operator:
 
-\[
+$$
 X_{t+1}^{(k)} = I_k(X_t^{(k)}, Y^{(k-1)}, V_k)
-\]
+$$
 
 where `Y` is the child result and `V_k` is the parent-side validation outcome. The notation is a conceptual specification, not a claim that every problem admits a differentiable or optimal integration operator.
 
@@ -437,9 +437,9 @@ A recursive system that solves more tasks with more calls has not necessarily le
 
 A conceptual net-benefit measure is:
 
-\[
+$$
 \Delta U = U(\text{held-out performance}) - \lambda C(\text{resources}) - \mu R(\text{invalid transfer})
-\]
+$$
 
 where the evaluation protocol defines utility, cost, risk, and coefficients in advance. This is a design aid, not a universal scoring law.
 

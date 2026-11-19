@@ -97,17 +97,17 @@ A conventional search process chooses among candidates in a fixed space. RIFL ma
 
 Let the current working state be
 
-\[
+$$
 X_t=(P_t,S_t,M_t,E_t,H_t,C_t),
-\]
+$$
 
-where \(P\) is the problem formulation, \(S\) the task state, \(M\) the active method structure, \(E\) the evidence ledger, \(H\) the event history, and \(C\) the control policy and budget. A question action \(q_t\), followed by an observed or verified result \(o_t\), may induce
+where $P$ is the problem formulation, $S$ the task state, $M$ the active method structure, $E$ the evidence ledger, $H$ the event history, and $C$ the control policy and budget. A question action $q_t$, followed by an observed or verified result $o_t$, may induce
 
-\[
+$$
 (X_t,q_t,o_t)\longrightarrow (X_{t+1},\Delta L_t),
-\]
+$$
 
-where \(\Delta L_t\) is a traceable localization change. The change can be `NARROW`, `BROADEN`, `BRANCH`, `REFRAME`, `ROLLBACK`, `CONFIRM`, `DEFER`, or `STOP`.
+where $\Delta L_t$ is a traceable localization change. The change can be `NARROW`, `BROADEN`, `BRANCH`, `REFRAME`, `ROLLBACK`, `CONFIRM`, `DEFER`, or `STOP`.
 
 A question is not useful merely because it produces an answer. Its value depends on whether it produces credible evidence, changes a consequential decision, reduces uncertainty, reveals an overlooked branch, or establishes that further inquiry is not worthwhile.
 
@@ -140,14 +140,14 @@ The loop must not silently transform an LLM-generated answer into a verified obs
 
 A practical question policy should optimize **expected decision value**, not eloquence or raw question count. A conceptual utility model is
 
-\[
+$$
 U(q\mid X_t)=\mathbb{E}[\Delta V_{\mathrm{validated}}\mid q,X_t]
 -\lambda_c\,\mathrm{Cost}(q)
 -\lambda_r\,\mathrm{Risk}(q)
 -\lambda_d\,\mathrm{Duplication}(q).
-\]
+$$
 
-Here \(\Delta V_{\mathrm{validated}}\) represents the expected value of evidence-backed improvement in the decision or subsequent method selection. It is not assumed to be directly observable or accurately estimated by an LLM. The coefficients are explicit policy parameters, not universal constants.
+Here $\Delta V_{\mathrm{validated}}$ represents the expected value of evidence-backed improvement in the decision or subsequent method selection. It is not assumed to be directly observable or accurately estimated by an LLM. The coefficients are explicit policy parameters, not universal constants.
 
 ### 6.1 Lightweight scoring approximation
 

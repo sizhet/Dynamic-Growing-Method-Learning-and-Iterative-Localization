@@ -66,9 +66,9 @@ A candidate question should be evaluated on *decision sensitivity*, discriminati
 
 A minimal scoring hypothesis is:
 
-\[
+$$
 U(q \mid s) = \mathbb{E}[\Delta V_{\mathrm{decision}} \mid q,s] - \lambda C(q) - \mu R_{\mathrm{evidence}}(q),
-\]
+$$
 
 where all terms must be operationalized before testing; the formula is a research scaffold, not a validated universal scoring law.
 

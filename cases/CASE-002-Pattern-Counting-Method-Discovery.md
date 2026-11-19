@@ -69,9 +69,9 @@ This version does not attempt to optimize casino play, establish a profitable ga
 
 Let the observable history at time `t` be `h_t = (o_1, ..., o_t)`. A count-based baseline may be written:
 
-\[
+$$
 C_t = \sum_{i=1}^{t} w(o_i),
-\]
+$$
 
 where `w` maps an observed card category to a scalar weight. A richer candidate is `R_t = (C_t, P_1(h_t), ..., P_k(h_t))`, where each `P_j` is a preregistered pattern feature.
 
@@ -79,9 +79,9 @@ The relevant question is **not** whether `R_t` contains more bits. It is whether
 
 For a target `Y` and a specified environment distribution, a representation `R` is predictively sufficient relative to the full admissible observation `H` if:
 
-\[
+$$
 P(Y\mid H)=P(Y\mid R(H))
-\]
+$$
 
 for the states under consideration. A decision-sufficiency claim is weaker: even if probabilities differ, the optimal action may be unchanged. Therefore the test must name its target: **prediction accuracy, log loss, calibration, action choice, or expected decision utility**. A successful discrimination on one target does not automatically imply an advantage on another.
 
@@ -122,10 +122,10 @@ The central learning opportunity is the **sequence of questions and discriminati
 
 A minimal iteration has the form:
 
-\[
+$$
 (P_t,S_t,M_t,E_t,H_t) \xrightarrow{\text{question + test}}
 (P_{t+1},S_{t+1},M_{t+1},E_{t+1},H_{t+1}).
-\]
+$$
 
 Here `P` is the current research question/scope; `S` is the active environment and representation state; `M` is the selected method or feature-search policy; `E` is verified evidence; `H` is the immutable episode history.
 
@@ -145,10 +145,10 @@ The “one question” rule is a **presentation and decision policy**, not a pro
 
 A practical priority heuristic can rank candidates by expected decision impact, uncertainty, discriminating power, testability, and cost. For example:
 
-\[
-\operatorname{Priority}(q) \propto
-\frac{\widehat{\operatorname{Impact}}(q)\,\widehat{\operatorname{Discrimination}}(q)\,\widehat{\operatorname{Feasibility}}(q)}{\widehat{\operatorname{Cost}}(q)+\epsilon}.
-\]
+$$
+\mathrm{Priority}(q) \propto
+\frac{\widehat{\mathrm{Impact}}(q)\,\widehat{\mathrm{Discrimination}}(q)\,\widehat{\mathrm{Feasibility}}(q)}{\widehat{\mathrm{Cost}}(q)+\epsilon}.
+$$
 
 The estimates are **heuristics**, not calibrated probabilities. They should be evaluated against realized information gain, decision change, and total investigation cost. Questions that only repeat resolved objections should receive low priority.
 

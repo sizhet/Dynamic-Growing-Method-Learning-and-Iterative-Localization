@@ -132,15 +132,15 @@ Each iteration must produce an **observable state transition** or an explicit `N
 
 Let
 
-\[
+$$
 X_t=(P_t,S_t,M_t,E_t,H_t,B_t),
-\]
+$$
 
 where `P` is problem definition, `S` current research state, `M` model/method structure, `E` evidence registry, `H` append-only history, and `B` remaining budget. The transition is
 
-\[
+$$
 X_{t+1}=T(X_t,a_t,e_t),
-\]
+$$
 
 with `a_t` a selected question/test/revision action and `e_t` its observed evidence. An action can change `P` as well as `M`: discovering a flawed target definition is a valid re-localization outcome.
 
@@ -152,11 +152,11 @@ Each candidate question should contain: `question_id`, `residual_id`, `hypothesi
 
 A useful heuristic is
 
-\[
-\operatorname{Priority}(q)\approx
+$$
+\mathrm{Priority}(q)\approx
 \frac{\mathbb E[\text{validated decision-relevant information gain}\mid q]}
-{\operatorname{cost}(q)+\epsilon}.
-\]
+{\mathrm{cost}(q)+\epsilon}.
+$$
 
 The numerator is a *forecast* that must be calibrated against subsequent observations. It is not an LLM-certified fact. A simpler ordinal rubric may be preferable in the first prototype: impact (0–3), uncertainty (0–3), testability (0–3), and cost (1–3). The rubric must be frozen before comparing systems and assessed for inter-rater agreement.
 
@@ -317,9 +317,9 @@ If a portfolio decision mapping is included in the simulation, report **net-of-c
 
 For a pre-registered metric `L` where lower is better, compare the paired held-out loss difference across independent tasks:
 
-\[
+$$
 \Delta_{A5,A3}=\mathbb E[L(A3)-L(A5)].
-\]
+$$
 
 A positive estimated difference favors validated method memory, but its uncertainty, multiple comparisons, cost, and task heterogeneity must be reported. For a research claim of method learning, the improvement should reproduce on tasks not used to construct or select the patterns.
 
