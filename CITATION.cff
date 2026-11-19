@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: >-
+  If you use this research repository, please cite the versioned research
+  artifact described below. The DOI has not yet been assigned; update this
+  file after the archived release receives its verified DOI.
+title: 'DGML-IFL: Dynamic and Growing Method Learning through Iterative Falsification and Localization'
+type: software
+abstract: >-
+  DGML-IFL is a specification-first research program investigating whether
+  residual-driven iterative falsification and localization, critical-question
+  selection, and preservation of method-discovery Calling Paths can improve
+  future method selection and cross-task transfer. It proposes explicit
+  Method Episodes, Growing Method Graphs, validation contracts, and
+  Collective Relay mechanisms. Version 0.1.0 documents hypotheses,
+  architectures, experimental designs, and governance protocols; it does
+  not claim an empirically validated implementation.
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+  - name: GPT-Obot
+version: 0.1.0
+date-released: '2026-11-19'
+license: Apache-2.0
+keywords:
+  - structural intelligence
+  - method learning
+  - iterative falsification
+  - residual localization
+  - calling path memory
+  - method episodes
+  - autonomous questioning
+  - collective relay
+  - reproducible research
+identifiers: []
