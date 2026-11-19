@@ -39,31 +39,31 @@ A useful metaphor is **ingredients → prescriptions → pharmacy → prescribin
 
 ### 2.1 Problem, state, evidence, and residual
 
-Let a problem instance at step \(t\) be represented by
+Let a problem instance at step $t$ be represented by
 
-\[
+$$
 X_t=(P_t,S_t,G_t,C_t,E_t,R_t,B_t),
-\]
+$$
 
 where:
 
-- \(P_t\): problem representation, including current scope and decomposition;
-- \(S_t\): operational state and intermediate artifacts;
-- \(G_t\): objectives and decision criteria;
-- \(C_t\): constraints, permissions, and safety boundaries;
-- \(E_t\): evidence with provenance, timestamp, and verification status;
-- \(R_t\): residuals—unexplained errors, unmet requirements, contradictions, or important unknowns;
-- \(B_t\): remaining time, compute, tool, and human-attention budget.
+- $P_t$: problem representation, including current scope and decomposition;
+- $S_t$: operational state and intermediate artifacts;
+- $G_t$: objectives and decision criteria;
+- $C_t$: constraints, permissions, and safety boundaries;
+- $E_t$: evidence with provenance, timestamp, and verification status;
+- $R_t$: residuals—unexplained errors, unmet requirements, contradictions, or important unknowns;
+- $B_t$: remaining time, compute, tool, and human-attention budget.
 
-The problem representation may itself change. This matters: sometimes the next useful action is not to improve an answer to \(P_t\), but to discover that \(P_t\) was formulated incorrectly.
+The problem representation may itself change. This matters: sometimes the next useful action is not to improve an answer to $P_t$, but to discover that $P_t$ was formulated incorrectly.
 
 ### 2.2 Method Unit
 
 A **Method Unit** is a conditionally applicable, versioned operation or policy:
 
-\[
+$$
 \mu=(id,version,preconditions,I,O,policy,feedback,cost,limits,evidenceRule).
-\]
+$$
 
 It specifies applicability, input/output schemas, action policy, feedback interpretation, expected cost, stopping conditions, and evidence requirements. Examples include:
 
@@ -131,9 +131,9 @@ Composition is valid only if the outputs, preconditions, evidence semantics, and
 
 The system should record composition as a first-class object:
 
-\[
+$$
 \kappa=(\mu_1,\ldots,\mu_k,bindings,guards,termination,version).
-\]
+$$
 
 `bindings` specify data flow; `guards` specify when transitions are permitted; `termination` specifies when the composition should stop. Composition may be sequential, conditional, parallel, or hierarchical, but the first implementation should favor simple sequential/conditional patterns.
 
@@ -141,13 +141,13 @@ The system should record composition as a first-class object:
 
 ### 3.4 Iterative — learn from feedback, not repetition alone
 
-An iteration is meaningful when observations update the next decision. Let \(a_t\) be a chosen method action and \(o_{t+1}\) its observed result:
+An iteration is meaningful when observations update the next decision. Let $a_t$ be a chosen method action and $o_{t+1}$ its observed result:
 
-\[
+$$
 (X_{t+1},H_{t+1})=U(X_t,H_t,a_t,o_{t+1}),
-\]
+$$
 
-where \(H_t\) is the append-only path history and \(U\) is a constrained update rule.
+where $H_t$ is the append-only path history and $U$ is a constrained update rule.
 
 A productive iteration should answer:
 
@@ -191,16 +191,16 @@ Separating these loops reduces the risk that a system improves its own score mer
 
 A candidate next action is selected by a policy:
 
-\[
+$$
 a_t=\pi(X_t,\mathcal{M}_t,\mathcal{K}_t),
-\]
+$$
 
-where \(\mathcal{M}_t\) is the current method library/graph and \(\mathcal{K}_t\) is validated method memory. Execution produces an observation, which is validated and used to update the state and path log. A separate learning process may propose changes:
+where $\mathcal{M}_t$ is the current method library/graph and $\mathcal{K}_t$ is validated method memory. Execution produces an observation, which is validated and used to update the state and path log. A separate learning process may propose changes:
 
-\[
+$$
 (\mathcal{M}_{t+1},\pi_{t+1})
-=\operatorname{PromoteIfValidated}(\mathcal{M}_t,\pi_t,\Delta_t).
-\]
+=\mathrm{PromoteIfValidated}(\mathcal{M}_t,\pi_t,\Delta_t).
+$$
 
 `PromoteIfValidated` is intentionally not an automatic acceptance function: proposed changes may be rejected, rolled back, or held for more testing.
 
@@ -259,9 +259,9 @@ For statistical hypotheses, update uncertainty or confidence rather than forcing
 
 A candidate question may be prioritized by estimated decision impact, uncertainty reduction, testability, and cost. For example, a heuristic is:
 
-\[
+$$
 Q(a)=\frac{\widehat{\Delta V}_{\mathrm{validated}}(a)}{\widehat{C}(a)+\varepsilon},
-\]
+$$
 
 where estimates must be calibrated against actual outcomes. The controller should learn whether a question exposed a decisive missing requirement, avoided a costly false path, or merely produced another attractive explanation.
 
@@ -314,10 +314,10 @@ That is a **candidate pattern**. To claim method learning, test whether retrievi
 
 A method system may contain sub-method systems, much like cells, organs, and larger coordinated structures. The same abstract interface can recur at multiple scales:
 
-\[
-\operatorname{MethodSystem}(State,Goal,Evidence,Policy,Budget)
+$$
+\mathrm{MethodSystem}(State,Goal,Evidence,Policy,Budget)
 \rightarrow (Result,Trace,Residual).
-\]
+$$
 
 At a local scale, a sub-method asks one discriminating question. At a higher scale, a controller chooses whether to continue questioning, run a simulation, or change the research objective. At a collective scale, validated patterns may be shared among agents or research groups.
 

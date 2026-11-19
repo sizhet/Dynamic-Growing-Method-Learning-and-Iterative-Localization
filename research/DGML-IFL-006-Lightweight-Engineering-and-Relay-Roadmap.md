@@ -239,10 +239,10 @@ This is a *default*, not an absolute rule. Multiple parallel tests may be justif
 
 A practical ranking function may combine expected decision impact, unresolved uncertainty, testability, and estimated cost:
 
-\[
-\operatorname{Priority}(q) =
+$$
+\mathrm{Priority}(q) =
 \frac{\widehat{I}(q)\,\widehat{U}(q)\,\widehat{T}(q)}{\epsilon+\widehat{C}(q)}
-\]
+$$
 
 where all estimates are provisional, domain-calibrated scores, not automatically probabilities. This multiplicative form is one baseline; experiments should compare it with additive, rule-based, random, and human-selected policies. Record when the predicted priority failed to correlate with measured decision improvement.
 

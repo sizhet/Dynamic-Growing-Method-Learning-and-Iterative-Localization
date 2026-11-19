@@ -68,9 +68,9 @@ Methods may be chained or combined, for example localization → counterexample 
 
 Feedback changes the current problem state, the method policy, or both. A useful generalized transition is:
 
-\[
+$$
 (P_t,S_t,M_t,E_t,H_t)\longrightarrow(P_{t+1},S_{t+1},M_{t+1},E_{t+1},H_{t+1})
-\]
+$$
 
 where **P** is the problem representation, **S** the working state, **M** the active method structure, **E** the evidence state, and **H** the recorded history.
 

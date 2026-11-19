@@ -40,15 +40,15 @@ The first kernel does **not** require parameter updates to the LLM, unrestricted
 
 Let the working state at iteration *t* be:
 
-\[
+$$
 X_t = (P_t, S_t, M_t, E_t, H_t)
-\]
+$$
 
-where **P** is the scoped problem definition, **S** the decision state, **M** the available method configuration/registry, **E** the evidence ledger, and **H** the immutable event history. The controller chooses a method operation \(a_t\), observes an outcome \(o_t\), and proposes a transition:
+where **P** is the scoped problem definition, **S** the decision state, **M** the available method configuration/registry, **E** the evidence ledger, and **H** the immutable event history. The controller chooses a method operation $a_t$, observes an outcome $o_t$, and proposes a transition:
 
-\[
+$$
 (X_t, a_t, o_t) \rightarrow X_{t+1}
-\]
+$$
 
 The transition is committed only after contract checks and, when required, human authorization. Changes to the problem scope or decision target are explicit versioned events, never silent prompt drift.
 
@@ -208,11 +208,11 @@ A Method Unit is eligible only if its input contract matches, its applicability 
 
 A simple experimental heuristic is:
 
-\[
-\operatorname{priority}(q)=\frac{\widehat{I}(q)\,\widehat{U}(q)\,\widehat{T}(q)}{\epsilon+\widehat{C}(q)}
-\]
+$$
+\mathrm{priority}(q)=\frac{\widehat{I}(q)\,\widehat{U}(q)\,\widehat{T}(q)}{\epsilon+\widehat{C}(q)}
+$$
 
-where \(\widehat{I}\) is estimated decision impact, \(\widehat{U}\) unresolved uncertainty, \(\widehat{T}\) testability, and \(\widehat{C}\) investigation cost. These are provisional scores, **not calibrated probabilities**. Record the component estimates and policy version. Compare against simpler additive, random, and human-selected baselines; do not hard-code the multiplicative formula as scientific truth.
+where $\widehat{I}$ is estimated decision impact, $\widehat{U}$ unresolved uncertainty, $\widehat{T}$ testability, and $\widehat{C}$ investigation cost. These are provisional scores, **not calibrated probabilities**. Record the component estimates and policy version. Compare against simpler additive, random, and human-selected baselines; do not hard-code the multiplicative formula as scientific truth.
 
 ### 5.3 Composition rules
 

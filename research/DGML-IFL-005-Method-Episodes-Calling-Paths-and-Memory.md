@@ -57,9 +57,9 @@ The following objects are related but must not be conflated.
 
 A **Method Unit** defines a bounded operation and its contract:
 
-\[
+$$
 U=(\mathrm{id},\mathrm{preconditions},\mathrm{input},\mathrm{operation},\mathrm{output},\mathrm{cost},\mathrm{evidence\_requirements}).
-\]
+$$
 
 Examples include `localize_residual`, `generate_hypotheses`, `propose_discriminating_test`, `validate_counterexample`, `score_next_question`, `branch`, `rollback`, and `summarize_episode`. A Method Unit can be deterministic software, an LLM prompt contract, a human review step, or an external measurement. Its outputs must carry provenance and uncertainty appropriate to their source.
 
@@ -67,19 +67,19 @@ Examples include `localize_residual`, `generate_hypotheses`, `propose_discrimina
 
 A **Method Graph** is a versioned representation of possible units, dependencies, transitions, branch conditions, and composition constraints:
 
-\[
+$$
 G^M_v=(V^M_v,E^M_v,\Gamma_v),
-\]
+$$
 
-where \(\Gamma_v\) contains compatibility and governance rules. The graph describes *what could be done*, not what actually happened. It may be a DAG for a particular workflow, but a reusable method graph may include loops, guarded recursion, and revisitable units. Graph versioning is necessary because a later method definition must not silently rewrite the meaning of an earlier trace.
+where $\Gamma_v$ contains compatibility and governance rules. The graph describes *what could be done*, not what actually happened. It may be a DAG for a particular workflow, but a reusable method graph may include loops, guarded recursion, and revisitable units. Graph versioning is necessary because a later method definition must not silently rewrite the meaning of an earlier trace.
 
 ### 2.3 Calling Path: what actually happened
 
 A **Calling Path** is an ordered, causally linked sequence of executed decisions and operations:
 
-\[
+$$
 \pi=(e_0,e_1,\ldots,e_n), \quad e_i\rightarrow e_{i+1},
-\]
+$$
 
 where each event records its parent, graph version, state reference, operation, and result. The representation must allow branches and joins. A linear path is a convenient view of one traversal; the complete exploration history may be a **provenance DAG** containing rejected alternatives, concurrent tests, and rollback links.
 
@@ -89,24 +89,24 @@ The path should capture *observable* decisions and actions. It must not be prese
 
 A **Method Episode** adds the problem context, evidence, evaluation, cost, and outcome required to interpret the calling path:
 
-\[
+$$
 \mathcal{E}=(P,S,G,C,\pi,\mathcal{A},\mathcal{V},R,\Delta,K,O,\rho),
-\]
+$$
 
 where:
 
-- \(P\): problem definition and scope;
-- \(S\): relevant initial and intermediate states;
-- \(G\): goal and success criteria;
-- \(C\): constraints, including time and resource budgets;
-- \(\pi\): observed calling path;
-- \(\mathcal{A}\): alternatives considered, rejected, or deferred;
-- \(\mathcal{V}\): evidence items and validation status;
-- \(R\): residuals, including unresolved residuals;
-- \(\Delta\): state, hypothesis, localization, or method changes;
-- \(K\): resource and investigation costs;
-- \(O\): outcome and measured consequences;
-- \(\rho\): provenance, version, and reproducibility references.
+- $P$: problem definition and scope;
+- $S$: relevant initial and intermediate states;
+- $G$: goal and success criteria;
+- $C$: constraints, including time and resource budgets;
+- $\pi$: observed calling path;
+- $\mathcal{A}$: alternatives considered, rejected, or deferred;
+- $\mathcal{V}$: evidence items and validation status;
+- $R$: residuals, including unresolved residuals;
+- $\Delta$: state, hypothesis, localization, or method changes;
+- $K$: resource and investigation costs;
+- $O$: outcome and measured consequences;
+- $\rho$: provenance, version, and reproducibility references.
 
 An episode is a record of a **situated attempt**. A failed or inconclusive episode can be valuable if its failure conditions and evidence are faithfully recorded.
 
@@ -114,9 +114,9 @@ An episode is a record of a **situated attempt**. A failed or inconclusive episo
 
 A **Method Pattern** abstracts from one or more episodes:
 
-\[
+$$
 \mathcal{P}=(\mathrm{context},\mathrm{trigger},\mathrm{decision\_rule},\mathrm{expected\_effect},\mathrm{boundary},\mathrm{evidence},\mathrm{version}).
-\]
+$$
 
 For example:
 
@@ -154,13 +154,13 @@ We do **not** require recording hidden chain-of-thought or speculative internal 
 
 ### 3.1 Decision state
 
-A compact state at time \(t\) is:
+A compact state at time $t$ is:
 
-\[
+$$
 X_t=(P_t,S_t,M_t,R_t,E_t,H_t,B_t),
-\]
+$$
 
-where \(P\) is problem representation, \(S\) task state, \(M\) active method graph and policy, \(R\) residual set, \(E\) evidence, \(H\) recorded history, and \(B\) remaining budget. The state is a conceptual contract, not a mandate to store all content in every event. Events may refer to immutable snapshots by identifier or content hash.
+where $P$ is problem representation, $S$ task state, $M$ active method graph and policy, $R$ residual set, $E$ evidence, $H$ recorded history, and $B$ remaining budget. The state is a conceptual contract, not a mandate to store all content in every event. Events may refer to immutable snapshots by identifier or content hash.
 
 ### 3.2 Branching and rejected alternatives
 
@@ -284,9 +284,9 @@ This example is a **schema illustration**, not an actual observed experiment. UR
 
 RIFL is a practical source of method episodes because its transitions are naturally observable:
 
-\[
+$$
 R_t \rightarrow H_t \rightarrow Q_t/T_t \rightarrow E_{t+1} \rightarrow \Delta(P,S,M,R) \rightarrow R_{t+1}.
-\]
+$$
 
 A single iteration can record:
 
@@ -338,11 +338,11 @@ Pattern extraction is a **hypothesis-generation step**, not an automatic certifi
 
 ### 7.1 Candidate extraction
 
-Given episodes \(\mathcal{E}_1,\ldots,\mathcal{E}_n\), an extractor proposes a compact policy:
+Given episodes $\mathcal{E}_1,\ldots,\mathcal{E}_n$, an extractor proposes a compact policy:
 
-\[
-\widehat{\mathcal{P}} = \operatorname{Abstract}(\mathcal{E}_{1:n}),
-\]
+$$
+\widehat{\mathcal{P}} = \mathrm{Abstract}(\mathcal{E}_{1:n}),
+$$
 
 with explicit trigger conditions, recommended actions, expected effect, failure boundaries, and evidence references. Extraction may be performed by an LLM, deterministic rules, or human review. Its provenance must be recorded.
 
@@ -409,15 +409,15 @@ A memory is useful only if the system can decide **when not to reuse it**. Simil
 
 A candidate relevance score may combine:
 
-\[
-\operatorname{Rel}(\mathcal{P},X)=
- w_1\operatorname{ScopeMatch}+
- w_2\operatorname{ResidualMatch}+
- w_3\operatorname{ConstraintMatch}+
- w_4\operatorname{EvidenceQuality}-
- w_5\operatorname{BoundaryRisk}-
- w_6\operatorname{UseCost}.
-\]
+$$
+\mathrm{Rel}(\mathcal{P},X)=
+ w_1\mathrm{ScopeMatch}+
+ w_2\mathrm{ResidualMatch}+
+ w_3\mathrm{ConstraintMatch}+
+ w_4\mathrm{EvidenceQuality}-
+ w_5\mathrm{BoundaryRisk}-
+ w_6\mathrm{UseCost}.
+$$
 
 The weights and component scores are placeholders to be calibrated, not validated universal constants. Hard incompatibilities—such as missing required evidence or prohibited actions—should be handled as gates rather than merely soft penalties.
 
@@ -459,9 +459,9 @@ These channels should be reported separately before any scalar aggregation.
 
 The strongest practical test of a learned method pattern is a matched comparison:
 
-\[
+$$
 \Delta U = U(\text{new task with eligible pattern})-U(\text{same task under baseline policy}).
-\]
+$$
 
 In stochastic systems, estimate the difference over repeated trials or randomized tasks; do not interpret one observed difference as causal proof. Match LLM model, prompt budget, tools, data access, and human assistance. Predefine the evaluation metric and holdout split.
 

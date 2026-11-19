@@ -125,19 +125,19 @@ Task / Scope / Constraints / Evidence
 
 For a lightweight implementation, let
 
-\[
+$$
 X_t=(P_t,S_t,G_t,C_t,E_t,R_t,M_t,H_t,B_t),
-\]
+$$
 
-where \(P\) is the problem representation; \(S\) is current working state; \(G\) is the goal; \(C\) is constraints; \(E\) is the evidence ledger; \(R\) is the residual set; \(M\) is the active method graph; \(H\) is calling-path history; and \(B\) is the remaining budget. The state is intentionally a **design abstraction**, not a claim that every variable must be explicitly modeled in a first prototype.
+where $P$ is the problem representation; $S$ is current working state; $G$ is the goal; $C$ is constraints; $E$ is the evidence ledger; $R$ is the residual set; $M$ is the active method graph; $H$ is calling-path history; and $B$ is the remaining budget. The state is intentionally a **design abstraction**, not a claim that every variable must be explicitly modeled in a first prototype.
 
-A candidate action \(a_t\) might be `ask`, `test`, `branch`, `revise`, `retrieve`, `stop`, or `escalate`. Its outcome updates both problem state and, when justified, the method-selection policy:
+A candidate action $a_t$ might be `ask`, `test`, `branch`, `revise`, `retrieve`, `stop`, or `escalate`. Its outcome updates both problem state and, when justified, the method-selection policy:
 
-\[
-(X_{t+1},\,\Delta\pi_t)=\operatorname{EvaluateAndUpdate}(X_t,a_t,o_t).
-\]
+$$
+(X_{t+1},\,\Delta\pi_t)=\mathrm{EvaluateAndUpdate}(X_t,a_t,o_t).
+$$
 
-A nonzero \(\Delta\pi_t\) should be **evidence-gated**: one plausible answer is not sufficient to promote a new policy.
+A nonzero $\Delta\pi_t$ should be **evidence-gated**: one plausible answer is not sufficient to promote a new policy.
 
 ## 5. RIFL as the First Engineering Interface
 
@@ -164,10 +164,10 @@ This is a **default interaction discipline**, not an absolute restriction: some 
 
 A candidate question should be evaluated for its expected **decision-relevant information gain** and cost. A provisional heuristic is:
 
-\[
-\operatorname{Priority}(q) \approx
-\frac{\operatorname{Impact}(q)\,\operatorname{Uncertainty}(q)\,\operatorname{Testability}(q)}{\operatorname{Cost}(q)+\epsilon}.
-\]
+$$
+\mathrm{Priority}(q) \approx
+\frac{\mathrm{Impact}(q)\,\mathrm{Uncertainty}(q)\,\mathrm{Testability}(q)}{\mathrm{Cost}(q)+\epsilon}.
+$$
 
 This is not a calibrated probability or a validated universal score. A first prototype can use ordinal judgments with explicit rationales, then compare those judgments to observed outcomes. High-impact questions with low testability may be routed to a human or marked unresolved rather than discarded.
 
@@ -204,9 +204,9 @@ RIFL becomes **method learning** only when experience changes subsequent method 
 
 The learning target is a policy over **next method actions**, not simply a collection of correct answers:
 
-\[
+$$
 \pi(a\mid P,S,E,R,H,B) \longrightarrow \text{selection of the next bounded investigation action}.
-\]
+$$
 
 A candidate pattern should record:
 

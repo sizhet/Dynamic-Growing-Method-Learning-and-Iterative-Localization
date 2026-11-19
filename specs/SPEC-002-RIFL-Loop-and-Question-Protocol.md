@@ -46,9 +46,9 @@ No guarantee of global optimization; no unrestricted self-modifying policies; no
 
 SPEC-001 defines the minimal Method Learning Kernel and the working state:
 
-\[
+$$
 X_t=(P_t,S_t,M_t,E_t,H_t)
-\]
+$$
 
 Here, **P** denotes the scoped problem, **S** the decision state, **M** the method registry/configuration, **E** the evidence ledger, and **H** immutable event history. SPEC-002 specializes the controller's **RIFL operation**. It does not replace the kernel's authorization, evidence, state-versioning, or episode contracts. SPEC-003 will specify durable episode serialization and promotion tests; where that document is not yet available, this specification defines only the minimal event envelope needed for interoperability.
 
@@ -233,9 +233,9 @@ The system SHOULD encourage **diverse** candidate mechanisms rather than many pa
 
 The first implementation MAY use a simple transparent heuristic, not a purportedly calibrated probability model. A candidate's priority can be represented as:
 
-\[
+$$
 U(q)=\frac{I(q)\,U_c(q)\,T(q)\,D(q)}{C(q)+\epsilon}-\lambda R(q)-\mu G(q)
-\]
+$$
 
 where `I` is expected decision impact, `U_c` unresolved uncertainty, `T` testability, `D` discrimination among plausible decisions, `C` estimated cost, `R` repetition penalty, `G` scope-drift or governance penalty, and `epsilon` prevents division by zero. These quantities are **heuristic scores** until empirically calibrated. Their product is not automatically an expected-value estimate.
 

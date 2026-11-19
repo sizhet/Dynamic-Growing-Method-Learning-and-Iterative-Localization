@@ -78,29 +78,29 @@ This is a *default discipline*, not a rule against parallel experiments when par
 
 ### 3.1 State representation
 
-Let the state at iteration \(t\) be
+Let the state at iteration $t$ be
 
-\[
+$$
 X_t=(P_t,S_t,M_t,R_t,E_t,H_t,B_t),
-\]
+$$
 
 where:
 
-- \(P_t\): problem statement, goals, and explicit scope;
-- \(S_t\): known operational or domain state;
-- \(M_t\): current model, solution candidate, or method graph;
-- \(R_t\): residual register and uncertainty map;
-- \(E_t\): evidence ledger, provenance, and confidence;
-- \(H_t\): question/calling-path history and method episodes;
-- \(B_t\): remaining budget for time, tests, compute, and human attention.
+- $P_t$: problem statement, goals, and explicit scope;
+- $S_t$: known operational or domain state;
+- $M_t$: current model, solution candidate, or method graph;
+- $R_t$: residual register and uncertainty map;
+- $E_t$: evidence ledger, provenance, and confidence;
+- $H_t$: question/calling-path history and method episodes;
+- $B_t$: remaining budget for time, tests, compute, and human attention.
 
-A controller selects an investigation action \(a_t\), receives an observation \(o_t\), and updates:
+A controller selects an investigation action $a_t$, receives an observation $o_t$, and updates:
 
-\[
-(X_{t+1},o_t)=\operatorname{RIFLStep}(X_t,a_t).
-\]
+$$
+(X_{t+1},o_t)=\mathrm{RIFLStep}(X_t,a_t).
+$$
 
-The action can ask a question, request a measurement, run a simulation, test an assertion, branch a hypothesis, revise a model, or stop. Neither \(P_t\) nor \(M_t\) must remain fixed. An informative counterexample may change both.
+The action can ask a question, request a measurement, run a simulation, test an assertion, branch a hypothesis, revise a model, or stop. Neither $P_t$ nor $M_t$ must remain fixed. An informative counterexample may change both.
 
 ### 3.2 Minimal operational algorithm
 
@@ -132,15 +132,15 @@ The algorithm is a conceptual specification. A reproducible implementation must 
 
 A large number of plausible objections is not an asset unless questions are ranked. A useful *heuristic*, not a calibrated formula, is:
 
-\[
+$$
 U(q\mid X_t) \approx
 \frac{\mathbb{E}[\Delta V_{\mathrm{decision}}\mid q,X_t]
 \;\times\;\Pr(\text{answer can be validated}\mid q,X_t)}
-{\operatorname{Cost}(q)+\varepsilon}
--\operatorname{Risk}(q).
-\]
+{\mathrm{Cost}(q)+\varepsilon}
+-\mathrm{Risk}(q).
+$$
 
-Here \(\Delta V_{\mathrm{decision}}\) means the expected improvement in decision quality, *not* the rhetorical strength of the objection. Cost includes attention, delay, tool calls, testing expense, and downstream rework. Risk includes false rejection, biased tests, confidentiality exposure, and overfitting. This utility is generally unknown and must be approximated or learned from episodes.
+Here $\Delta V_{\mathrm{decision}}$ means the expected improvement in decision quality, *not* the rhetorical strength of the objection. Cost includes attention, delay, tool calls, testing expense, and downstream rework. Risk includes false rejection, biased tests, confidentiality exposure, and overfitting. This utility is generally unknown and must be approximated or learned from episodes.
 
 Useful ranking dimensions are:
 
@@ -158,9 +158,9 @@ The highest-value question is often not the most technically complex. A simple q
 
 ### 5.1 Logical and empirical challenges differ
 
-For a universal claim “all cases in domain \(D\) satisfy property \(A\),” a single authentic \(x\in D\) with \(\neg A(x)\) is decisive against that formulation. The scope and observation must both be checked.
+For a universal claim “all cases in domain $D$ satisfy property $A$,” a single authentic $x\in D$ with $\neg A(x)$ is decisive against that formulation. The scope and observation must both be checked.
 
-For a forecast such as “strategy \(S\) has positive expected risk-adjusted return,” one losing trade does not falsify the claim. Proper evidence requires a defined outcome metric, sampling protocol, confidence intervals or uncertainty estimates, realistic costs, and independent evaluation.
+For a forecast such as “strategy $S$ has positive expected risk-adjusted return,” one losing trade does not falsify the claim. Proper evidence requires a defined outcome metric, sampling protocol, confidence intervals or uncertainty estimates, realistic costs, and independent evaluation.
 
 ### 5.2 Verification ladder
 
@@ -187,7 +187,7 @@ RIFL supports at least four transitions:
 | **Expand** | Missing variables or constraints discovered | Add market expectations to a valuation model |
 | **Reframe** | Evaluation target or problem formulation is defective | Replace “explain past returns” with “predict unseen risk-adjusted returns” |
 
-Thus the process is not monotonically shrinking search. It may temporarily enlarge the hypothesis space to avoid premature closure. This is consistent with a dynamic structural evolution view in which \((P_t,S_t,M_t)\) may all change over time.
+Thus the process is not monotonically shrinking search. It may temporarily enlarge the hypothesis space to avoid premature closure. This is consistent with a dynamic structural evolution view in which $(P_t,S_t,M_t)$ may all change over time.
 
 **Guardrail:** an added feature, rule, or branch is a *candidate* improvement until it demonstrates net value. Growth without pruning, compression, and validation can make the system less reliable.
 
