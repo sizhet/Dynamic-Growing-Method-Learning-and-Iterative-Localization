@@ -1,0 +1,48 @@
+DGML-IFL: Dynamic and Growing Method Learning through Iterative Falsification and Localization
+
+Version: v0.1.0 | Initial Research Release | 19 November 2026
+Authors: Sizhe Tan & GPT-Obot
+License: Apache-2.0
+Research status: Specification-first framework and experimental research program; empirical validation pending.
+
+RESEARCHGATE OVERVIEW
+
+How can an intelligent system learn not merely the answer to a problem, but better methods for discovering, challenging, revising, combining, and transferring solutions? DGML-IFL (Dynamic and Growing Method Learning through Iterative Falsification and Localization) investigates this question through a structural, evidence-aware research framework.
+
+The proposed core is Residual-Driven Iterative Falsification and Localization (RIFL). Instead of treating a generated answer as the end of problem solving, RIFL maintains an explicit problem scope, identifies unresolved residuals, localizes the most consequential uncertainty, selects a discriminating question or counterexample, seeks independent evidence, and updates the hypothesis or method only when the evidence warrants it. The process records decisions, unsuccessful branches, assumptions, and verification outcomes rather than retaining only the final response.
+
+A central research distinction separates a Method Graph (available methods and their relationships), a Calling Path (the actual sequence of method choices and branches), a Method Episode (a contextual, evidence-bearing record of an attempt), and a Method Pattern (a candidate reusable abstraction). The project hypothesizes that appropriately structured Calling Path memory may improve subsequent method selection beyond answer-only memory. This is a testable hypothesis, not an established result.
+
+DGML-IFL also studies dynamic method growth, compositional method units, evolving control planes and scoring trees, servo-branching, recursive method learning, autonomous questioning, and evidence-gated Collective Relay. Its LLM–SI implicit–explicit bridge asks whether broad, implicitly acquired LLM problem-solving capabilities can be complemented by explicit Structural Intelligence (SI) localization, provenance, validation, and reusable method contracts. A proposed Residual Intelligence Service Layer (RISL) explores how these capabilities could be exposed to other applications without assuming a universal autonomous agent.
+
+THREE EXPERIMENTAL CASES
+
+1. PRD/ERD engineering meetings: Can bounded, evidence-oriented questioning uncover consequential requirements ambiguities and design defects more effectively than ordinary discussion or fixed checklists?
+
+2. Card Counting to Pattern Counting method discovery: Can iterative falsification identify information lost by a compressed representation, and can richer representations deliver genuine incremental predictive or decision value? Under ideal random sampling, complete remaining-deck composition already captures the relevant next-card distribution; historical sequence patterns do not add predictive information conditional on that full state. The case explicitly tests this sufficiency boundary and guards against redundant features and spurious patterns.
+
+3. Investment-model iterative falsification: Can systematic counterexamples and time-valid evidence improve model specification or robustness? The design requires chronological separation, leakage controls, appropriate baselines, risk and transaction-cost accounting, and independent evaluation. No investment outperformance is claimed.
+
+RESEARCH OUTPUTS AND VALIDATION
+
+The v0.1.0 package comprises six foundational research documents, three specification contracts, three experimental case designs, five extensions, six architecture figures, and repository-level terminology, claims, baselines, open questions, testable hypotheses, and validation governance. It adopts Spec-First, Conformance Before Runtime, and Explicit Leftover principles.
+
+Priority tests compare RIFL with open-ended LLM reasoning and fixed-question baselines; compare Calling Path memory with answer-only and capacity-matched memory; and test whether growing method structures deliver benefits after controlling for additional computation, data, and review costs. Candidate Method Patterns are not promoted to validated reusable assets without independent tests, documented scope limits, and the possibility of rejection or revocation. Negative findings and failed branches are part of the intended research record.
+
+SCOPE AND LIMITATIONS
+
+This release presents conceptual models, technical specifications, worked examples, and falsifiable experimental protocols. It does not establish a deployed method-learning system, demonstrated general intelligence, proven cross-task transfer, or superior financial or game prediction. The proposed mechanisms overlap with and should be evaluated against existing work in active learning, experimental design, case-based reasoning, meta-learning, program synthesis, process supervision, agent memory, and scientific discovery. Its possible contribution lies in a coherent, independently testable integration rather than a claim that these component ideas are unprecedented.
+
+INVITATION TO COLLECTIVE RELAY
+
+Independent researchers are invited to replicate the proposed tests, challenge representation assumptions, report negative results, implement minimal conformance-tested RIFL kernels, and investigate which parts of a problem-solving path are genuinely transferable. The research aims to turn method-discovery episodes into auditable, revisable, scope-bounded research assets.
+
+KEYWORDS
+
+Structural Intelligence; Method Learning; Residual Localization; Iterative Falsification; RIFL; Calling Path Memory; Method Episodes; Method Graph; Autonomous Questioning; LLM–SI Bridge; Meta-Learning; Collective Relay; Residual Intelligence Service Layer; Reproducible Research.
+
+SUGGESTED CITATION
+
+Tan, S., & GPT-Obot. (2026). DGML-IFL: Dynamic and Growing Method Learning through Iterative Falsification and Localization (Version 0.1.0) [Research report]. DOI to be added after archival publication.
+
+Research motto: Preserve the discovery path. Verify the change. Learn only what transfers.
