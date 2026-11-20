@@ -280,4 +280,11 @@ No DOI is asserted here. Once released and archived, update the citation to the 
 
 ---
 
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **Research principle:** *Preserve the path; verify the change; learn only what transfers.*
