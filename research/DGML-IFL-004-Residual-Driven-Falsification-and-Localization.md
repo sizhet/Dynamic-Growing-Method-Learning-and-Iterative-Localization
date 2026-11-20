@@ -15,6 +15,18 @@ Large language models (LLMs) can produce many plausible answers, objections, hyp
 
 ---
 
+![Fig-003: LLM-SI Implicit-Explicit Bridge](../figures/Fig-003-LLM-SI-Implicit-Explicit-Bridge.png)
+
+*Hypothesized interface from LLM-generated candidate reasoning and questions to SI-structured, evidence-traceable method artifacts.*
+
+---
+
+![Fig-004: RIFL Localization Loop](../figures/Fig-004-RIFL-Localization-Loop.png)
+
+*Bounded RIFL loop: residual detection, localization, consequential question, evidence, falsification, decision, and episode recording.*
+
+---
+
 ## 1. Research Problem and Motivation
 
 An engineering meeting with a clear scope typically does not lack possible answers. It lacks a reliable mechanism for deciding **which unresolved assumption should be examined next**. A request such as “review this design comprehensively” may yield a lengthy and largely sensible list without identifying which issue changes the decision. Similarly, an LLM can explain numerous factors affecting a financial model, but assembling those explanations into a robust, out-of-sample advantage is a different problem.

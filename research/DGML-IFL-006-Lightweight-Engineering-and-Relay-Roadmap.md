@@ -19,6 +19,12 @@ The roadmap defines a minimal architecture, explicit data contracts, implementab
 
 ---
 
+![Fig-001: DGML-IFL Grand Architecture](../figures/Fig-001-DGML-IFL-Grand-Architecture.png)
+
+*Proposed layered DGML-IFL architecture connecting execution, bounded RIFL cycles, method memory and evolution, and Collective Relay/service interfaces.*
+
+---
+
 ## 1. Purpose and Position in the Six-Paper Series
 
 The first five DGML-IFL papers establish complementary research objects:

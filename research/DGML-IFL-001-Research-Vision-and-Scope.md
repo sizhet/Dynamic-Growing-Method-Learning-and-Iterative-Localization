@@ -16,6 +16,14 @@ The proposed first engineering entry point is **Residual-Driven Iterative Falsif
 
 The program is deliberately scoped as a **research agenda and experimental blueprint**, not a claim that LLMs possess a separately identifiable internal method-learning module or that an implemented DGML-IFL system already improves performance. Its immediate objective is to test whether structured, evidence-grounded question selection and persistent method memory improve problem solving and cross-task transfer under matched budgets.
 
+---
+
+![Fig-001: DGML-IFL Grand Architecture](../figures/Fig-001-DGML-IFL-Grand-Architecture.png)
+
+*Proposed layered DGML-IFL architecture connecting execution, bounded RIFL cycles, method memory and evolution, and Collective Relay/service interfaces.*
+
+---
+
 ## 1. Motivation: From Isolated Methods to Learning How to Use Methods
 
 Many SI investigations begin with individual operators: localization, differential search, scoring, branching, rollback, control planes, and structured reasoning. Each can be useful, but a practical problem-solving system must also decide **which operator to use, when to switch, how to compose operators, when to stop, and what to remember**. This second-order problem—learning the selection and revision of methods—is the focus of DGML-IFL.

@@ -17,6 +17,12 @@ Method learning requires more than a repository of reusable algorithms or a tran
 
 ---
 
+![Fig-005: Method Graph and Calling Path](../figures/Fig-005-Method-Graph-and-Calling-Path.png)
+
+*Distinction between a growing method graph, a traversed Calling Path, a recorded Method Episode, and a candidate reusable Method Pattern.*
+
+---
+
 ## 1. The Central Research Shift: Learn the Path, Not Merely the Node
 
 A method library can store a valuable node—such as *score candidates*, *generate branches*, *construct a counterexample*, *perform a what-if test*, or *roll back*. It usually does not store the conditions under which that node should be chosen, how it should be composed with others, or when its use should be abandoned. These conditional decisions are often the difference between a useful method and a mechanically executed routine.

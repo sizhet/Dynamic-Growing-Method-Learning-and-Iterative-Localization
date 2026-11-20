@@ -19,6 +19,12 @@ The first testable realization is a lightweight **Residual-Driven Iterative Fals
 
 ---
 
+![Fig-003: LLM-SI Implicit-Explicit Bridge](../figures/Fig-003-LLM-SI-Implicit-Explicit-Bridge.png)
+
+*Hypothesized interface from LLM-generated candidate reasoning and questions to SI-structured, evidence-traceable method artifacts.*
+
+---
+
 ## 1. Research Question and Motivation
 
 A striking feature of contemporary LLM use is the contrast between **strong local answers** and **unreliable end-to-end problem solving**. A model may explain a valuation caveat, expose a database cardinality error, or suggest a debugging experiment accurately, yet fail to assemble a robust investment model, schema, or software system. The distinction matters: the first requires a competent local response; the second requires the coordinated selection, ordering, verification, revision, and preservation of many responses under changing constraints.

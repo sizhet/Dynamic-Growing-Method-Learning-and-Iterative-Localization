@@ -19,6 +19,12 @@ The central distinction is between a **Method Graph** (possible procedures), a *
 
 ---
 
+![Fig-002: Dynamic Growth, Composition and Iteration](../figures/Fig-002-Dynamic-Growth-Composition-Iteration.png)
+
+*Conceptual cycle for residual-guided method growth, composition, challenge, branching, pruning, and consolidation.*
+
+---
+
 ## 1. The Research Shift: From Individual Methods to a Learning Method System
 
 A library of competent methods is not yet a method-learning system. A library can answer *what operations are available*; an adaptive system must also answer:
