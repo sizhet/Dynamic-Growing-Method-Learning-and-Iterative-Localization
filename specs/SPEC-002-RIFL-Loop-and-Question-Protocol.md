@@ -19,6 +19,20 @@ RIFL is not an oracle, a guarantee of correct decisions, or proof of autonomous 
 
 **Normative language:** **MUST**, **MUST NOT**, **SHOULD**, and **MAY** specify proposed conformance requirements for an experimental implementation. Illustrative examples are not empirical results.
 
+---
+
+![Fig-003: LLM-SI Implicit-Explicit Bridge](../figures/Fig-003-LLM-SI-Implicit-Explicit-Bridge.png)
+
+*Hypothesized interface from LLM-generated candidate reasoning and questions to SI-structured, evidence-traceable method artifacts.*
+
+---
+
+![Fig-004: RIFL Localization Loop](../figures/Fig-004-RIFL-Localization-Loop.png)
+
+*Bounded RIFL loop: residual detection, localization, consequential question, evidence, falsification, decision, and episode recording.*
+
+---
+
 ## 1. Objectives and Boundary
 
 ### 1.1 Objectives

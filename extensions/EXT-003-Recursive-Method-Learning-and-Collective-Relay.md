@@ -24,6 +24,18 @@ The recommended engineering sequence is intentionally modest: start with one RIF
 
 ---
 
+![Fig-001: DGML-IFL Grand Architecture](../figures/Fig-001-DGML-IFL-Grand-Architecture.png)
+
+*Proposed layered DGML-IFL architecture connecting execution, bounded RIFL cycles, method memory and evolution, and Collective Relay/service interfaces.*
+
+---
+
+![Fig-005: Method Graph and Calling Path](../figures/Fig-005-Method-Graph-and-Calling-Path.png)
+
+*Distinction between a growing method graph, a traversed Calling Path, a recorded Method Episode, and a candidate reusable Method Pattern.*
+
+---
+
 ## 1. Why Recursion and Relay Matter
 
 DGML-IFL begins with a practical observation: capable LLMs can often generate useful local hypotheses and counterexamples, but a single long answer is not the same as a reliable, improving problem-solving process. RIFL turns that capacity into a controlled sequence of questions, evidence checks, and localization updates. Method Episode Memory makes the sequence auditable. Growing Method Graphs permit the sequence to change when residuals justify adaptation.

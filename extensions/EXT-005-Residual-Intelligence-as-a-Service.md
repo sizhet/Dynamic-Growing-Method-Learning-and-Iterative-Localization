@@ -24,6 +24,18 @@ The research objective is to test whether a small, reusable residual service imp
 
 ---
 
+![Fig-001: DGML-IFL Grand Architecture](../figures/Fig-001-DGML-IFL-Grand-Architecture.png)
+
+*Proposed layered DGML-IFL architecture connecting execution, bounded RIFL cycles, method memory and evolution, and Collective Relay/service interfaces.*
+
+---
+
+![Fig-003: LLM-SI Implicit-Explicit Bridge](../figures/Fig-003-LLM-SI-Implicit-Explicit-Bridge.png)
+
+*Hypothesized interface from LLM-generated candidate reasoning and questions to SI-structured, evidence-traceable method artifacts.*
+
+---
+
 ## 1. Research Motivation and Position
 
 The earlier DGML-IFL documents explore learning methods rather than merely retaining answers. A method episode captures *what was tried, what failed, what evidence mattered, and what changed*. A growing method graph captures reusable structures. A control plane allocates resources and governs permissible change. Autonomous questioning selects the next discriminating inquiry. These mechanisms suggest a common service boundary: **residual discovery and verification orchestration**.

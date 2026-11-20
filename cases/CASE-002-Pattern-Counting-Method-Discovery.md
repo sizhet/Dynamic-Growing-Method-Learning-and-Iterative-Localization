@@ -19,6 +19,20 @@ The motivating Card Counting → Patterns Counting discussion is treated as an i
 
 This is a methodological research protocol, not betting advice, a claim of gambling profitability, or evidence of autonomous method learning. Its primary contribution is a small, falsifiable laboratory for studying **how a system learns to ask better questions about the adequacy of its own representation**.
 
+---
+
+![Fig-002: Dynamic Growth, Composition and Iteration](../figures/Fig-002-Dynamic-Growth-Composition-Iteration.png)
+
+*Conceptual cycle for residual-guided method growth, composition, challenge, branching, pruning, and consolidation.*
+
+---
+
+![Fig-005: Method Graph and Calling Path](../figures/Fig-005-Method-Graph-and-Calling-Path.png)
+
+*Distinction between a growing method graph, a traversed Calling Path, a recorded Method Episode, and a candidate reusable Method Pattern.*
+
+---
+
 ## 1. Research Position and Central Questions
 
 DGML-IFL asks whether LLM-generated method candidates can be made explicit, testable, and cumulatively useful through SI-style localization, evidence governance, and episode memory. CASE-002 targets a specific kind of method change: **the representation used by a method evolves because a counterexample reveals information discarded by the current representation**.

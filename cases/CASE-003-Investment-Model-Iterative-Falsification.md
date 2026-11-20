@@ -23,6 +23,12 @@ The case separates three claims: (1) structured questioning may improve *researc
 
 ---
 
+![Fig-004: RIFL Localization Loop](../figures/Fig-004-RIFL-Localization-Loop.png)
+
+*Bounded RIFL loop: residual detection, localization, consequential question, evidence, falsification, decision, and episode recording.*
+
+---
+
 ## 1. Research Motivation: The “Trim the Edges” Hypothesis
 
 A recurring observation motivates this case. Asking an LLM to design a consistently superior investment model in one step is unlikely to yield a validated advantage. Yet asking it many narrow questions—about valuation traps, accounting quality, industry cycles, expected-versus-realized growth, liquidity, risk, or execution—can produce useful candidate insights. The resulting research hypothesis is not that a thousand correct sentences sum to a superior strategy. It is that **a controlled process for selecting, challenging, verifying, and integrating local insights may improve model-development decisions**.

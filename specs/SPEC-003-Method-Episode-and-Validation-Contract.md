@@ -19,6 +19,20 @@ The contract prevents a successful-looking narrative from being mistaken for evi
 
 **Normative vocabulary:** **MUST**, **MUST NOT**, **SHOULD**, and **MAY** designate requirements for a *conforming experimental implementation*, not external standards compliance. Examples are synthetic and illustrative.
 
+---
+
+![Fig-004: RIFL Localization Loop](../figures/Fig-004-RIFL-Localization-Loop.png)
+
+*Bounded RIFL loop: residual detection, localization, consequential question, evidence, falsification, decision, and episode recording.*
+
+---
+
+![Fig-005: Method Graph and Calling Path](../figures/Fig-005-Method-Graph-and-Calling-Path.png)
+
+*Distinction between a growing method graph, a traversed Calling Path, a recorded Method Episode, and a candidate reusable Method Pattern.*
+
+---
+
 ## 1. Purpose, Scope, and Non-Goals
 
 ### 1.1 Purpose

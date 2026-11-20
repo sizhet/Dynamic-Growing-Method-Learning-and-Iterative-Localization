@@ -16,6 +16,14 @@ This case proposes a lightweight, reproducible research playground for **Residua
 
 The motivating hypothesis is that question-driven, evidence-aware interactions may identify consequential omissions and contradictions more efficiently than unstructured LLM advice. This is an experimental hypothesis, not an established performance result. A fully synthetic order-and-payment example, an ERD-focused protocol, an experiment matrix, machine-readable example records, evaluation rubrics, failure modes, and a relay handoff are provided. The case intentionally requires no autonomous coding agent, database server, vector store, or large multi-agent architecture.
 
+---
+
+![Fig-004: RIFL Localization Loop](../figures/Fig-004-RIFL-Localization-Loop.png)
+
+*Bounded RIFL loop: residual detection, localization, consequential question, evidence, falsification, decision, and episode recording.*
+
+---
+
 ## 1. Research Question and Case Position
 
 **Primary question:** In engineering meetings with a clear scope and verifiable constraints, does a structured RIFL loop improve the discovery, prioritization, and resolution of consequential residuals compared with an open-ended LLM discussion?

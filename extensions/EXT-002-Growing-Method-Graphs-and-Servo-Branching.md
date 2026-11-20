@@ -22,6 +22,20 @@ The initial engineering proposal is deliberately small: a few typed Method Units
 
 **Keywords:** growing method graph; servo-branching; structural intelligence; dynamic localization; method composition; residual-driven search; calling path; method episode; graph compression; evidence-gated evolution; bounded autonomy; collective relay.
 
+---
+
+![Fig-002: Dynamic Growth, Composition and Iteration](../figures/Fig-002-Dynamic-Growth-Composition-Iteration.png)
+
+*Conceptual cycle for residual-guided method growth, composition, challenge, branching, pruning, and consolidation.*
+
+---
+
+![Fig-005: Method Graph and Calling Path](../figures/Fig-005-Method-Graph-and-Calling-Path.png)
+
+*Distinction between a growing method graph, a traversed Calling Path, a recorded Method Episode, and a candidate reusable Method Pattern.*
+
+---
+
 ## 1. Motivation: From Method Inventory to Method Ecology
 
 An inventory of methods answers: *What procedures are available?* A workflow answers: *In what order are they called?* A growing method system must answer additional questions:

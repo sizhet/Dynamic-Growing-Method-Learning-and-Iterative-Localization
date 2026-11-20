@@ -15,6 +15,20 @@ This specification defines a **minimum interoperable kernel** for research on dy
 
 **Normative vocabulary:** **MUST**, **MUST NOT**, **SHOULD**, **MAY** indicate proposed conformance requirements. They do not imply a deployed implementation exists. Every example is illustrative unless explicitly identified as empirical evidence.
 
+---
+
+![Fig-001: DGML-IFL Grand Architecture](../figures/Fig-001-DGML-IFL-Grand-Architecture.png)
+
+*Proposed layered DGML-IFL architecture connecting execution, bounded RIFL cycles, method memory and evolution, and Collective Relay/service interfaces.*
+
+---
+
+![Fig-002: Dynamic Growth, Composition and Iteration](../figures/Fig-002-Dynamic-Growth-Composition-Iteration.png)
+
+*Conceptual cycle for residual-guided method growth, composition, challenge, branching, pruning, and consolidation.*
+
+---
+
 ## 1. Purpose, Scope, and Non-Goals
 
 ### 1.1 Purpose

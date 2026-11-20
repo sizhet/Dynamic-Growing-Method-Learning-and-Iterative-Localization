@@ -20,6 +20,14 @@ This extension proposes an **evidence-gated, bounded, and reversible evolution m
 
 **Keywords:** dynamic control planes; scoring trees; structural intelligence; method learning; residual-driven localization; evidence-gated policy evolution; meta-control; governance invariants; method episodes; counterfactual evaluation; rollback; collective relay.
 
+---
+
+![Fig-002: Dynamic Growth, Composition and Iteration](../figures/Fig-002-Dynamic-Growth-Composition-Iteration.png)
+
+*Conceptual cycle for residual-guided method growth, composition, challenge, branching, pruning, and consolidation.*
+
+---
+
 ## 1. Motivation: Methods Evolve, but Who Governs the Evolution?
 
 DGML-IFL proposes five complementary dimensions: dynamic selection, bounded growth, semantic composition, feedback-driven iteration, and evidence-gated consolidation. The RIFL loop makes a concrete entry point: identify a residual, generate a hypothesis, pose a discriminating question, validate evidence, and re-localize. In the simplest implementation, the next operation is chosen using a fixed set of priorities and thresholds.

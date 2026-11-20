@@ -24,6 +24,12 @@ The extension defines a residual taxonomy, a question lifecycle, an evidence-awa
 
 ---
 
+![Fig-003: LLM-SI Implicit-Explicit Bridge](../figures/Fig-003-LLM-SI-Implicit-Explicit-Bridge.png)
+
+*Hypothesized interface from LLM-generated candidate reasoning and questions to SI-structured, evidence-traceable method artifacts.*
+
+---
+
 ## 1. Research Motivation
 
 Many professional tasks have an explicit scope but an incomplete problem formulation. A PRD meeting may omit a lifecycle state; an ERD review may assume a one-to-one relation that breaks under retries; an algorithm may compress away a consequential distinction; an investment hypothesis may fit historical examples while lacking out-of-sample value. In each case, asking *one well-selected question* can change the model more than producing a long list of general recommendations.
