@@ -267,9 +267,9 @@ Pre-confidence is an evidence-linked estimate used to choose among **permitted**
 
 An illustrative ranking function is:
 
-\[
+$$
 U(a)=\hat p_a V_a-(1-\hat p_a)L_a-C_a+\lambda I_a.
-\]
+$$
 
 This is a heuristic, not a guaranteed calibration model. If information gain is already included in the estimated benefit, it MUST NOT be counted twice. Estimates SHOULD be accompanied by intervals or qualitative uncertainty and their provenance.
 

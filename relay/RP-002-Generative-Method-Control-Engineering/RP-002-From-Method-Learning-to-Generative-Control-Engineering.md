@@ -46,11 +46,11 @@ Generative AI can produce text, images, code, and solution plans. These outputs 
 
 A useful conceptual expression is:
 
-\[
+$$
 \mathcal{L}(P,E,\mathcal{M}_t) \longrightarrow \mathcal{M}_{t+1}
-\]
+$$
 
-where \(P\) denotes problem context, \(E\) evidence, and \(\mathcal{M}_t\) the currently available method repertoire. A candidate update becomes a supported learning increment only after adequate validation, retention, and appropriate reuse or transfer testing.
+where $P$ denotes problem context, $E$ evidence, and $\mathcal{M}_t$ the currently available method repertoire. A candidate update becomes a supported learning increment only after adequate validation, retention, and appropriate reuse or transfer testing.
 
 This distinction prevents the conflation of **novelty**, **one-off success**, and **persistent capability gain**.
 
@@ -120,22 +120,22 @@ The proposed principles are:
 
 The Method Servo is more than a retrieval library. It provides context-sensitive method service:
 
-\[
-\operatorname{Servo}(P,S,E,\mathcal{M})\rightarrow
+$$
+\mathrm{Servo}(P,S,E,\mathcal{M})\rightarrow
 (M,A,C,R,\Pi)
-\]
+$$
 
 where:
 
-- \(P\): problem description and objectives;
-- \(S\): state, constraints, and authority context;
-- \(E\): available evidence;
-- \(\mathcal{M}\): method registry;
-- \(M\): retrieved or composed method candidate;
-- \(A\): proposed adaptation or combination;
-- \(C\): applicability/confidence assessment, with uncertainty;
-- \(R\): unresolved residuals;
-- \(\Pi\): provenance, boundary, and validation obligations.
+- $P$: problem description and objectives;
+- $S$: state, constraints, and authority context;
+- $E$: available evidence;
+- $\mathcal{M}$: method registry;
+- $M$: retrieved or composed method candidate;
+- $A$: proposed adaptation or combination;
+- $C$: applicability/confidence assessment, with uncertainty;
+- $R$: unresolved residuals;
+- $\Pi$: provenance, boundary, and validation obligations.
 
 Permitted outcomes include **Reuse**, **Adapt**, **Combine**, **Explore**, and **Abstain**. Abstention is essential: a forced match can conceal a genuinely new problem or an unsupported transfer.
 
@@ -165,12 +165,12 @@ Not all fields need to be populated initially; missing information must be expli
 
 The Generative BU transforms a problem and localized residual into a bounded set of candidate plans or method deltas:
 
-\[
-\operatorname{Generate}(P,R,\mathcal{M},G,B)
+$$
+\mathrm{Generate}(P,R,\mathcal{M},G,B)
 \rightarrow \{(g_i,\Delta_i,\widehat{M}_i,\pi_i)\}
-\]
+$$
 
-Here \(G\) is the active generation grammar, \(B\) the available search/probe budget, \(g_i\) the chosen grammar operator, \(\Delta_i\) a proposed transformation, \(\widehat{M}_i\) a candidate method, and \(\pi_i\) an executable or testable plan.
+Here $G$ is the active generation grammar, $B$ the available search/probe budget, $g_i$ the chosen grammar operator, $\Delta_i$ a proposed transformation, $\widehat{M}_i$ a candidate method, and $\pi_i$ an executable or testable plan.
 
 The BU performs localization, granularity adjustment, structural transfer search, candidate synthesis, critique, plan compilation, and evidence-driven revision. It does **not** unilaterally certify its own proposals as validated methods.
 
@@ -220,10 +220,10 @@ The initial grammar intentionally limits the *shape* of method transformations:
 
 | Operator | Expression | Intended semantics |
 |---|---|---|
-| G1 — Extension | \(M+\Delta\) | Add a localized capability while preserving the principal method contract |
-| G2 — Combination | \(M_1+M_2+\Delta\) | Integrate two methods through explicit interfaces and a reconciliation delta |
-| G3 — Evolution | \(M\rightarrow M^{+}+\Delta\) | Change internal structure, applicability, or control logic; potentially create a new method branch |
-| G4 — Bounded composition | \(g_k\circ\cdots\circ g_1\) | Compose a limited number of G1–G3 steps under budget and depth constraints |
+| G1 — Extension | $M+\Delta$ | Add a localized capability while preserving the principal method contract |
+| G2 — Combination | $M_1+M_2+\Delta$ | Integrate two methods through explicit interfaces and a reconciliation delta |
+| G3 — Evolution | $M\rightarrow M^{+}+\Delta$ | Change internal structure, applicability, or control logic; potentially create a new method branch |
+| G4 — Bounded composition | $g_k\circ\cdots\circ g_1$ | Compose a limited number of G1–G3 steps under budget and depth constraints |
 
 These are **design operators**, not algebraic equalities. In particular, G1 and G3 differ by contract preservation: a G1 extension is expected to preserve the method's primary contract; G3 permits contract or structural evolution and therefore requires stronger regression and compatibility checks. G2 is more than simple sequential tool calling when it creates a new integrated method.
 
@@ -240,17 +240,17 @@ A typical candidate sequence is:
 7. generate a probe or executable plan;
 8. validate, prune, revise, or retain.
 
-The grammar alone does not solve combinatorial explosion. For \(N\) available methods, pairwise G2 candidates can still grow on the order of \(N^2\). Method Servo filtering, structural indexes, limited branching, and depth budgets remain necessary.
+The grammar alone does not solve combinatorial explosion. For $N$ available methods, pairwise G2 candidates can still grow on the order of $N^2$. Method Servo filtering, structural indexes, limited branching, and depth budgets remain necessary.
 
 ### 4.3 Grammar as a controlled search policy
 
-Let \(g\in G\) denote a grammar operator. A search policy may allocate exploration resources using:
+Let $g\in G$ denote a grammar operator. A search policy may allocate exploration resources using:
 
-\[
+$$
 q_t(g\mid P,R,E,B)
-\]
+$$
 
-where \(q_t\) is an adaptive policy or weighting function, not necessarily a calibrated probability. Initial weights are experimental hyperparameters. They must not be described as empirically optimal without trials.
+where $q_t$ is an adaptive policy or weighting function, not necessarily a calibrated probability. Initial weights are experimental hyperparameters. They must not be described as empirically optimal without trials.
 
 A useful **minimal implementation** begins with G1 only, then adds G2, G3, and shallow G4 once the previous stages are testable.
 
@@ -304,20 +304,20 @@ The design inherits the broad motivation of Calling Graphs, Gaps Bridging, and C
 
 Consider a multi-attribute object:
 
-\[
+$$
 O=(a_1,a_2,\ldots,a_n)
-\]
+$$
 
-Partition its attributes into known \(K_t\), uncertain \(U_t\), and, where useful, explicitly unobservable or currently inaccessible attributes \(X_t\).
+Partition its attributes into known $K_t$, uncertain $U_t$, and, where useful, explicitly unobservable or currently inaccessible attributes $X_t$.
 
 A local BU can use known features to construct or extend a temporary search index:
 
-\[
+$$
 K_t \rightarrow I_t(K_t,U_t)
 \rightarrow C_t \rightarrow Probe_t \rightarrow K_{t+1}
-\]
+$$
 
-Here \(I_t\) is an on-demand index, \(C_t\) a candidate set, and \(Probe_t\) a bounded information-gathering action.
+Here $I_t$ is an on-demand index, $C_t$ a candidate set, and $Probe_t$ a bounded information-gathering action.
 
 This mechanism is a **localization tool**, not a promise that every unknown can be inferred. Non-identifiability, missing observations, conflicting evidence, and irreducible ambiguity must remain explicit.
 
@@ -416,25 +416,25 @@ Different actions require different evidence and authorization.
 
 ### 8.2 A minimal decision model
 
-For candidate action \(a\), an illustrative utility model is:
+For candidate action $a$, an illustrative utility model is:
 
-\[
+$$
 U(a)=p_aV_a-(1-p_a)L_a-C_a+\lambda I_a
-\]
+$$
 
-where \(p_a\) is estimated success likelihood, \(V_a\) successful outcome value, \(L_a\) failure loss, \(C_a\) action cost, and \(I_a\) anticipated information value. This model is a **heuristic**, not a calibrated probability model or a safety authorization rule. Information value must not be counted twice if already included in the success value.
+where $p_a$ is estimated success likelihood, $V_a$ successful outcome value, $L_a$ failure loss, $C_a$ action cost, and $I_a$ anticipated information value. This model is a **heuristic**, not a calibrated probability model or a safety authorization rule. Information value must not be counted twice if already included in the success value.
 
-The controller should track uncertainty around \(p_a\), not just a point estimate, and use hard policy constraints independently of expected utility.
+The controller should track uncertainty around $p_a$, not just a point estimate, and use hard policy constraints independently of expected utility.
 
 ### 8.3 Per-node control
 
 A candidate node can be represented as:
 
-\[
+$$
 N_i=(S_i,M_i,E_i,C_i,R_i,B_i,\Pi_i)
-\]
+$$
 
-where \(S_i\) is state, \(M_i\) the method, \(E_i\) evidence, \(C_i\) confidence and uncertainty, \(R_i\) residuals, \(B_i\) budget, and \(\Pi_i\) permissions and provenance.
+where $S_i$ is state, $M_i$ the method, $E_i$ evidence, $C_i$ confidence and uncertainty, $R_i$ residuals, $B_i$ budget, and $\Pi_i$ permissions and provenance.
 
 Relevant precedents include tree search (e.g., exploration bonuses), branch-and-bound pruning, Bayesian acquisition functions, and model predictive control. These are sources of design ideas, not evidence that any particular transplant is optimal.
 
@@ -462,9 +462,9 @@ Confidence estimates must not be inflated by counting duplicated evidence from p
 
 Each local task should carry:
 
-\[
+$$
 T=(Goal,Scope,Budget,Authority,Stop,Return)
-\]
+$$
 
 The contract identifies the task goal, permissible scope, budget, execution authority, termination conditions, and required result format.
 
@@ -491,11 +491,11 @@ These are implementation requirements, not demonstrated properties of the propos
 
 The central relay hypothesis is that method learning and AI coding governance can share core operations:
 
-\[
+$$
 \text{Intent}\rightarrow\text{Localization}\rightarrow
 \text{Method/Plan}\rightarrow\text{Execution}\rightarrow
 \text{Evidence}\rightarrow\text{Revision}
-\]
+$$
 
 The learning mode emphasizes discovering and retaining improved methods. The governance mode emphasizes safe and auditable use of methods for concrete software tasks.
 

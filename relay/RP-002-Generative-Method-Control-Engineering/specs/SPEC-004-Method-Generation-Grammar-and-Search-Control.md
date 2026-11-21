@@ -48,16 +48,16 @@ Normative terms **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY** 
 
 ## 2. Conceptual Model
 
-Let a task be \(T=(O,S,C,R,B,A)\), where \(O\) is the objective, \(S\) the observed state, \(C\) constraints, \(R\) localized residuals, \(B\) budget, and \(A\) authority. Let \(\mathcal M\) be a versioned method registry and \(\mathcal G=\{G1,G2,G3,G4\}\) the default grammar.
+Let a task be $T=(O,S,C,R,B,A)$, where $O$ is the objective, $S$ the observed state, $C$ constraints, $R$ localized residuals, $B$ budget, and $A$ authority. Let $\mathcal M$ be a versioned method registry and $\mathcal G=\{G1,G2,G3,G4\}$ the default grammar.
 
 A generator returns a finite candidate set:
 
-\[
-\operatorname{Generate}(T,\mathcal M,\mathcal G)
+$$
+\mathrm{Generate}(T,\mathcal M,\mathcal G)
 \rightarrow \{(M'_i,\Delta_i,g_i,P_i,E_i)\}_{i=1}^{k}
-\]
+$$
 
-where \(P_i\) is a proposed probe or execution plan and \(E_i\) an evidence obligation, not a claim that evidence already exists.
+where $P_i$ is a proposed probe or execution plan and $E_i$ an evidence obligation, not a claim that evidence already exists.
 
 **Separation of judgments:**
 
@@ -348,17 +348,17 @@ Budget consumption MUST be monotonic. A child task inherits no more authority th
 
 A proposed heuristic is:
 
-\[
+$$
 S(c)=w_r R(c)+w_t T(c)+w_i I(c)-w_k K(c)-w_l L(c)-w_u U(c),
-\]
+$$
 
-where \(R\) estimates residual reduction, \(T\) transfer promise, \(I\) information gain, \(K\) resource cost, \(L\) failure loss, and \(U\) uncertainty penalty. Terms MUST be normalized or otherwise documented before scores are compared. Weights are experimental parameters and MUST NOT be described as learned or calibrated unless supported by evidence.
+where $R$ estimates residual reduction, $T$ transfer promise, $I$ information gain, $K$ resource cost, $L$ failure loss, and $U$ uncertainty penalty. Terms MUST be normalized or otherwise documented before scores are compared. Weights are experimental parameters and MUST NOT be described as learned or calibrated unless supported by evidence.
 
 A separate expected-utility approximation MAY be used:
 
-\[
+$$
 U(a)=p_aV_a-(1-p_a)L_a-C_a+\lambda I_a.
-\]
+$$
 
 These are ranking aids only. Hard authority and safety gates MUST be evaluated independently. A high score MUST NOT permit prohibited actions.
 

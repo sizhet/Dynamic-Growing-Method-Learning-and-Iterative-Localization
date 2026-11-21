@@ -90,15 +90,15 @@ Out of scope: proving general identifiability; granting production execution rig
 
 Let an object at revision `r` be
 
-\[
+$$
 O_r=(id,r,A,R,P),\quad A=\{a_1,\ldots,a_n\},
-\]
+$$
 
 where `R` denotes relations and `P` provenance. Each attribute has a state, value or candidate set, evidence references, scope, and freshness conditions. Define
 
-\[
+$$
 state(a)\in\{KNOWN,UNKNOWN,UNCERTAIN,CONFLICTED,INACCESSIBLE,NON_IDENTIFIABLE\}.
-\]
+$$
 
 These are **epistemic statuses**, not intrinsic properties of the world. The same attribute may be `KNOWN` for a coarse decision and `UNCERTAIN` for a stricter one. Every state transition MUST preserve the old evidence record and document the new decision context.
 
@@ -199,9 +199,9 @@ STALE -> REVALIDATING -> ACTIVE | DEPRECATED
 
 Given target uncertainty `u`, candidate indexes `I`, and local budget `B`, select indexes using an explicit estimate of relevance, information gain, cost, freshness, and risk. One illustrative score is
 
-\[
+$$
 Score(i)=w_r Rel(i,u)+w_g IG(i,u)-w_c Cost(i)-w_s Staleness(i).
-\]
+$$
 
 Weights are policy parameters, not empirically calibrated constants. Hard authority and freshness constraints MUST be applied before ranking. If no index is admissible, the controller MAY build a new temporary index or return an unresolved status.
 
@@ -254,9 +254,9 @@ A response MUST NOT claim `RESOLVED` if its required evidence level was not reac
 
 Every delegated local task MUST be represented by
 
-\[
+$$
 T=(Goal,Scope,Budget,Authority,Stop,Return).
-\]
+$$
 
 ### 7.1 Authority envelope
 
@@ -353,9 +353,9 @@ INPUT: ODAL request Q, object O, index registry I, policy P
 
 The system MAY estimate expected information gain to choose between probes, but MUST also account for cost, irreversibility, and policy constraints. For example:
 
-\[
+$$
 U(p)=\mathbb{E}[DecisionValueAfter(p)]-DecisionValueBefore-Cost(p).
-\]
+$$
 
 This is a ranking heuristic, not a permission grant or a proof of probabilistic calibration. An informative but unauthorized probe MUST be rejected.
 
