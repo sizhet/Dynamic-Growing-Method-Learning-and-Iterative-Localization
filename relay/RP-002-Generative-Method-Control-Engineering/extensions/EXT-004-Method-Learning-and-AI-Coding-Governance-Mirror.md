@@ -25,6 +25,12 @@ The paper specifies a dual-lane architecture, artifact and evidence contracts, g
 
 ---
 
+![Fig-004-Local-Autonomy-and-Coding-Mirror.png](../figures/Fig-004-Local-Autonomy-and-Coding-Mirror.png)
+
+*Figure 4. Bounded local autonomy and the governance control sequence. Conformance, authorization, task validation, and method-learning promotion are distinct gates.*
+
+---
+
 ## 1. Position in the RP-002 Relay
 
 RP-001 proposed a bottom-up method-learning loop organized around six cooperating Brain Units (BUs). RP-002 focuses on generative method control, especially the interaction between a **Method Servo BU** and a **Generative Solution BU**, while retaining the broader six-BU learning, validation, and archival responsibilities.

@@ -12,6 +12,14 @@
 
 This specification defines a bounded, evidence-aware control contract connecting Method Servo, grammar-constrained Generative Solution BU, plan compilation, authorized execution, validation, and method-retention decisions. It operationalizes *pre-confidence* as an uncertain decision input rather than a guarantee or an authorization credential. Every execution node carries explicit authority, resource budget, evidence lineage, termination conditions, and failure recovery. The specification separates (i) candidate generation, (ii) task-level verification, (iii) integration or deployment approval, and (iv) validation of reusable method learning. It is designed for the RP-002 AI coding laboratory but allows domain-specific adapters for SQL, scheduling, robotics, and other bounded environments.
 
+---
+
+![Fig-004-Local-Autonomy-and-Coding-Mirror.png](../figures/Fig-004-Local-Autonomy-and-Coding-Mirror.png)
+
+*Figure 4. Bounded local autonomy and the governance control sequence. Conformance, authorization, task validation, and method-learning promotion are distinct gates.*
+
+---
+
 ## 1. Normative language and scope
 
 **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY** indicate requirements at the specified implementation maturity level. They are proposed contracts, not statements that an implementation exists. This document governs the interface from a structured task to a governed execution result and evidence relay. It does not define a universal probability estimator, safety certification, or autonomous deployment authorization.

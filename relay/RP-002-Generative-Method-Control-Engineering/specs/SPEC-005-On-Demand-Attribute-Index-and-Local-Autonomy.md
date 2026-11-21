@@ -14,6 +14,14 @@ This specification defines a bounded, evidence-aware mechanism for using known a
 
 **Normative terms:** MUST, MUST NOT, SHOULD, MAY have their conventional requirements meanings. A `SHOULD` exception requires a documented rationale. All numeric thresholds in examples are illustrative and MUST be configured for the target deployment.
 
+---
+
+![Fig-003-On-Demand-Attribute-Localization.png](../figures/Fig-003-On-Demand-Attribute-Localization.png)
+
+*Figure 3. On-demand attribute localization through known-attribute indexing, targeted probing, evidence assessment, and bounded local resolution. Numerical confidence values shown in the illustration are illustrative rather than measured experimental results.*
+
+---
+
 ## 1. Scope and relationships
 
 This specification governs:

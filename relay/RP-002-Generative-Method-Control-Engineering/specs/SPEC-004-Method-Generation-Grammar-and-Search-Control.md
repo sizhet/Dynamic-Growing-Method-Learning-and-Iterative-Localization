@@ -16,6 +16,12 @@ Normative terms **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY** 
 
 ---
 
+![Fig-002-Grammar-Constrained-Generation.png](../figures/Fig-002-Grammar-Constrained-Generation.png)
+
+*Figure 2. Grammar-constrained method generation with bounded search, evidence checks, and governance gates. The G1–G4 definitions in SPEC-004 are authoritative; the illustration is conceptual.*
+
+---
+
 ## 1. Scope and Non-Goals
 
 ### 1.1 In scope

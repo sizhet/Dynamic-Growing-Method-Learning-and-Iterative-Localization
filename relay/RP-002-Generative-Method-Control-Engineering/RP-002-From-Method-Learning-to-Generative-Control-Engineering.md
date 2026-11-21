@@ -26,6 +26,12 @@ Finally, the same method-control kernel may be reused in **AI Coding Governance*
 
 ---
 
+![Fig-001-Dual-BU-Control-Architecture.png](figures/Fig-001-Dual-BU-Control-Architecture.png)
+
+*Figure 1. Dual-BU control architecture and cross-lane evidence relay. Task success, governance approval, and transferable method validation remain separate decisions.*
+
+---
+
 ## 1. Research Context and Scope
 
 ### 1.1 The progression from generated artifacts to learned methods

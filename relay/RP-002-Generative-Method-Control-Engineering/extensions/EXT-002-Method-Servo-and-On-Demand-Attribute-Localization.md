@@ -51,6 +51,12 @@ Task + State + Evidence
 
 ---
 
+![Fig-003-On-Demand-Attribute-Localization.png](../figures/Fig-003-On-Demand-Attribute-Localization.png)
+
+*Figure 3. On-demand attribute localization through known-attribute indexing, targeted probing, evidence assessment, and bounded local resolution. Numerical confidence values shown in the illustration are illustrative rather than measured experimental results.*
+
+---
+
 ## 2. Position within RP-002 and the Six-BU Loop
 
 RP-001 proposes a bottom-up method-learning architecture involving method storage, slicing, recommendation, engineering realization, validation/archiving, and falsification/iteration. RP-002 highlights two especially consequential functions: **Method Servo** and **Generative Solution BU**. They remain embedded in that larger loop.

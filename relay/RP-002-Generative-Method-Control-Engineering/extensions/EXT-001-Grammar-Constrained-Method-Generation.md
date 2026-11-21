@@ -19,6 +19,14 @@ The design couples the grammar with a Method Servo, residual localization, struc
 
 **Keywords:** method learning; grammar-guided search; method delta; constrained synthesis; structural transfer; residual localization; pre-confidence; CDE; calling graphs; AI coding governance.
 
+---
+
+![Fig-002-Grammar-Constrained-Generation.png](../figures/Fig-002-Grammar-Constrained-Generation.png)
+
+*Figure 2. Grammar-constrained method generation with bounded search, evidence checks, and governance gates. The G1–G4 definitions in SPEC-004 are authoritative; the illustration is conceptual.*
+
+---
+
 ## 1. Motivation and Research Question
 
 A Generative Solution Brain Unit (BU) must do more than produce imaginative alternatives. It must direct limited computation toward **promising, inspectable, and testable method changes**. Unrestricted generation makes it difficult to control branching, compare alternatives, preserve provenance, and know whether a solution is a modification of an established method or an ungrounded invention.

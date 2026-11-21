@@ -24,6 +24,12 @@ This text defines control contracts, state machines, arbitration policies, failu
 
 ---
 
+![Fig-004-Local-Autonomy-and-Coding-Mirror.png](../figures/Fig-004-Local-Autonomy-and-Coding-Mirror.png)
+
+*Figure 4. Bounded local autonomy and the governance control sequence. Conformance, authorization, task validation, and method-learning promotion are distinct gates.*
+
+---
+
 ## 1. Problem Statement
 
 ### 1.1 Why the mainline is insufficient
