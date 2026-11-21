@@ -15,6 +15,16 @@ This example specifies a minimal, modular **six-Brain-Unit (BU)** workflow for g
 
 A **Brain Unit** denotes a functional role with an explicit interface. It is not necessarily a separate model, process, or neural module. One LLM may support several BUs; a single BU may combine LLMs, SQL, structural-intelligence (SI) algorithms, solvers, human judgment, and deterministic software.
 
+---
+
+![Six-Brain-Unit Learning Loop](../figures/Fig-001-Six-Brain-Unit-Learning-Loop.png)
+
+---
+
+![Node–Path–System Intelligence](../figures/Fig-004-Node-Path-System-Intelligence.png)
+
+---
+
 ## 2. Six Brain Units and Their Contracts
 
 | Unit | Responsibility | Minimal inputs | Minimal outputs | Failure / uncertainty |

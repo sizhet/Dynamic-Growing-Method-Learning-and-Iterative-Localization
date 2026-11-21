@@ -15,6 +15,12 @@ This example traces a specific method-learning transition: a global CCC computat
 
 **CCC is treated here as a named target computation whose formal mathematical semantics have not been supplied.** The following `CCC` functions are abstract interfaces. “Pie,” “single-center,” and “multi-pie” are user-facing metaphors for structural representation, not mathematical definitions. Before implementing a scientific or operational CCC, its domain-specific definition, invariants, and admissible outputs must be specified and independently checked. Synthetic observations and illustrative scores below are not experimental findings.
 
+---
+
+![CCC Method Structural Evolution](../figures/Fig-002-CCC-Method-Structural-Evolution.png)
+
+---
+
 ## 2. Task, Objects, and Data Contract
 
 ### 2.1 Task statement
