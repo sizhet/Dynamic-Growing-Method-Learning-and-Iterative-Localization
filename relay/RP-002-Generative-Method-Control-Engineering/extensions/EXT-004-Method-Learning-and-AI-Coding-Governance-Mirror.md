@@ -79,30 +79,30 @@ The mirror becomes useful only if the mappings produce **testable engineering be
 
 We propose a minimal kernel:
 
-\[
+$$
 K=(O,S,R,M,G,P,A,E,V,\Delta)
-\]
+$$
 
 where:
 
-- \(O\): objective, constraints, and acceptance criteria;
-- \(S\): current state and structural context;
-- \(R\): localized residuals and unresolved unknowns;
-- \(M\): candidate or selected methods;
-- \(G\): grammar operators and generative search policy;
-- \(P\): compiled plan and calling graph;
-- \(A\): action authority, budgets, and safety envelope;
-- \(E\): observations, traces, and evidence provenance;
-- \(V\): validation judgments and their limitations;
-- \(\Delta\): proposed, tested, or retained changes.
+- $O$: objective, constraints, and acceptance criteria;
+- $S$: current state and structural context;
+- $R$: localized residuals and unresolved unknowns;
+- $M$: candidate or selected methods;
+- $G$: grammar operators and generative search policy;
+- $P$: compiled plan and calling graph;
+- $A$: action authority, budgets, and safety envelope;
+- $E$: observations, traces, and evidence provenance;
+- $V$: validation judgments and their limitations;
+- $\Delta$: proposed, tested, or retained changes.
 
 A controller iterates:
 
-\[
-(O,S,R) \rightarrow \operatorname{Servo/Generate}
-\rightarrow P \rightarrow \operatorname{AuthorizedExecute}
-\rightarrow (E,V,R') \rightarrow \operatorname{Revise/Retain}.
-\]
+$$
+(O,S,R) \rightarrow \mathrm{Servo/Generate}
+\rightarrow P \rightarrow \mathrm{AuthorizedExecute}
+\rightarrow (E,V,R') \rightarrow \mathrm{Revise/Retain}.
+$$
 
 This is a conceptual architecture, not a proof of convergence.
 
@@ -197,7 +197,7 @@ The hypothesis is that a common representation lowers the cost of transferring *
 
 ### 4.1 Servo decision outcomes
 
-For a coding task \(T\), Method Servo may return:
+For a coding task $T$, Method Servo may return:
 
 | Outcome | Meaning | Example |
 |---|---|---|
@@ -305,11 +305,11 @@ A prompt can carry an executable task slice, but it is not the source of truth. 
 
 The Calling Graph represents nodes and dependencies:
 
-\[
+$$
 CG=(N,E_c,\mathcal{C})
-\]
+$$
 
-where \(N\) are actions, \(E_c\) are dependency or control edges, and \(\mathcal{C}\) are contracts attached to nodes.
+where $N$ are actions, $E_c$ are dependency or control edges, and $\mathcal{C}$ are contracts attached to nodes.
 
 A node can be:
 
@@ -344,11 +344,11 @@ A task can be decomposed into smaller nodes when a failure is localized, or aggr
 
 A heuristic value model may help rank permitted probes:
 
-\[
+$$
 U(a)=p_aV_a-(1-p_a)L_a-C_a+\lambda I_a.
-\]
+$$
 
-Here \(p_a\) is an uncertain success estimate, \(V_a\) expected benefit, \(L_a\) failure loss, \(C_a\) cost, and \(I_a\) information value. The equation is illustrative, not a calibrated risk model.
+Here $p_a$ is an uncertain success estimate, $V_a$ expected benefit, $L_a$ failure loss, $C_a$ cost, and $I_a$ information value. The equation is illustrative, not a calibrated risk model.
 
 **No utility score can override a hard authorization gate.**
 

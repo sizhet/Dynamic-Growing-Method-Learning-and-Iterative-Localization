@@ -43,17 +43,17 @@ In scope: candidate generation, operator semantics, applicability checks, search
 
 Let a method be a typed, versioned object
 
-\[
+$$
 M=(I,O,P,A,G,F,E,V),
-\]
+$$
 
 where `I` is input contract, `O` output contract, `P` preconditions, `A` action/control structure, `G` guarantees and invariants, `F` known failure boundaries, `E` evidence/provenance, and `V` version/lineage. Some fields may remain explicitly unknown.
 
 Let a problem context be `Q`, a localized residual be `R`, a candidate delta be `Δ`, and an operator be `g`. Candidate synthesis is
 
-\[
+$$
 \widehat M'=g(M_1,\ldots,M_k;\Delta\mid Q,R),
-\]
+$$
 
 with a separate validation process deciding whether the candidate can advance in status.
 
@@ -266,17 +266,17 @@ Pre-confidence should not be reduced to a requirement that every candidate have 
 
 For candidate `a`, an illustrative ranking model is:
 
-\[
+$$
 U(a)=p_aV_a-(1-p_a)L_a-C_a+\lambda I_a,
-\]
+$$
 
 where `p` is an estimated success likelihood, `V` benefit, `L` failure loss, `C` cost, and `I` information value. This is **not** an execution authorization rule. High-impact actions must satisfy independent hard constraints; estimates may be uncalibrated, and information value must not be double-counted.
 
 Operator budgets may be adapted as evidence accumulates:
 
-\[
+$$
 q_t(g\mid Q,R,E_t,B_t), \quad g\in\{G1,G2,G3,G4\}.
-\]
+$$
 
 Here `q` is a selection weight or policy, not necessarily a probabilistic confidence measure. An initial G1-heavy allocation is a **hypothesis to test**, not an established optimum.
 
@@ -301,10 +301,10 @@ stop_reason: null
 
 Grammar selection should not require that all possible method indexes be precomputed. For a multi-attribute method object, the BU can use known attributes to find or probe unknown ones:
 
-\[
+$$
 K_t \rightarrow I_t(K_t,U_t) \rightarrow C_t
 \rightarrow Probe_t \rightarrow K_{t+1}.
-\]
+$$
 
 `K` denotes known attributes, `U` uncertain attributes, `I` an on-demand index, and `C` a candidate set. The system should first reuse an existing index, then adapt one, and only then generate a new temporary index. Indexes may encode structural similarity, input/output contracts, constraints, dependencies, and failure patterns—not merely semantic embedding proximity.
 
@@ -332,9 +332,9 @@ A local BU should be able to retrieve methods, construct indexes, generate candi
 
 Each local task should carry a contract:
 
-\[
+$$
 T=(Goal,Scope,Budget,Authority,Stop,Return).
-\]
+$$
 
 Escalation is appropriate for permission boundaries, unresolved cross-BU conflicts, material contract changes, high-impact risk, or exhausted local resources—not novelty alone.
 

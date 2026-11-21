@@ -87,9 +87,9 @@ A small exploration budget may be reserved for serendipitous discovery even when
 
 Each exploratory thread must receive a bounded task contract:
 
-\[
+$$
 T_e=(Goal,Scope,Budget,Authority,Stop,Return,Provenance).
-\]
+$$
 
 - **Goal:** the question, counterexample, transfer hypothesis, or representational uncertainty to investigate.
 - **Scope:** admissible methods, objects, datasets, domains, and tools.
@@ -205,13 +205,13 @@ Possible triggers include: repeated residuals, suspiciously high confidence with
 
 ### 4.2 Priority and expected value
 
-For a proposed thread \(e\), a *heuristic* priority score may be:
+For a proposed thread $e$, a *heuristic* priority score may be:
 
-\[
+$$
 S(e)=\alpha I(e)+\beta V(e)+\gamma D(e)-\delta C(e)-\epsilon R(e)-\zeta O(e),
-\]
+$$
 
-where \(I\) is expected information gain, \(V\) expected downstream usefulness, \(D\) diversity or coverage gain, \(C\) resource cost, \(R\) risk, and \(O\) opportunity cost. Weights are experimental policy parameters, not calibrated constants. Hard safety and permission constraints must be checked before this ranking.
+where $I$ is expected information gain, $V$ expected downstream usefulness, $D$ diversity or coverage gain, $C$ resource cost, $R$ risk, and $O$ opportunity cost. Weights are experimental policy parameters, not calibrated constants. Hard safety and permission constraints must be checked before this ranking.
 
 Estimating information gain is itself uncertain. Early implementations may use coarse ordinal categories (low/medium/high) rather than spurious numerical precision.
 
@@ -255,11 +255,11 @@ It must not unilaterally change global policy, grant itself new privileges, modi
 
 A root escalation can be modeled as:
 
-\[
+$$
 Escalate(x)=AuthorityExceeded(x)\lor RiskGate(x)\lor
 CrossBUConflict(x)\lor GlobalBudgetConflict(x)\lor
 ContractChange(x)\lor LocalExhaustion(x).
-\]
+$$
 
 The predicate is a policy design sketch. **Novelty(x)** alone is intentionally absent. A novel but bounded issue can remain local.
 

@@ -88,9 +88,9 @@ The Method Servo is responsible for method supply and applicability judgment. Th
 
 Let an object be represented by a set of attributes and relations:
 
-\[
+$$
 O=(A,R,P), \qquad A=\{a_1,\ldots,a_n\}
-\]
+$$
 
 where `R` denotes relations between attributes or objects, and `P` denotes provenance. Each attribute should have both a **value state** and an **evidence state**.
 
@@ -129,9 +129,9 @@ The schema is illustrative; production implementations should use typed fields, 
 
 Known attributes may constrain unknown ones through relational structure:
 
-\[
-\mathcal{C}(A,R,E) \Rightarrow \operatorname{Candidates}(a_u)
-\]
+$$
+\mathcal{C}(A,R,E) \Rightarrow \mathrm{Candidates}(a_u)
+$$
 
 However, a relation or correlation is not proof of an attribute's value. The system must distinguish logical entailment, empirical prediction, analogy, and speculative suggestion.
 
@@ -141,10 +141,10 @@ However, a relation or correlation is not proof of an attribute's value. The sys
 
 A useful service interface is:
 
-\[
-\operatorname{Servo}(T,S,E,\mathcal{M},B,\Pi)
+$$
+\mathrm{Servo}(T,S,E,\mathcal{M},B,\Pi)
 \rightarrow (C,D,U,Q,L)
-\]
+$$
 
 where:
 
@@ -190,10 +190,10 @@ The method registry should contain input/output contracts, invariants, dependenc
 
 Semantic similarity is one useful signal, but it is not a sufficient applicability test. Candidate ranking may combine:
 
-\[
+$$
 S(M,T)=w_sS_{semantic}+w_rS_{relational}+w_cS_{contract}
 +w_eS_{evidence}-w_fR_{failure}-w_kC_{adaptation}
-\]
+$$
 
 This is a **design scoring function**, not a measured formula. Weights and normalization must be calibrated or evaluated experimentally. Hard preconditions, permissions, and incompatibilities must be checked separately rather than compensated by a high soft score.
 
@@ -205,11 +205,11 @@ This is a **design scoring function**, not a measured formula. Weights and norma
 
 Instead of maintaining every possible index in advance, the system constructs a **task-local index** only when an uncertain attribute is decision-relevant.
 
-\[
+$$
 K_t \xrightarrow{\text{localization}} I_t(K_t,U_t,R_t)
 \xrightarrow{\text{candidate search}} C_t
 \xrightarrow{\text{probe}} E_{t+1}
-\]
+$$
 
 Here `K_t` is the set of known attributes, `U_t` uncertain attributes, `R_t` relational constraints, and `I_t` the on-demand index. The index is a search aid; it need not yield a unique answer.
 
@@ -255,10 +255,10 @@ Each index should record its source objects, scope, creation reason, freshness c
 
 For candidate probe `q`, a possible decision rule is:
 
-\[
+$$
 q^*=\arg\max_{q\in\mathcal{Q}_{allowed}}
-\bigl[\operatorname{EVI}(q)-\lambda C(q)-\mu R(q)\bigr]
-\]
+\bigl[\mathrm{EVI}(q)-\lambda C(q)-\mu R(q)\bigr]
+$$
 
 `EVI` denotes expected value of information relative to the actual decision, not merely reduction in entropy. The expression is illustrative; estimated information value can be noisy and should be assessed against simple baselines such as cheapest-first probing.
 
@@ -272,9 +272,9 @@ A probe must declare: question, observable, test oracle, cost cap, authority, st
 
 Each local Servo request carries:
 
-\[
+$$
 \mathcal{T}=(Goal,Scope,Budget,Authority,Stop,Return)
-\]
+$$
 
 `Goal` defines the decision to support; `Scope` defines permitted objects and methods; `Budget` caps work; `Authority` specifies allowed actions; `Stop` gives termination rules; and `Return` specifies the required evidence and residual report.
 

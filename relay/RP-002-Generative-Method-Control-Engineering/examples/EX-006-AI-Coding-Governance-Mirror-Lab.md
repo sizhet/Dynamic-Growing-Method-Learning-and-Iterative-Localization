@@ -308,11 +308,11 @@ The execution prompt should carry the node contract, allowed paths, tool boundar
 
 Confidence governs **which permitted action is worth trying**; it does not authorize execution.
 
-For an eligible probe \(a\), an illustrative decision score is:
+For an eligible probe $a$, an illustrative decision score is:
 
-\[
+$$
 U(a)=p_a V_a-(1-p_a)L_a-C_a+\lambda I_a.
-\]
+$$
 
 These are uncertain estimates, not validated probabilities. Hard policy gates apply first.
 

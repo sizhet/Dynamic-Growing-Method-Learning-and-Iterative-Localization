@@ -291,11 +291,11 @@ Path identity must include method version, delta, relevant state, and evidence l
 
 The controller evaluates **eligible** candidates; it does not use confidence to grant authority. A conceptual ranking score is:
 
-\[
+$$
 U(c)=\widehat{p}_c V_c-(1-\widehat{p}_c)L_c-C_c+\lambda I_c,
-\]
+$$
 
-where \(\widehat{p}_c\) is an uncertain success estimate, \(V_c\) benefit, \(L_c\) failure loss, \(C_c\) probe cost, and \(I_c\) expected information value. This is a heuristic for research, not a calibrated risk model.
+where $\widehat{p}_c$ is an uncertain success estimate, $V_c$ benefit, $L_c$ failure loss, $C_c$ probe cost, and $I_c$ expected information value. This is a heuristic for research, not a calibrated risk model.
 
 | Candidate | Potential benefit | Principal risk | Preferred next action |
 |---|---|---|---|

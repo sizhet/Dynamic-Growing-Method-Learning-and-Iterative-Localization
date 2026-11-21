@@ -49,15 +49,15 @@ This document does not prescribe a universal attribute ontology, guarantee ident
 
 Represent a task-relevant object as
 
-\[
+$$
 O=(\mathrm{id},\mathrm{type},A,E,V),\qquad A=\{a_1,\ldots,a_n\},
-\]
+$$
 
 where `A` is the attribute set, `E` is evidence provenance, and `V` is the object/schema version. Each attribute is a record, not merely a value:
 
-\[
+$$
 a_i=(name,value,status,source,confidence,validity,dependencies).
-\]
+$$
 
 ### 2.1 Attribute states
 
@@ -76,9 +76,9 @@ A confidence score, where used, must be associated with a defined event and cali
 
 An on-demand index is a temporary or persistent mapping from **known structural features** to candidate sources, method records, or discriminating probes:
 
-\[
+$$
 I_t:K_t\longrightarrow \mathcal{P}(Candidates\cup Probes).
-\]
+$$
 
 The local controller may choose `REUSE_INDEX`, `ADAPT_INDEX`, `CREATE_INDEX`, or `NO_INDEX`. A probe is an authorized action expected to reduce decision-relevant uncertainty, not necessarily to recover a unique value.
 
@@ -407,11 +407,11 @@ A useful method delta might be “check parameter sensitivity before recommendin
 
 Suppose two implementations produce the same outputs for every permitted read-only observation, but one uses an internal retry queue and the other uses a synchronous replay mechanism. The internal mechanism cannot be determined from the allowed observations alone.
 
-Let hypotheses \(H_1\) and \(H_2\) satisfy
+Let hypotheses $H_1$ and $H_2$ satisfy
 
-\[
+$$
 \forall q\in Q_{allowed},\quad P(o\mid q,H_1)=P(o\mid q,H_2).
-\]
+$$
 
 Then the permitted probes cannot discriminate between them. The controller should return:
 
