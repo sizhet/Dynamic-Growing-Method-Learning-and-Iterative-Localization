@@ -59,9 +59,9 @@ We use a non-preemptive, independent-job scheduling toy problem with two identic
 
 For schedule `S`, let `L_m(S)` be the sum of job durations assigned to machine `m`, and define:
 
-\[
-\operatorname{makespan}(S)=\max_{m\in\{M1,M2\}}L_m(S).
-\]
+$$
+\mathrm{makespan}(S)=\max_{m\in\{M1,M2\}}L_m(S).
+$$
 
 A valid single-move operation `move(Ji, Mx, My)` must preserve unique assignment, compatibility, and any declared move limit. The validator calculates loads from the assignments rather than trusting a recorded `state_b`.
 
