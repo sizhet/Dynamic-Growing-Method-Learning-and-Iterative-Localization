@@ -32,9 +32,9 @@ The architecture is a working hypothesis, not a fixed BU taxonomy. A function ma
 
 A planning root can originate externally (human instruction, API, environmental event) or internally (observed gap, failure, opportunity, capability deficit, or improvement objective):
 
-\[
+$$
 Q_{root} \in Q_{external} \cup Q_{endogenous}.
-\]
+$$
 
 The Question Generation BU is a proposed **source and candidate-selection interface**, not a prerequisite for the first end-to-end test. AQSI supplies relevant conceptual background for autonomous questioning. Its first contract is deliberately minimal:
 
@@ -59,17 +59,17 @@ Self-evolution must be gated by held-out evaluations, traceable changes, regress
 
 Represent a search request as
 
-\[
+$$
 Search(q,g,p,b,C),
-\]
+$$
 
 where `q` is the query, `g` the granularity, `p` the perspective, `b` the resource budget, and `C` the constraints. Coarse search retrieves method families; medium search retrieves specific representations or strategies; fine search retrieves operations, parameter choices, counterexamples, or repairs. Perspectives can include cost, robustness, feasibility, explainability, data requirements, and risk.
 
 An adaptive controller may propose
 
-\[
+$$
 (g_{t+1},p_{t+1},b_{t+1})=\pi(q,E_t,R_t,C_t),
-\]
+$$
 
 with evidence `E_t` and observed residuals `R_t`. This equation is a **design abstraction**, not a trained or validated policy. Early implementation may use a transparent rule table. Search stops on adequate evidence, exhausted budget, diminishing expected benefit, or escalation conditions. Always log settings, results, cost, and reason for stopping.
 
@@ -79,9 +79,9 @@ The proposed CCC family includes: **positive/conjugate** convergence across unal
 
 For hard constraints only, a conceptual candidate-set update is:
 
-\[
+$$
 \Omega^*=(\bigcap_i S_i)\setminus(\bigcup_j E_j).
-\]
+$$
 
 This is **not** a faithful representation of uncertain evidence. In real applications, each exclusion must carry a predicate, context, scope, confidence, and provenance. A failure in one region does not justify deleting a method globally. Whether exclusion should formally be classified as a variant of Unaligned AND or as a peer operator under a broader CCC umbrella is left open. A minimal test compares positive-only, negative-only, and alternating policies under identical budgets.
 
@@ -89,9 +89,9 @@ This is **not** a faithful representation of uncertain evidence. In real applica
 
 For a perspective-dependent scalar field `f_p(x)`, define the sublevel set at threshold `h`:
 
-\[
+$$
 W_h=\{x\mid f_p(x)\le h\}.
-\]
+$$
 
 As the threshold rises, connected components emerge and merge, giving a multi-scale clustering or localization view. This relates to established watershed, single-linkage, merge-tree, and 0-dimensional persistence ideas. The proposed research increment is **Servo-guided choice of perspective, scalar measure, resolution, and threshold schedule**, not a claim that threshold flooding is new. Biological plausibility and evolutionary priority are separate hypotheses requiring evidence. This method is an optional extension, not a dependency of the MVP.
 
@@ -99,15 +99,15 @@ As the threshold rises, connected components emerge and merge, giving a multi-sc
 
 The basic record is
 
-\[
+$$
 SOS=(S_A,O,S_B),
-\]
+$$
 
 where `S_A` is a starting state, `O` an operation or method, and `S_B` an observed resulting state. The extended engineering record is
 
-\[
+$$
 T=(S_A,O,S_B,C,E,V),
-\]
+$$
 
 where `C` holds context/preconditions, `E` evidence/provenance, and `V` validation outcome. **Include failed and partial transitions**, not just successes.
 
