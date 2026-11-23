@@ -32,41 +32,41 @@ A method-learning system rarely selects a method from a complete, perfectly alig
 
 ### 3.1 Positive CCC: cross-perspective support
 
-For a candidate universe \(\Omega\) and hard support sets \(S_i\), a simple conjunction is:
+For a candidate universe $\Omega$ and hard support sets $S_i$, a simple conjunction is:
 
-\[
+$$
 \Omega_{+}=\bigcap_{i=1}^{m} S_i.
-\]
+$$
 
-This is only a useful special case. Unaligned perspectives often require mapping \(\phi_i\) into a shared comparison frame, preserving uncertainty and provenance. In the soft-evidence case, use a candidate score \(s_{+}(c\mid q,p_i)\) rather than claiming a Boolean intersection. A positive score does **not** establish causal transferability or execution success.
+This is only a useful special case. Unaligned perspectives often require mapping $\phi_i$ into a shared comparison frame, preserving uncertainty and provenance. In the soft-evidence case, use a candidate score $s_{+}(c\mid q,p_i)$ rather than claiming a Boolean intersection. A positive score does **not** establish causal transferability or execution success.
 
 ### 3.2 Negative CCC: scoped exclusion (*skirt trimming*)
 
-For verified hard-invalid regions \(E_j\):
+For verified hard-invalid regions $E_j$:
 
-\[
+$$
 \Omega_{-}=\Omega\setminus\bigcup_{j=1}^{n} E_j.
-\]
+$$
 
-But a failed instance usually supports only a *scoped* statement: “candidate \(c\) fails when prerequisite \(r\) is absent under context \(k\).” It does not establish that \(c\) is globally invalid. Therefore each negative record MUST state its target, scope, evidence, and validation status. Unverified counterexamples cause penalties or requests for tests, not permanent deletion.
+But a failed instance usually supports only a *scoped* statement: “candidate $c$ fails when prerequisite $r$ is absent under context $k$.” It does not establish that $c$ is globally invalid. Therefore each negative record MUST state its target, scope, evidence, and validation status. Unverified counterexamples cause penalties or requests for tests, not permanent deletion.
 
 ### 3.3 Alternating CCC: support → falsification → relocalization
 
 A bounded loop alternates retrieval of promising candidates with adversarial checks and localization of discovered failures:
 
-\[
-C_{t+1}=\operatorname{Refine}(C_t,E_t^{+},E_t^{-},P_t,B_t).
-\]
+$$
+C_{t+1}=\mathrm{Refine}(C_t,E_t^{+},E_t^{-},P_t,B_t).
+$$
 
-Here \(P_t\) is the active perspective set and \(B_t\) the remaining budget. Refinement may **re-rank, split, relax, exclude, or restore** candidates. This is not necessarily a monotonically shrinking set: perspective changes or corrected evidence may reintroduce a candidate. All such changes should be logged.
+Here $P_t$ is the active perspective set and $B_t$ the remaining budget. Refinement may **re-rank, split, relax, exclude, or restore** candidates. This is not necessarily a monotonically shrinking set: perspective changes or corrected evidence may reintroduce a candidate. All such changes should be logged.
 
 ## 4. Important mathematical distinction
 
 Positive conjunction and negative exclusion can be composed in a hard-constraint model:
 
-\[
+$$
 \Omega^*=\left(\bigcap_i S_i\right)\setminus\left(\bigcup_j E_j\right).
-\]
+$$
 
 However, **Negative CCC is not automatically a special case of Unaligned AND**. Unaligned AND may denote alignment of multiple supporting constraints, whereas exclusion uses refutation, complement, or incompatibility. RP-003 proposes a *shared interface*, not an unproven equivalence theorem. Formal equivalence requires separately stated semantics and proof.
 
@@ -136,13 +136,13 @@ This is an interface sketch, not a promise of a particular implementation. Resid
 
 ## 9. Relation to SOS and CEVI
 
-For a historical transition \(T=(S_A,O,S_B,C,E,V)\), Positive CCC can identify transitions with compatible source state, desired change direction, and operation prerequisites. Negative CCC can reject a transfer when a critical invariant is violated. CEVI-style contextual matching helps specify **which perspective and conditions** make a comparison meaningful. Similarity of \(\Delta S\) alone does not prove that the operation causes the desired change in the new context.
+For a historical transition $T=(S_A,O,S_B,C,E,V)$, Positive CCC can identify transitions with compatible source state, desired change direction, and operation prerequisites. Negative CCC can reject a transfer when a critical invariant is violated. CEVI-style contextual matching helps specify **which perspective and conditions** make a comparison meaningful. Similarity of $\Delta S$ alone does not prove that the operation causes the desired change in the new context.
 
 Suggested transfer score components (not calibrated probabilities):
 
-\[
+$$
 Score(T,q)=w_a M_A+w_b M_B+w_d M_{\Delta}+w_o M_O-w_r Risk.
-\]
+$$
 
 All weights, metrics, and thresholds must be selected or learned against held-out tasks; never interpret an arbitrary aggregate as verified success likelihood.
 

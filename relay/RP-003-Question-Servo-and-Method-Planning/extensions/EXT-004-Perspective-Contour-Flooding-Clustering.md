@@ -19,15 +19,15 @@ The originating intuition is simple: choose a Perspective Measure, draw contours
 
 ## 2. Formal problem statement
 
-Let a finite candidate set be \(X=\{x_1,\ldots,x_n\}\). A perspective \(p\) defines a measurable scalar field \(f_p:X\to\mathbb R\), with smaller values interpreted as lower terrain. A neighborhood relation \(G_p=(X,E_p)\) defines which observations can connect. For water level \(h\), define the flooded subgraph
+Let a finite candidate set be $X=\{x_1,\ldots,x_n\}$. A perspective $p$ defines a measurable scalar field $f_p:X\to\mathbb R$, with smaller values interpreted as lower terrain. A neighborhood relation $G_p=(X,E_p)$ defines which observations can connect. For water level $h$, define the flooded subgraph
 
-\[
+$$
 G_{p,h}=G_p[\{x\in X:f_p(x)\le h\}].
-\]
+$$
 
-The clusters at threshold \(h\) are the connected components of \(G_{p,h}\). As \(h\) rises, components appear and merge. With a **fixed** graph and scalar field, this generates a nested filtration; existing components cannot split as the threshold increases. This is a sublevel-set construction. A high-value-first interpretation uses superlevel sets, reversing the inequality.
+The clusters at threshold $h$ are the connected components of $G_{p,h}$. As $h$ rises, components appear and merge. With a **fixed** graph and scalar field, this generates a nested filtration; existing components cannot split as the threshold increases. This is a sublevel-set construction. A high-value-first interpretation uses superlevel sets, reversing the inequality.
 
-**Crucial distinction:** contour values alone do not determine clusters. Connectivity, discretization, and tie handling are indispensable. If \(G_p\) changes during a sweep, the nesting guarantee can fail; treat each topology revision as a new run.
+**Crucial distinction:** contour values alone do not determine clusters. Connectivity, discretization, and tie handling are indispensable. If $G_p$ changes during a sweep, the nesting guarantee can fail; treat each topology revision as a new run.
 
 ## 3. What a Perspective Measure means
 
@@ -38,7 +38,7 @@ A perspective must be operationally specified, not just named. A Perspective Con
 | `perspective_id` | Stable identifier and version |
 | `target` | What is being clustered: states, method slices, SOS records, gaps, etc. |
 | `feature_map` | Data-to-feature transformation |
-| `scalar_measure` | Definition and direction of \(f_p\) |
+| `scalar_measure` | Definition and direction of $f_p$ |
 | `neighborhood_rule` | Graph construction and parameters |
 | `normalization` | Scale calibration across observations |
 | `constraints` | Prohibited links, hard boundaries, admissible domain |
@@ -50,8 +50,8 @@ A perspective may emphasize cost, risk, feasibility, structural similarity, resi
 ## 4. Water-level process
 
 1. **Construct:** select observations, perspective, scalar field, and fixed neighborhood graph.
-2. **Order:** sort distinct scalar levels \(h_1<\cdots<h_m\).
-3. **Activate:** at each level, add vertices with \(f_p(x)\le h_i\).
+2. **Order:** sort distinct scalar levels $h_1<\cdots<h_m$.
+3. **Activate:** at each level, add vertices with $f_p(x)\le h_i$.
 4. **Connect:** add edges whose endpoints are both active.
 5. **Track:** record component births, memberships, and merge events.
 6. **Select:** choose a threshold or a persistent hierarchy level using declared criteria.
@@ -77,11 +77,11 @@ These are **candidate uses**, not requirements for the minimum learning loop.
 
 A future Servo may choose a tuple
 
-\[
+$$
 u_t=(p_t,g_t,h_t,b_t),
-\]
+$$
 
-where \(p\) is perspective, \(g\) is granularity / graph resolution, \(h\) is threshold, and \(b\) is search budget. Feedback may suggest revising any component. Each revision must be logged as a new configuration, so experiments do not accidentally compare incomparable filtrations.
+where $p$ is perspective, $g$ is granularity / graph resolution, $h$ is threshold, and $b$ is search budget. Feedback may suggest revising any component. Each revision must be logged as a new configuration, so experiments do not accidentally compare incomparable filtrations.
 
 Minimal request:
 
@@ -123,22 +123,22 @@ This integration is a hypothesis about efficient search organization. CCC's logi
 
 ## 8. SOS and CEVI interaction
 
-An SOS transition record \((S_A,O,S_B)\) can be represented by source-state, destination-state, operation, or change-signature features. PCFC could group records using one of these perspectives. A cluster of similar change signatures can help propose candidate operations for transfer.
+An SOS transition record $(S_A,O,S_B)$ can be represented by source-state, destination-state, operation, or change-signature features. PCFC could group records using one of these perspectives. A cluster of similar change signatures can help propose candidate operations for transfer.
 
 However, cluster membership **does not prove** contextual equivalence, precondition compatibility, causal transferability, or safety. CEVI-guided matching and explicit validation must follow retrieval. Candidate operations should carry scores, supporting cases, failure cases, and the scope of any relaxed comparison.
 
 ## 9. A small reproducible example
 
-Take six observations with fixed chain edges \((a,b),(b,c),(c,d),(d,e),(e,f)\), and scalar heights:
+Take six observations with fixed chain edges $(a,b),(b,c),(c,d),(d,e),(e,f)$, and scalar heights:
 
 | Vertex | a | b | c | d | e | f |
 |---|---:|---:|---:|---:|---:|---:|
 | Height | 1 | 2 | 5 | 1 | 2 | 6 |
 
-- At \(h=1\): components \(\{a\}\), \(\{d\}\).
-- At \(h=2\): components \(\{a,b\}\), \(\{d,e\}\).
-- At \(h=5\): vertex \(c\) connects the two, producing \(\{a,b,c,d,e\}\).
-- At \(h=6\): vertex \(f\) joins the component.
+- At $h=1$: components $\{a\}$, $\{d\}$.
+- At $h=2$: components $\{a,b\}$, $\{d,e\}$.
+- At $h=5$: vertex $c$ connects the two, producing $\{a,b,c,d,e\}$.
+- At $h=6$: vertex $f$ joins the component.
 
 This example illustrates births and mergers; it does not demonstrate predictive advantage. The graph topology is deliberately explicit, because a threshold without connectivity cannot reproduce the result.
 

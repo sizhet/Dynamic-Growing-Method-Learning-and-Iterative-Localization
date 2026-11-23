@@ -29,9 +29,9 @@ The **root question** need not be supplied by a human. New questions can emerge 
 
 Let the set of candidate root tasks be:
 
-\[
+$$
 \mathcal Q_{root}=\mathcal Q_{external}\cup\mathcal Q_{endogenous}.
-\]
+$$
 
 External questions may come from humans, other agents, organizational requirements, or environmental events. Endogenous questions may be proposed from observed discrepancies, unmet validation criteria, low-confidence decisions, unsuccessful transfers, resource inefficiency, or Servo performance regressions.
 
@@ -99,9 +99,9 @@ Question generation and question selection are distinct operations. A language m
 
 A preliminary priority heuristic may be written as:
 
-\[
+$$
 Priority(q)=\frac{Value(q)\cdot Relevance(q)\cdot Feasibility(q)}{EstimatedCost(q)+\epsilon}.
-\]
+$$
 
 This is **not** a calibrated probability, safety guarantee, or validated scoring model. Scores should be interpreted as rough comparative signals, with uncertainty reported. Hard constraints—authorization, safety, data access, resource ceilings, and prohibited actions—must be checked separately rather than traded against high scores.
 

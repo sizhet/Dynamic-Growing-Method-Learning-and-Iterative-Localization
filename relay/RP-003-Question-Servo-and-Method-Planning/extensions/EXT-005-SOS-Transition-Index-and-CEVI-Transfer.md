@@ -48,9 +48,9 @@ The architecture is intentionally provisional: **Minimum Viable Structure, Maxim
 
 ### 3.1 Canonical SOS
 
-\[
+$$
 SOS_i=(S_{A,i}, O_i, S_{B,i})
-\]
+$$
 
 - **State A:** recorded pre-operation state, including the relevant representation and measurement conditions.
 - **Operation:** action, policy, algorithm, intervention, or method fragment applied between states.
@@ -58,25 +58,25 @@ SOS_i=(S_{A,i}, O_i, S_{B,i})
 
 The SOS triplet is the conceptual kernel. The engineering record adds context and evidence:
 
-\[
+$$
 T_i=(S_{A,i},O_i,S_{B,i},C_i,E_i,V_i)
-\]
+$$
 
-Here \(C_i\) contains constraints, assumptions, environment, and perspective; \(E_i\) contains provenance and supporting/contradictory observations; and \(V_i\) records validation status. The added fields are not a claim that every domain shares a universal state schema.
+Here $C_i$ contains constraints, assumptions, environment, and perspective; $E_i$ contains provenance and supporting/contradictory observations; and $V_i$ records validation status. The added fields are not a claim that every domain shares a universal state schema.
 
 ### 3.2 Transition signature
 
 A **transition signature** is a task-relative description of change:
 
-\[
+$$
 \tau_i^{(p)}=\phi_p(S_{B,i})-\phi_p(S_{A,i}),
-\]
+$$
 
-where \(\phi_p\) is a declared perspective-specific representation. The subtraction is meaningful only when the representation supports it. For categorical or graph states, the signature may instead be an edit sequence, predicate change set, constraint delta, or typed transformation descriptor:
+where $\phi_p$ is a declared perspective-specific representation. The subtraction is meaningful only when the representation supports it. For categorical or graph states, the signature may instead be an edit sequence, predicate change set, constraint delta, or typed transformation descriptor:
 
-\[
-\tau_i^{(p)}=\operatorname{Diff}_p(S_{A,i},S_{B,i}).
-\]
+$$
+\tau_i^{(p)}=\mathrm{Diff}_p(S_{A,i},S_{B,i}).
+$$
 
 **Do not silently subtract incompatible quantities or equate a shared numerical direction with shared causality.**
 
@@ -115,11 +115,11 @@ For an MVP, use a small JSONL/SQLite corpus and explicit feature extractors:
 
 A request can be expressed as:
 
-\[
+$$
 q=(S_{now},G,\Delta^*,C^*,P,B),
-\]
+$$
 
-where \(G\) is the target or goal, \(\Delta^*\) is the desired change, \(C^*\) the hard/soft constraints, \(P\) the perspective set, and \(B\) the search budget. Fields may be partial or unknown.
+where $G$ is the target or goal, $\Delta^*$ is the desired change, $C^*$ the hard/soft constraints, $P$ the perspective set, and $B$ the search budget. Fields may be partial or unknown.
 
 Example: “Reduce vehicle count without violating capacity or maximum ride-time limits.” A transition query can emphasize **fewer resources + preserved hard constraints**, while State-A retrieval checks fleet and demand conditions and State-B retrieval checks achieved outcomes.
 
@@ -127,17 +127,17 @@ The Servo BU may ask for missing constraints or return *insufficient evidence*. 
 
 ## 6. CEVI-guided two-ended comparison
 
-For a historical transition \(T_i\) and target task \(q\), assess separately:
+For a historical transition $T_i$ and target task $q$, assess separately:
 
-\[
-M_A=\operatorname{CEVI}(S_{now},S_{A,i}\mid p_A,c_A),
-\]
-\[
-M_B=\operatorname{CEVI}(G,S_{B,i}\mid p_B,c_B),
-\]
-\[
-M_\tau=\operatorname{Match}(\Delta^*,\tau_i\mid p_\tau,c_\tau).
-\]
+$$
+M_A=\mathrm{CEVI}(S_{now},S_{A,i}\mid p_A,c_A),
+$$
+$$
+M_B=\mathrm{CEVI}(G,S_{B,i}\mid p_B,c_B),
+$$
+$$
+M_\tau=\mathrm{Match}(\Delta^*,\tau_i\mid p_\tau,c_\tau).
+$$
 
 The three comparisons need not use the same feature space. The **CEVI boundary** must specify: purpose of comparison, perspective, granularity, tolerance/relaxation, relevant constraints, and evidence provenance.
 
@@ -156,12 +156,12 @@ A practical gate order is:
 
 A transparent candidate-ranking *heuristic* may be written as:
 
-\[
+$$
 R_i = w_A M_{A,i}+w_B M_{B,i}+w_\tau M_{\tau,i}
 +w_E E_i-w_C C_i-w_F F_i,
-\]
+$$
 
-where \(E_i\) is evidence quality, \(C_i\) adaptation cost, and \(F_i\) a penalty for relevant failure evidence. Scores must be normalized or calibrated before combining; otherwise the expression is only a design sketch. **Hard constraints are gates, not soft penalties** that can be outweighed by attractive scores.
+where $E_i$ is evidence quality, $C_i$ adaptation cost, and $F_i$ a penalty for relevant failure evidence. Scores must be normalized or calibrated before combining; otherwise the expression is only a design sketch. **Hard constraints are gates, not soft penalties** that can be outweighed by attractive scores.
 
 For the MVP, prefer a decomposed scorecard over a single opaque number:
 

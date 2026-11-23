@@ -94,15 +94,15 @@ The most practical initial target is variable-granularity, variable-perspective,
 
 Represent a search decision as:
 
-\[
+$$
  a_t=(g_t,p_t,r_t,b_t)
-\]
+$$
 
 where `g` is granularity, `p` is perspective, `r` is retrieval route, and `b` is the remaining budget. The controller observes the task and available feedback:
 
-\[
+$$
  a_{t+1}=\pi_{\theta}(q,\mathcal E_t,\mathcal R_t,\mathcal C_t)
-\]
+$$
 
 Here `q` is the task, `E` is accumulated evidence, `R` is observed residual or uncertainty, and `C` is measured cost. This is a *design notation*, not a claim that a trained optimal policy already exists.
 
