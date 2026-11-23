@@ -32,6 +32,14 @@ This specification defines a minimal, testable two-stage planning loop for botto
 
 **Principle:** Minimum Viable Structure, Maximum Observable Learning.
 
+---
+
+![Fig-004 — Two-Stage Planning Loop](../figures/Fig-004-Two-Stage-Planning-Loop.png)
+
+**Figure 4. Two-Stage Planning Loop.** TaskGraph defines what should be accomplished, while ActionGraph specifies how to accomplish it. LLM–Servo collaboration supports iterative refinement, and execution or validation failures may trigger backward revision of planning assumptions without silently relaxing authorized constraints.
+
+---
+
 ## 2. Normative language and compatibility
 
 **MUST**, **MUST NOT**, **SHOULD**, and **MAY** are normative only for implementations claiming conformance to this proposed SPEC-003 v0.1.0. The specification extends the conceptual contracts of `SPEC-001-Minimum-BU-Interfaces-and-Relay-Contracts.md` and the bounded search behavior of `SPEC-002-Adaptive-Servo-Search.md`. Where concrete fields differ across revisions, an adapter MUST preserve `trace_id`, version, provenance, budget, and validation semantics; this document does not assert that other specifications already contain identical JSON schemas.

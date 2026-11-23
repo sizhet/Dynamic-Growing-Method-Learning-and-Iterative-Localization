@@ -11,6 +11,14 @@ This specification defines a minimal, testable contract for storing and retrievi
 
 It does **not** assume that structural similarity proves causal transfer, nor that a retrieved operation is executable without independent checks. The design follows **Minimum Viable Structure, Maximum Observable Learning**.
 
+---
+
+![Fig-003 — SOS Transition Retrieval](../figures/Fig-003-SOS-Transition-Retrieval.png)
+
+**Figure 3. SOS Transition Retrieval.** Historical State-A, Operation, and State-B records are indexed to support transition-oriented retrieval. CEVI-guided comparison and context-scoped negative evidence help rank candidates, while independent validation determines whether a retrieved operation can be transferred successfully.
+
+---
+
 ## 2. Normative language and maturity
 
 **MUST**, **SHOULD**, and **MAY** specify proposed conformance requirements for this MVP, not claims of validated optimal design. Implementations may be single-process and use JSONL files and simple local indexes. Candidate techniques, including CEVI-style contextual matching, CCC, CDE and directional search, remain optional extensions unless explicitly specified as required.

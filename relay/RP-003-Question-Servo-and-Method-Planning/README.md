@@ -22,6 +22,14 @@ The research also retains three algorithmic candidates: **positive/negative/alte
 
 **This is not a claim of a completed autonomous intelligence system, nor a commitment to implement every proposed capability in the first MVP.** The immediate goal is a minimal executable and observable method-learning path.
 
+---
+
+![Fig-001 — Minimum Architecture](figures/Fig-001-RP003-Minimum-Architecture.png)
+
+**Figure 1. RP-003 Minimum Architecture.** The minimum method-learning architecture connects question intake, adaptive Servo search, two-stage planning, execution, independent validation, and method archiving. Logical BU roles do not imply separate runtime processes. Residual/Gaps ownership remains open for empirical discovery.
+  
+---
+
 ## 2. Research questions
 
 - Can a Servo search policy dynamically adjust **granularity, perspective, and budget** to improve useful retrieval under controlled cost?

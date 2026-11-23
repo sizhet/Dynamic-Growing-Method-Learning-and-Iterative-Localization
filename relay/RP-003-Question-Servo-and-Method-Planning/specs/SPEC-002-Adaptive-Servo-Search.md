@@ -10,6 +10,14 @@
 
 This specification defines a minimal, testable interface and control loop for adaptive Intelligence Servo search. The Servo selects search granularity, perspective, and budget on demand; returns ranked candidates with evidence and uncertainty; and records why it continued, refined, changed perspective, or stopped. It deliberately does not prescribe a specific retrieval engine, BU deployment boundary, or centralized Residual/Gaps manager. Its purpose is to make search behavior observable and falsifiable before building a general self-evolving intelligence system.
 
+---
+
+![Fig-002 — Adaptive Servo Search](../figures/Fig-002-Adaptive-Servo-Search.png)
+
+**Figure 2. Adaptive Servo Search.** The Servo controller adjusts search granularity, perspective, retrieval strategy, and budget according to observed feedback. Candidate retrieval, constraint feasibility, and validated success remain distinct stages.
+
+---
+
 ## 1. Scope and normative language
 
 **MUST** indicates an MVP conformance requirement; **SHOULD** indicates a recommended practice; **MAY** indicates an optional extension. These are local research-contract terms, not standards-body assertions.

@@ -11,6 +11,14 @@ This lab tests whether a minimal Intelligence Servo can select search granularit
 
 **Guiding principle:** Minimum Viable Structure, Maximum Observable Learning.
 
+---
+
+![Fig-002 — Adaptive Servo Search](../figures/Fig-002-Adaptive-Servo-Search.png)
+
+**Figure 2. Adaptive Servo Search.** The Servo controller adjusts search granularity, perspective, retrieval strategy, and budget according to observed feedback. Candidate retrieval, constraint feasibility, and validated success remain distinct stages.
+
+---
+
 ## 1. Scope and research questions
 
 The lab asks:

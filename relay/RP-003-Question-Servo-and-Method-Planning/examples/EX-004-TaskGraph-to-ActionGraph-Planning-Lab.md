@@ -15,6 +15,14 @@ The primary hypothesis is **not** that more planning stages automatically improv
 
 **Minimum Viable Structure, Maximum Observable Learning.** The MVP uses one orchestration process, one LLM adapter (which may be stubbed), one Servo retrieval adapter, one deterministic executor/simulator, one independent validator, and append-only JSONL logs. No autonomous multi-agent deployment is required.
 
+---
+
+![Fig-004 — Two-Stage Planning Loop](../figures/Fig-004-Two-Stage-Planning-Loop.png)
+
+**Figure 4. Two-Stage Planning Loop.** TaskGraph defines what should be accomplished, while ActionGraph specifies how to accomplish it. LLM–Servo collaboration supports iterative refinement, and execution or validation failures may trigger backward revision of planning assumptions without silently relaxing authorized constraints.
+
+---
+
 ## 2. Normative references and scope
 
 - `specs/SPEC-001-Minimum-BU-Interfaces-and-Relay-Contracts.md`: message envelopes, traceability, validation, boundedness, and authorization.

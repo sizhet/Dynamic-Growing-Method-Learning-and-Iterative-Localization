@@ -12,6 +12,14 @@
 
 This Relay Piece proposes an intentionally small engineering foundation for bottom-up method learning. It integrates (1) a Question Generation Brain Unit (BU) that can originate candidate tasks beyond human prompts, (2) an Intelligence Servo BU that retrieves and adapts methods using variable granularity, perspective, and on-demand search, and (3) a two-stage planning loop that transforms TaskGraph/PRD into ActionGraph/ERD/Prompt artifacts. Three optional algorithmic extensions are examined: positive/negative/alternating CCC, perspective contour-flooding clustering, and State–Operation–State (SOS) transition retrieval supported by contextual, bounded matching (CEVI). The immediate goal is not a complete autonomous intelligence architecture. It is a traceable minimum loop that can be compared against baselines, falsified, and revised. **Minimum Viable Structure, Maximum Observable Learning** is the governing engineering principle. The location and ownership of residuals/gaps, the internal organization of Servo self-evolution, and the ultimate boundaries between BUs remain open questions.
 
+---
+
+![Fig-001 — Minimum Architecture](figures/Fig-001-RP003-Minimum-Architecture.png)
+
+**Figure 1. RP-003 Minimum Architecture.** The minimum method-learning architecture connects question intake, adaptive Servo search, two-stage planning, execution, independent validation, and method archiving. Logical BU roles do not imply separate runtime processes. Residual/Gaps ownership remains open for empirical discovery.
+  
+---
+
 ## 1. Motivation and research boundary
 
 RP-001 introduced a bottom-up method-learning loop and cooperating BUs; RP-002 investigated generative method control and engineering governance. RP-003 narrows the next step to a demonstrable runtime path. The principal problem is not whether a large architecture can be drawn, but whether a small system can: receive a question; retrieve relevant methods; produce a task specification; derive executable actions; test those actions; and retain an evidence-linked method slice for reuse.

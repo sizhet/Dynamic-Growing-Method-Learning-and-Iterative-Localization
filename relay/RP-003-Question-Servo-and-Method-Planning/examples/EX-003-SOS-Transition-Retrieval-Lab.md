@@ -12,6 +12,14 @@ This lab evaluates whether indexing *state transitions* improves the discovery o
 
 The MVP is a deterministic, local experiment: JSON/JSONL records, explicit feature extraction, bounded candidate ranking, a simple exact feasibility checker, and replayable traces. CEVI-inspired contextual matching is implemented as declared comparison rules, not as a claim of universal equivalence. **Minimum Viable Structure, Maximum Observable Learning.**
 
+---
+
+![Fig-003 — SOS Transition Retrieval](../figures/Fig-003-SOS-Transition-Retrieval.png)
+
+**Figure 3. SOS Transition Retrieval.** Historical State-A, Operation, and State-B records are indexed to support transition-oriented retrieval. CEVI-guided comparison and context-scoped negative evidence help rank candidates, while independent validation determines whether a retrieved operation can be transferred successfully.
+
+---
+
 ## 1. Research question and falsifiable hypotheses
 
 **Primary question:** Under identical candidate corpora and validation budgets, does a Transition Index recover more feasible, useful operation candidates than State-A, State-B or Operation-only retrieval?
