@@ -32,15 +32,15 @@ Given a task or planning gap, search for useful methods, cases, operations, or e
 
 A policy decision is modeled as:
 
-\[
+$$
  a_t=(g_t,p_t,b_t,r_t)
-\]
+$$
 
 where `g` is granularity, `p` perspective, `b` incremental budget, and `r` retrieval strategy/index. The controller may choose a new action based on the observed evidence and remaining budget:
 
-\[
+$$
  a_{t+1}=\pi(q,H_t,B_{remaining})
-\]
+$$
 
 This is a design abstraction, **not** a claim that a learned optimal policy already exists. The MVP may use transparent deterministic rules.
 
@@ -137,9 +137,9 @@ All loops MUST terminate under configured finite limits, including when retrieva
 
 A candidate MAY have separate components for relevance, constraint feasibility, contextual compatibility, support, contradiction, uncertainty, and estimated verification cost. A simple experimental score can be:
 
-\[
+$$
  S(c\mid p)=w_r R(c,p)+w_e E(c,p)-w_k K(c,p)-w_u U(c,p)
-\]
+$$
 
 Weights and component definitions MUST be recorded if used. The score is a **ranking heuristic**, not a probability of success. Hard constraints MUST be checked separately; high relevance MUST NOT override a violated mandatory constraint. Unknown feasibility MUST remain `unknown`, not be coerced to `pass`.
 

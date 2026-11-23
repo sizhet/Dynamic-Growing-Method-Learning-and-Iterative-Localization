@@ -27,15 +27,15 @@ It does **not** assume that structural similarity proves causal transfer, nor th
 
 The irreducible observation is:
 
-\[
+$$
 SOS = (S_A, O, S_B)
-\]
+$$
 
 where `S_A` is the observed pre-operation state, `O` the operation or intervention, and `S_B` the observed post-operation state. A richer experience is:
 
-\[
+$$
 T = (S_A, O, S_B, C, E, V)
-\]
+$$
 
 with `C` for context/constraints, `E` for provenance/evidence and `V` for validation status. The recorded transition `Δ` is a *derived representation* with a declared perspective and transformation, not necessarily arithmetic subtraction.
 
@@ -121,9 +121,9 @@ The timestamp and values above are synthetic example data, not an actual experim
 
 A transition signature is a declared mapping:
 
-\[
+$$
 \phi_p(S_A,O,S_B,C) \rightarrow \Delta_p
-\]
+$$
 
 where `p` is a perspective and `Δ_p` represents the state change under that perspective. Example signatures include resource-count reduction, constraint-satisfaction change, dependency restructuring or latency reduction.
 
@@ -193,9 +193,9 @@ A candidate MAY score highly on transition similarity and still be rejected by a
 
 For experimental ranking only, a transparent scoring template is:
 
-\[
+$$
 R = w_A m_A + w_B m_B + w_\Delta m_\Delta + w_E e - w_U u
-\]
+$$
 
 where match scores, evidence quality and uncertainty are normalized and weights are recorded. This is **not** a calibrated probability of success. The system MUST separately report hard-constraint feasibility (`pass`, `fail`, `unknown`) and validation status. No high aggregate score can override a hard failure.
 
