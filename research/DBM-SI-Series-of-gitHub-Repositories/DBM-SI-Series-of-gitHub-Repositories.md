@@ -356,3 +356,9 @@
 98. Dynamic and Growing Method Learning through Iterative Falsification and Localization (DGML-IFL) - \
     A specification-first research program for learning not only which methods solve problems, but how methods are discovered, challenged, revised, composed, remembered, and transferred. \
     Repository: https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization        
+    
+99. Mountain-Echo Search and Structural Intelligence (MES-SI) - \
+    From Shared Triggering to Growing Discoverability Intelligence. \
+    Repository: https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence   
+    
+ 
