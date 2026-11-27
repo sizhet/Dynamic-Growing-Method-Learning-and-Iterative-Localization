@@ -361,4 +361,6 @@
     From Shared Triggering to Growing Discoverability Intelligence. \
     Repository: https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence   
     
- 
+100. Imitation-Based Method Transfer (IBMT) - \
+    From Bio-Inspired Imitation to Hierarchical Method Transfer and Growing Method Intelligence. \
+    Repository: https://github.com/sizhet/Imitation-Based-Method-Transfer
