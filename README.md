@@ -8,6 +8,7 @@
 **Date:** 2026-11-19  
 **License:** Apache-2.0
 
+
 ![DGML-IFL Grand Architecture](figures/Fig-001-DGML-IFL-Grand-Architecture.png)
 
 > **Core proposition:** Learn the consequential *Calling Path*, not only the successful Method Node. Find the residual; ask a discriminating question; verify the evidence; update the method with justification; retain failures and boundaries; test transfer independently.
