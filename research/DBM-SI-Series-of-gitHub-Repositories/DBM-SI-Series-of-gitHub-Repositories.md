@@ -364,3 +364,8 @@
 100. Imitation-Based Method Transfer (IBMT) - \
     From Bio-Inspired Imitation to Hierarchical Method Transfer and Growing Method Intelligence. \
     Repository: https://github.com/sizhet/Imitation-Based-Method-Transfer
+
+101. Growing Rule and Method Intelligence (GRMI) - \
+    Digital Inference, Provisional Transfer, and Confidence-Governed Evolution. \
+    Repository: https://github.com/sizhet/Growing-Rule-and-Method-Intelligence
+
