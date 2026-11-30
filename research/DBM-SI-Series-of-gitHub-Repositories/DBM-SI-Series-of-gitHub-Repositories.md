@@ -369,3 +369,7 @@
     Digital Inference, Provisional Transfer, and Confidence-Governed Evolution. \
     Repository: https://github.com/sizhet/Growing-Rule-and-Method-Intelligence
 
+102. Language-Mediated Structural Intelligence (LMSI) - \
+    Language Scaling — A New Dimension of AI Intelligence Growth. \
+    Repository: https://github.com/sizhet/Language-Mediated-Structural-Intelligence
+
