@@ -404,8 +404,6 @@ Conformance is necessary for credible experiments, not sufficient to establish a
 | H-017–H-019 | [CASE-001](cases/CASE-001-PRD-ERD-Engineering-Meeting.md), [CASE-002](cases/CASE-002-Pattern-Counting-Method-Discovery.md), [CASE-003](cases/CASE-003-Investment-Model-Iterative-Falsification.md) | Case-specific held-out studies |
 | H-020–H-022 | [EXT-004](extensions/EXT-004-Method-Residuals-and-Autonomous-Questioning.md), [DGML-IFL-002](research/DGML-IFL-002-Dynamic-Growing-Compositional-Method-Learning.md) | Frozen question policies, residual-taxonomy tests |
 
-Links follow the **planned repository layout**. If a local working folder has not yet been assembled into `research/`, `specs/`, `cases/`, and `extensions/`, resolve paths during publication preparation rather than claiming the links have already been tested.
-
 ## 16. Reporting Template for Every Hypothesis
 
 ```yaml

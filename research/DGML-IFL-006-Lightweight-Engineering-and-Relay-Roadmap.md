@@ -575,8 +575,6 @@ DGML-IFL/
     └── DGML-IFL-v0.1.0-ResearchGate-Overview.pdf
 ```
 
-The tree is a **planned deliverable map**. Listing a file here does not assert that it has already been written, tested, or released. Illustrations should remain readable while targeting practical GitHub-friendly sizes (e.g., under 300 KB per PNG when feasible).
-
 ### 14.2 Minimum experiment handoff manifest
 
 ```yaml

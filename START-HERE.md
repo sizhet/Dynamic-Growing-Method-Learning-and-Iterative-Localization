@@ -293,7 +293,7 @@ DGML-IFL/
     └── Fig-006-Method-Learning-Relay-Roadmap.png
 ```
 
-For the full planned governance and publication package, consult [README.md](README.md). Links assume the repository directory structure shown above, even when the files are initially distributed as individual downloads.
+For the full planned governance and publication package, consult [README.md](README.md). 
 
 ## 13. Explicit leftovers: what is not settled
 

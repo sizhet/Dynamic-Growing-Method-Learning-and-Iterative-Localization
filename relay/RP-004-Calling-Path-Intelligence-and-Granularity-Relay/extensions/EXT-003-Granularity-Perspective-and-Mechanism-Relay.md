@@ -169,7 +169,7 @@ This creates a potential feedback mechanism: method learning produces new units,
 
 The reverse operation is structural expansion, not a promise to undo arbitrary external side effects. Execution rollback requires its own contract.
 
-See [EXT-004](EXT-004-Recursive-Path-Node-Evolution.md) and [SPEC-004](../specs/SPEC-004-Path-Node-Packaging-and-Reversible-Expansion.md) for the planned detailed treatment.
+See [EXT-004](EXT-004-Recursive-Path-Node-Evolution.md) and [SPEC-004](../specs/SPEC-004-Path-Node-Packaging-and-Reversible-Expansion.md) for the detailed treatment.
 
 ## 10. Bottom-Up Example: Repairing a Resource Schedule
 
