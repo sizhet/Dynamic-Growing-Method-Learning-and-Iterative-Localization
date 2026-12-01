@@ -335,8 +335,8 @@ An implementation is a credible first MVP when it can (a) ingest versioned SOS r
 - `SPEC-001-Minimum-BU-Interfaces-and-Relay-Contracts.md`
 - `SPEC-002-Adaptive-Servo-Search.md`
 - `SPEC-003-Two-Stage-Planning-Loop.md`
-- `../examples/EX-003-SOS-Transition-Retrieval-Lab.md` (planned)
-- `../research/TESTABLE-HYPOTHESES.md` (planned)
+- `../examples/EX-003-SOS-Transition-Retrieval-Lab.md`
+- `../research/TESTABLE-HYPOTHESES.md` 
 
 ---
 

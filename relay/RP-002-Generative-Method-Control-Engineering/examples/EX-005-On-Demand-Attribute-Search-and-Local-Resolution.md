@@ -688,6 +688,6 @@ The engineering claim to test is not that dynamic indexing always works. It is t
 - `../specs/SPEC-005-On-Demand-Attribute-Index-and-Local-Autonomy.md`
 - `../specs/SPEC-006-Confidence-Governed-Plan-and-Execution-Contract.md`
 - `EX-004-Grammar-Constrained-Method-Generation.md`
-- `EX-006-AI-Coding-Governance-Mirror-Lab.md` *(planned)*
+- `EX-006-AI-Coding-Governance-Mirror-Lab.md`
 
 *End of EX-005.*

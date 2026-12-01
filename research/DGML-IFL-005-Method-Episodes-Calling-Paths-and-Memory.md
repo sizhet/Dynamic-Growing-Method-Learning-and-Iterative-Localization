@@ -622,7 +622,7 @@ This document occupies the **memory and transfer** layer of the research program
 - **DGML-IFL-003:** explains how LLM-generated method proposals can be externalized and governed by SI without claiming to read model internals.
 - **DGML-IFL-004:** specifies RIFL as an observable episode-generating process centered on evidence and localization.
 - **DGML-IFL-005 (this paper):** defines what to preserve, how to extract reusable patterns, and how to validate transfer.
-- **DGML-IFL-006 (planned):** will translate these interfaces into a staged engineering and Collective Relay roadmap.
+- **DGML-IFL-006:** will translate these interfaces into a staged engineering and Collective Relay roadmap.
 
 The design is compatible in principle with Structural Intelligence Framework (SIF), Constrained Delta Evolution (CDE), Universal Control Planes and Scoring Folding (UCPSF), Autonomous Questioning Structural Intelligence (AQSI), Object-Centric Structural Reasoning and Evolution (OCSRE), and intelligence relay research. Compatibility is a **proposed integration path**, not evidence of tested interoperability.
 

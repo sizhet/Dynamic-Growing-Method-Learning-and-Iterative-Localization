@@ -884,12 +884,12 @@ The next engineering step is a small, sandboxed, spec-first laboratory with matc
 - `EXT-001-Grammar-Constrained-Method-Generation.md`
 - `EXT-002-Method-Servo-and-On-Demand-Attribute-Localization.md`
 - `EXT-003-Asynchronous-Exploration-and-Bounded-Local-Autonomy.md`
-- `../specs/SPEC-004-Method-Generation-Grammar-and-Search-Control.md` *(planned)*
-- `../specs/SPEC-005-On-Demand-Attribute-Index-and-Local-Autonomy.md` *(planned)*
-- `../specs/SPEC-006-Confidence-Governed-Plan-and-Execution-Contract.md` *(planned)*
-- `../examples/EX-006-AI-Coding-Governance-Mirror-Lab.md` *(planned)*
-- `../research/CLAIMS-AND-EVIDENCE.md` *(planned)*
-- `../research/TESTABLE-HYPOTHESES.md` *(planned)*
-- `../research/OPEN-RESIDUALS-AND-RELAY.md` *(planned)*
+- `../specs/SPEC-004-Method-Generation-Grammar-and-Search-Control.md`
+- `../specs/SPEC-005-On-Demand-Attribute-Index-and-Local-Autonomy.md`
+- `../specs/SPEC-006-Confidence-Governed-Plan-and-Execution-Contract.md`
+- `../examples/EX-006-AI-Coding-Governance-Mirror-Lab.md`
+- `../research/CLAIMS-AND-EVIDENCE.md`
+- `../research/TESTABLE-HYPOTHESES.md`
+- `../research/OPEN-RESIDUALS-AND-RELAY.md`
 
 *End of EXT-004.*

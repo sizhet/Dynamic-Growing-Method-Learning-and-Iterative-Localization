@@ -261,12 +261,12 @@ These are research questions, not demonstrated advantages. The interface fixture
 
 - [RP-004 main paper](../RP-004-Calling-Path-Intelligence-Granularity-Relay-and-Open-Method-Evolution.md)
 - [SPEC-001 — Calling Path Generation Contract](SPEC-001-Calling-Path-Generation-Contract.md)
-- [SPEC-003 — Granularity Relay and Residual Preservation](SPEC-003-Granularity-Relay-and-Residual-Preservation.md) (planned)
-- [SPEC-004 — Path–Node Packaging and Reversible Expansion](SPEC-004-Path-Node-Packaging-and-Reversible-Expansion.md) (planned)
+- [SPEC-003 — Granularity Relay and Residual Preservation](SPEC-003-Granularity-Relay-and-Residual-Preservation.md) 
+- [SPEC-004 — Path–Node Packaging and Reversible Expansion](SPEC-004-Path-Node-Packaging-and-Reversible-Expansion.md) 
 - [EXT-002 — Specialized Calling Path LLMs and LLM-First Architecture](../extensions/EXT-002-Specialized-Calling-Path-LLMs-and-LLM-First-Architecture.md)
 - [EXT-005 — Beyond Brain-Inspired Open Method Evolution](../extensions/EXT-005-Beyond-Brain-Inspired-Open-Method-Evolution.md)
-- [EX-001 — CoT and Imitation-Leap Collaboration Lab](../examples/EX-001-CoT-and-Imitation-Leap-Collaboration-Lab.md) (planned)
-- [EX-002 — LLM-First and IFL-Following Lab](../examples/EX-002-LLM-First-and-IFL-Following-Lab.md) (planned)
+- [EX-001 — CoT and Imitation-Leap Collaboration Lab](../examples/EX-001-CoT-and-Imitation-Leap-Collaboration-Lab.md) 
+- [EX-002 — LLM-First and IFL-Following Lab](../examples/EX-002-LLM-First-and-IFL-Following-Lab.md) 
 
 Relay contributors are invited to implement a new proposal unit without changing the dispatcher interface, publish its conformance results, and report the conditions under which it improves or degrades the family portfolio.
 

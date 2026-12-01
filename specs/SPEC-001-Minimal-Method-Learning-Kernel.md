@@ -468,7 +468,7 @@ SPEC-001 establishes a **small, auditable method-learning kernel**: scoped state
 - **DGML-IFL-004:** Residual-Driven Falsification and Localization.
 - **DGML-IFL-005:** Method Episodes, Calling Paths, and Memory.
 - **DGML-IFL-006:** Lightweight Engineering and Relay Roadmap.
-- **SPEC-002 (planned):** RIFL Loop and Question Protocol.
-- **SPEC-003 (planned):** Method Episode and Validation Contract.
+- **SPEC-002:** RIFL Loop and Question Protocol.
+- **SPEC-003:** Method Episode and Validation Contract.
 
 *Research specification, not a statement of implemented or experimentally validated capabilities.*

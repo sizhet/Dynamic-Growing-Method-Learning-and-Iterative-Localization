@@ -536,7 +536,7 @@ The intended outcome is not a larger volume of plausible solutions, but a more i
 - `../specs/SPEC-004-Method-Generation-Grammar-and-Search-Control.md`
 - `../specs/SPEC-005-On-Demand-Attribute-Index-and-Local-Autonomy.md`
 - `../specs/SPEC-006-Confidence-Governed-Plan-and-Execution-Contract.md`
-- `EX-005-On-Demand-Attribute-Search-and-Local-Resolution.md` *(planned)*
-- `EX-006-AI-Coding-Governance-Mirror-Lab.md` *(planned)*
+- `EX-005-On-Demand-Attribute-Search-and-Local-Resolution.md`
+- `EX-006-AI-Coding-Governance-Mirror-Lab.md`
 
 *End of EX-004.*

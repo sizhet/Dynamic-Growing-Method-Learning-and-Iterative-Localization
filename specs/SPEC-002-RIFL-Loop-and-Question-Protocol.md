@@ -6,7 +6,7 @@
 **Authors:** Sizhe Tan & GPT-Obot  
 **License:** Apache-2.0  
 **Repository location:** `specs/SPEC-002-RIFL-Loop-and-Question-Protocol.md`  
-**Dependencies:** `SPEC-001-Minimal-Method-Learning-Kernel.md`; `SPEC-003-Method-Episode-and-Validation-Contract.md` (planned)  
+**Dependencies:** `SPEC-001-Minimal-Method-Learning-Kernel.md`; `SPEC-003-Method-Episode-and-Validation-Contract.md`   
 **Research context:** `DGML-IFL-001`–`006`, especially `DGML-IFL-004-Residual-Driven-Falsification-and-Localization.md`
 
 ---
@@ -586,11 +586,11 @@ RIFL operationalizes a narrow but consequential research thesis: **the next valu
 - `research/DGML-IFL-005-Method-Episodes-Calling-Paths-and-Memory.md`
 - `research/DGML-IFL-006-Lightweight-Engineering-and-Relay-Roadmap.md`
 - `specs/SPEC-001-Minimal-Method-Learning-Kernel.md`
-- `specs/SPEC-003-Method-Episode-and-Validation-Contract.md` (planned)
-- `cases/CASE-001-PRD-ERD-Engineering-Meeting.md` (planned)
-- `cases/CASE-002-Pattern-Counting-Method-Discovery.md` (planned)
-- `cases/CASE-003-Investment-Model-Iterative-Falsification.md` (planned)
-- `extensions/EXT-005-Residual-Intelligence-as-a-Service.md` (planned)
+- `specs/SPEC-003-Method-Episode-and-Validation-Contract.md` 
+- `cases/CASE-001-PRD-ERD-Engineering-Meeting.md` 
+- `cases/CASE-002-Pattern-Counting-Method-Discovery.md` 
+- `cases/CASE-003-Investment-Model-Iterative-Falsification.md` 
+- `extensions/EXT-005-Residual-Intelligence-as-a-Service.md` 
 
 ## Citation Guidance
 

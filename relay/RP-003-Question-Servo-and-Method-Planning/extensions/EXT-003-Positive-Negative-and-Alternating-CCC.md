@@ -226,10 +226,10 @@ Conjunctive filtering, constraint propagation, elimination, counterexample-guide
 - `../RP-003-Question-Servo-and-Method-Planning.md` — overall MVP architecture.
 - `EXT-002-Servo-Self-Evolution-and-Intelligence-Governance.md` — search control and guarded improvement.
 - `EXT-005-SOS-Transition-Index-and-CEVI-Transfer.md` — transition-level transfer and contextual matching.
-- `../specs/SPEC-002-Adaptive-Servo-Search.md` — search interface (planned).
-- `../specs/SPEC-004-SOS-Transition-Record-and-Retrieval.md` — evidence-bearing transition records (planned).
-- `../examples/EX-002-Adaptive-Servo-Search-Lab.md` — comparative search experiments (planned).
-- `../research/TESTABLE-HYPOTHESES.md` and `../research/OPEN-RESIDUALS-AND-RELAY.md` — test plan and explicit leftovers (planned).
+- `../specs/SPEC-002-Adaptive-Servo-Search.md` — search interface.
+- `../specs/SPEC-004-SOS-Transition-Record-and-Retrieval.md` — evidence-bearing transition records.
+- `../examples/EX-002-Adaptive-Servo-Search-Lab.md` — comparative search experiments.
+- `../research/TESTABLE-HYPOTHESES.md` and `../research/OPEN-RESIDUALS-AND-RELAY.md` — test plan and explicit leftovers.
 
 ## 17. Closing principle
 

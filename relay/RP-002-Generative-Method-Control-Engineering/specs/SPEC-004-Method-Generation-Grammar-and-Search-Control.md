@@ -692,10 +692,10 @@ An implementation may claim **SPEC-004 grammar/search conformance** only if it:
 - `../extensions/EXT-002-Method-Servo-and-On-Demand-Attribute-Localization.md`
 - `../extensions/EXT-003-Asynchronous-Exploration-and-Bounded-Local-Autonomy.md`
 - `../extensions/EXT-004-Method-Learning-and-AI-Coding-Governance-Mirror.md`
-- `SPEC-005-On-Demand-Attribute-Index-and-Local-Autonomy.md` *(planned)*
-- `SPEC-006-Confidence-Governed-Plan-and-Execution-Contract.md` *(planned)*
-- `../examples/EX-004-Grammar-Constrained-Method-Generation.md` *(planned)*
-- `../research/CLAIMS-AND-EVIDENCE.md` *(planned)*
+- `SPEC-005-On-Demand-Attribute-Index-and-Local-Autonomy.md` 
+- `SPEC-006-Confidence-Governed-Plan-and-Execution-Contract.md` 
+- `../examples/EX-004-Grammar-Constrained-Method-Generation.md` 
+- `../research/CLAIMS-AND-EVIDENCE.md` 
 
 **Relay principle:** Grammar is a default generative control policy, not a proof of completeness. The engineering objective is to achieve more *validated method gain per unit of resource* while retaining the ability to recognize and investigate the grammar's own limits.
 

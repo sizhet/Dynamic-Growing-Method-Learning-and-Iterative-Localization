@@ -6,7 +6,7 @@
 **Authors:** Sizhe Tan & GPT-Obot  
 **License:** Apache-2.0  
 **Repository location:** `CLAIMS-AND-EVIDENCE.md`  
-**Companions:** [README](README.md) · [GLOSSARY](GLOSSARY.md) · [TESTABLE-HYPOTHESES](TESTABLE-HYPOTHESES.md) · [OPEN-QUESTIONS](OPEN-QUESTIONS.md) · [VALIDATION-ROADMAP](VALIDATION-ROADMAP.md) · [STRUCTURAL-CLAIMS-REGISTRY](STRUCTURAL-CLAIMS-REGISTRY.md) (planned)
+**Companions:** [README](README.md) · [GLOSSARY](GLOSSARY.md) · [TESTABLE-HYPOTHESES](TESTABLE-HYPOTHESES.md) · [OPEN-QUESTIONS](OPEN-QUESTIONS.md) · [VALIDATION-ROADMAP](VALIDATION-ROADMAP.md) · [STRUCTURAL-CLAIMS-REGISTRY](STRUCTURAL-CLAIMS-REGISTRY.md) 
 
 ---
 
@@ -441,5 +441,5 @@ DGML-IFL v0.1.0 provides a structured research program for learning *how to solv
 - **License:** Apache-2.0
 - **Claim IDs:** `C-001`–`C-028` are stable within v0.1.0; do not silently renumber.
 - **Update policy:** Add evidence with immutable run identifiers and timestamps; preserve superseded wording, negative findings, and retractions.
-- **Related documents:** `TESTABLE-HYPOTHESES.md`, `OPEN-QUESTIONS.md`, `VALIDATION-ROADMAP.md`, `BASELINES-AND-RELATED-WORK.md` (planned), `STRUCTURAL-CLAIMS-REGISTRY.md` (planned).
+- **Related documents:** `TESTABLE-HYPOTHESES.md`, `OPEN-QUESTIONS.md`, `VALIDATION-ROADMAP.md`, `BASELINES-AND-RELATED-WORK.md`, `STRUCTURAL-CLAIMS-REGISTRY.md`.
 - **Research status:** Specification-first proposal. No experimental superiority, longitudinal method learning, cross-task transfer, or deployed RISL effectiveness is claimed.

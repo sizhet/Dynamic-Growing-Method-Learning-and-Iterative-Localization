@@ -367,7 +367,7 @@ The stages are dependency guidance, not an obligation to implement every feature
 
 ## 24. Cross-references and release checklist
 
-**Related research:** `CLAIMS-AND-EVIDENCE.md`; `OPEN-RESIDUALS-AND-RELAY.md` (planned).  
+**Related research:** `CLAIMS-AND-EVIDENCE.md`; `OPEN-RESIDUALS-AND-RELAY.md`.  
 **Architecture:** `../RP-002-From-Method-Learning-to-Generative-Control-Engineering.md`.  
 **Extensions:** `../extensions/EXT-001-...` through `EXT-004-...`.  
 **Specifications:** `../specs/SPEC-004-...` through `SPEC-006-...`.  

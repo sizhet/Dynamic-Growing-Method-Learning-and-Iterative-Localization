@@ -436,12 +436,12 @@ RIFL proposes a disciplined change in how LLMs participate in bounded problem so
 - `DGML-IFL-001-Research-Vision-and-Scope.md` — research charter and boundaries.
 - `DGML-IFL-002-Dynamic-Growing-Compositional-Method-Learning.md` — method evolution architecture.
 - `DGML-IFL-003-LLM-SI-Implicit-Explicit-Method-Intelligence.md` — implicit/explicit collaboration.
-- `DGML-IFL-005-Method-Episodes-Calling-Paths-and-Memory.md` — path-based learning and memory (planned).
-- `DGML-IFL-006-Lightweight-Engineering-and-Relay-Roadmap.md` — validation and implementation roadmap (planned).
-- `SPEC-002-RIFL-Loop-and-Question-Protocol.md` — operational contract (planned).
-- `CASE-001-PRD-ERD-Engineering-Meeting.md` — scoped meeting evaluation (planned).
-- `CASE-003-Investment-Model-Iterative-Falsification.md` — financial modeling stress test (planned).
-- `EXT-005-Residual-Intelligence-as-a-Service.md` — proposed service-layer direction (planned).
+- `DGML-IFL-005-Method-Episodes-Calling-Paths-and-Memory.md` — path-based learning and memory.
+- `DGML-IFL-006-Lightweight-Engineering-and-Relay-Roadmap.md` — validation and implementation roadmap.
+- `SPEC-002-RIFL-Loop-and-Question-Protocol.md` — operational contract.
+- `CASE-001-PRD-ERD-Engineering-Meeting.md` — scoped meeting evaluation.
+- `CASE-003-Investment-Model-Iterative-Falsification.md` — financial modeling stress test.
+- `EXT-005-Residual-Intelligence-as-a-Service.md` — proposed service-layer direction.
 
 ## Citation Guidance
 
