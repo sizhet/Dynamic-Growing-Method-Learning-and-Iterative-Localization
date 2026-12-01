@@ -181,7 +181,7 @@ The following files are part of the **intended root-level release inventory**. T
 | `.zenodo.json` | Zenodo deposition metadata (must preserve leading dot) |
 | `LICENSE` | Apache-2.0 license text; confirm presence before public release |
 
-### Planned release directory
+### Release Directory
 
 | Target filename | Intended function |
 | --- | --- |

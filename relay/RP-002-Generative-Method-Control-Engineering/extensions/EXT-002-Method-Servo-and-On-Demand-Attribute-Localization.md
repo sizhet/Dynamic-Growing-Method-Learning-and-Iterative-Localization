@@ -590,7 +590,7 @@ The next engineering step is to specify machine-checkable interfaces in:
 - `research/TESTABLE-HYPOTHESES.md` — experimental protocol and thresholds;
 - `research/OPEN-RESIDUALS-AND-RELAY.md` — outstanding questions and handoff ownership.
 
-These are planned companion files and should not be treated as already present until created.
+These are companion files and should not be treated as already present until created.
 
 A minimum conformance fixture should contain one successful local resolution, one non-identifiable unknown, one stale index, one policy-blocked probe, one justified root escalation, and one incorrect method transfer caught by validation.
 

@@ -245,5 +245,3 @@ The immediate Relay invitation is to refine bounded self-modeling experiments, c
 - [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md)
 - [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
-
-Some companion artifacts are planned and may not yet exist. The SCI-CON cross-repository link is proposed, not applied.

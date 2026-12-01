@@ -297,7 +297,7 @@ We can learn intelligence structures from the brain without requiring future int
 
 ## Companion documents
 
-The following are planned companion files within this Relay Piece; links become operational as the files are generated.
+The following are companion files within this Relay Piece; links become operational as the files are generated.
 
 | Group | Documents |
 |---|---|

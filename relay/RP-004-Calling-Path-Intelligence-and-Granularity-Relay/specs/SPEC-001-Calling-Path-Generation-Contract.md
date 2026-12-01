@@ -248,6 +248,4 @@ The research hypothesis is that explicit calling contracts can improve the inspe
 - [EX-002 — LLM-First and IFL-Following Lab](../examples/EX-002-LLM-First-and-IFL-Following-Lab.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Some companion documents are planned at the time of drafting.
-
 **Design principle:** Generate freely within explicit constraints; execute only under authorization; learn only with traceable evidence; preserve what remains unresolved.

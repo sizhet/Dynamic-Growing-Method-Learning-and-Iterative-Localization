@@ -37,7 +37,7 @@ The central experimental mechanism is **RIFL**: **Residual-Driven Iterative Fals
 | **Explore collective learning** | [Calling Paths and Memory](research/DGML-IFL-005-Method-Episodes-Calling-Paths-and-Memory.md) → [Recursive Relay](extensions/EXT-003-Recursive-Method-Learning-and-Collective-Relay.md) | 45–75 min |
 | **Critically assess claims** | [Research Vision](research/DGML-IFL-001-Research-Vision-and-Scope.md) → `CLAIMS-AND-EVIDENCE.md` → `BASELINES-AND-RELATED-WORK.md` → `VALIDATION-ROADMAP.md` | As needed |
 
-**Repository assembly note:** Some root-level governance and release documents referenced in this guide are planned companion files. If a link is not yet available, consult the case-specific validation and baseline sections and [DGML-IFL-006](research/DGML-IFL-006-Lightweight-Engineering-and-Relay-Roadmap.md). The filenames are deliberate targets, not evidence that those documents have been published.
+**Repository assembly note:** Some root-level governance and release documents referenced in this guide are companion files. If a link is not yet available, consult the case-specific validation and baseline sections and [DGML-IFL-006](research/DGML-IFL-006-Lightweight-Engineering-and-Relay-Roadmap.md). The filenames are deliberate targets, not evidence that those documents have been published.
 
 ## 3. Five distinctions that prevent common misunderstandings
 
@@ -260,9 +260,9 @@ If any item fails, report the limitation and downgrade the claim rather than qui
 DGML-IFL/
 ├── README.md
 ├── START-HERE.md
-├── CONTENTS.md                        # planned companion index
-├── GLOSSARY.md                        # planned terminology reference
-├── FIGURE-INDEX.md                    # planned figure reference
+├── CONTENTS.md                        # companion index
+├── GLOSSARY.md                        # terminology reference
+├── FIGURE-INDEX.md                    # figure reference
 ├── research/
 │   ├── DGML-IFL-001-Research-Vision-and-Scope.md
 │   ├── DGML-IFL-002-Dynamic-Growing-Compositional-Method-Learning.md

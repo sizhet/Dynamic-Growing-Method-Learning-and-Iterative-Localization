@@ -271,4 +271,3 @@ Bibliographic details should be checked before public release; these works provi
 - [EX-004 — Path-to-Node Recursive Growth Lab](../examples/EX-004-Path-to-Node-Recursive-Growth-Lab.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Some companion files and figures are planned and may not yet exist at the time of drafting.

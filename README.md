@@ -105,7 +105,7 @@ The loop is *iterative but bounded*. A proposed change is not automatically prom
 
 **Method-learning researcher:** [Dynamic Method Learning](research/DGML-IFL-002-Dynamic-Growing-Compositional-Method-Learning.md) → [LLM–SI Bridge](research/DGML-IFL-003-LLM-SI-Implicit-Explicit-Method-Intelligence.md) → [Calling Paths and Memory](research/DGML-IFL-005-Method-Episodes-Calling-Paths-and-Memory.md) → [Method Graphs](extensions/EXT-002-Growing-Method-Graphs-and-Servo-Branching.md) → [Collective Relay](extensions/EXT-003-Recursive-Method-Learning-and-Collective-Relay.md).
 
-**Critical evaluator:** `CLAIMS-AND-EVIDENCE.md` → `BASELINES-AND-RELATED-WORK.md` → `TESTABLE-HYPOTHESES.md` → `STRUCTURAL-CLAIMS-REGISTRY.md` → the three case protocols. The listed root governance documents are planned companion files and may be added during repository assembly.
+**Critical evaluator:** `CLAIMS-AND-EVIDENCE.md` → `BASELINES-AND-RELATED-WORK.md` → `TESTABLE-HYPOTHESES.md` → `STRUCTURAL-CLAIMS-REGISTRY.md` → the three case protocols. The listed root governance documents are companion files and may be added during repository assembly.
 
 ## 5. Repository map
 

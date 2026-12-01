@@ -341,12 +341,10 @@ Suggested follow-up files in this RP-001 directory:
 - `research/TESTABLE-HYPOTHESES.md`
 - `research/OPEN-RESIDUALS-AND-RELAY.md`
 
-These are planned supporting artifacts; their presence is not implied by this document.
-
 ## 15. Conclusion
 
 DGML-IFL becomes more concrete when method learning is treated as an evidence-producing engineering loop rather than an unexplained change in a model's internal parameters. The CCC example shows how a structural gap can motivate a candidate transformation from a global algorithm to a clustered local-computation path. Capability extension, directional tension, and low-cost probing offer a research agenda for choosing which transformations to attempt before committing full implementation resources. The central unit of reusable learning may be a **validated, conditional problem-solving path** as much as an isolated algorithm node.
-
+``
 The broader opportunity is to make existing human disciplinary methods callable and composable while learning their limits and transfer routes. This Relay Piece is a starting specification for experiments—not a claim that general autonomous method learning has already been achieved.
 
 ---

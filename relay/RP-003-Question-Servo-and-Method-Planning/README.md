@@ -149,8 +149,6 @@ RP-003-Question-Servo-and-Method-Planning/
     └── Fig-004-Two-Stage-Planning-Loop.png
 ```
 
-**Document status:** This tree is the **planned deliverable structure**. Listed files are not implied to exist until individually produced. The four figures are planned PNGs, targeted below 300 KB each.
-
 ## 9. Reading and implementation order
 
 1. Read the [core Relay Piece](RP-003-Question-Servo-and-Method-Planning.md) for motivation, architecture, scope, and claims.

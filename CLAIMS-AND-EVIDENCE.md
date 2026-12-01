@@ -394,7 +394,7 @@ A “no” does not always invalidate a study; it limits the claim that may be d
 
 ## 18. Structural Claims Registry Interface
 
-This file is the **epistemic and evidence-facing register**. The companion `STRUCTURAL-CLAIMS-REGISTRY.md` (planned at the time of this document) should hold finer-grained structural assertions about invariants, object relations, graph edits, calling-path semantics, and cross-document dependency contracts. Avoid duplicating status authority: structural claim entries should reference `C-###` when they imply empirical value, and empirical claims should cite structural prerequisites.
+This file is the **epistemic and evidence-facing register**. The companion `STRUCTURAL-CLAIMS-REGISTRY.md` should hold finer-grained structural assertions about invariants, object relations, graph edits, calling-path semantics, and cross-document dependency contracts. Avoid duplicating status authority: structural claim entries should reference `C-###` when they imply empirical value, and empirical claims should cite structural prerequisites.
 
 Suggested mapping:
 

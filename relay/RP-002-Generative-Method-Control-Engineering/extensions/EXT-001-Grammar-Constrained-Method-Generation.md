@@ -468,7 +468,7 @@ All APIs require schema-defined errors, provenance, authority checks, and explic
 - `../specs/SPEC-004-Method-Generation-Grammar-and-Search-Control.md`: machine-checkable grammar/operator contracts and search policy.
 - `../examples/EX-004-Grammar-Constrained-Method-Generation.md`: reproducible end-to-end comparison.
 
-These are planned companion paths; their presence should be verified as each file is produced.
+These are companion paths; their presence should be verified as each file is produced.
 
 ## 17. Open Questions and Relay Agenda
 

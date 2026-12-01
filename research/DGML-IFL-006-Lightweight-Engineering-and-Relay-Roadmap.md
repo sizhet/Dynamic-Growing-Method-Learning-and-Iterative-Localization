@@ -390,7 +390,7 @@ Use at least one held-out task family to test whether a learned *question-select
 
 ### Phase 0 — Research Relay Piece (DGML-IFL v0.1.0)
 
-**Build:** six research papers, three SPECs, three CASEs, five planned Extensions including RISL, figures, claim registry, baselines, hypotheses, validation roadmap, and release metadata.
+**Build:** six research papers, three SPECs, three CASEs, five Extensions including RISL, figures, claim registry, baselines, hypotheses, validation roadmap, and release metadata.
 
 **Exit gate:** terminology and claims are consistent; research hypotheses are distinguished from observations; all proposed interfaces and experiments have named owners or open ownership; outstanding uncertainties are listed.
 

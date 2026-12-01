@@ -164,7 +164,7 @@ Before release, verify bibliography, rerun reference harnesses, record environme
 
 Contributors are invited to challenge individual claims rather than accept or reject the architecture as a whole. A counterexample, narrower applicability boundary, improved validator, or lower-cost alternative is a valuable contribution.
 
-Companion research files (planned in this release sequence): `TESTABLE-HYPOTHESES.md`, `OPEN-RESIDUALS-AND-RELAY.md`, and `MVP-VALIDATION-ROADMAP.md`.
+Companion research files: `TESTABLE-HYPOTHESES.md`, `OPEN-RESIDUALS-AND-RELAY.md`, and `MVP-VALIDATION-ROADMAP.md`.
 
 > Preserve the claim, preserve the evidence, preserve the contradiction, and relay the unresolved.
 

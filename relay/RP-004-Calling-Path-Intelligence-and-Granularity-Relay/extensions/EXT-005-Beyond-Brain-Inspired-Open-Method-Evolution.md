@@ -147,8 +147,6 @@ Units may progress through proposed, conformant, experimentally validated, restr
 
 ![Open and Growing Intelligence Unit Ecology](../figures/Fig-004-Open-and-Growing-Intelligence-Unit-Ecology.png)
 
-*Figure 4. Candidate source-neutral ecology. The figure is a planned companion artifact.*
-
 ```mermaid
 flowchart TD
     A[Problem or residual] --> B[Method proposal family]
@@ -284,4 +282,3 @@ The immediate Relay invitation is modest: implement the scheduling example, comp
 - [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Some companion artifacts are planned and may not yet exist in the repository.

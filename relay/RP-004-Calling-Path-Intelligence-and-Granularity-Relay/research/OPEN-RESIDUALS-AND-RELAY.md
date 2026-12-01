@@ -197,7 +197,7 @@ Start with the six EX-003 traps, the two EX-005 budget-limited cases, the EX-004
 - [Path-to-Node Recursive Growth Lab](../examples/EX-004-Path-to-Node-Recursive-Growth-Lab.md)
 - [Non-Brain and Hybrid Method Evolution Lab](../examples/EX-005-Non-Brain-and-Hybrid-Method-Evolution-Lab.md)
 
-The reported experiment counts in this registry are inherited from the example documents; they have not been independently rerun for this registry. Priorities, proposed closure tests and the additional R-C02-01 identifier are editorial research proposals. The next planned companion is `MVP-VALIDATION-ROADMAP.md`.
+The reported experiment counts in this registry are inherited from the example documents; they have not been independently rerun for this registry. Priorities, proposed closure tests and the additional R-C02-01 identifier are editorial research proposals. The next companion is `MVP-VALIDATION-ROADMAP.md`.
 
 > A residual is not merely what a method failed to solve. It is a localized opportunity for the next method to become possible.
 

@@ -571,8 +571,6 @@ This example illustrates the difference between **a useful question** and **a ve
 | Representation discovery | [CASE-002](cases/CASE-002-Pattern-Counting-Method-Discovery.md) | [DGML-IFL-002](research/DGML-IFL-002-Dynamic-Growing-Compositional-Method-Learning.md) |
 | Model falsification and leakage | [CASE-003](cases/CASE-003-Investment-Model-Iterative-Falsification.md) | [SPEC-003](specs/SPEC-003-Method-Episode-and-Validation-Contract.md) |
 
-**Repository note:** Links above follow the planned GitHub layout (`research/`, `specs/`, `cases/`, `extensions/`, `figures/`). Move the completed source documents into these directories when assembling the repository; the current standalone downloads may initially reside in a flat working folder.
-
 ---
 
 ## 15. Open terminology questions (Explicit Leftovers)

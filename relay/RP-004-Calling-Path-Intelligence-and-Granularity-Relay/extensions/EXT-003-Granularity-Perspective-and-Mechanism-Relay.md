@@ -252,4 +252,3 @@ The long-term hypothesis is that the organization of method intelligence can its
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 - [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-Companion links and figure references follow the approved RP-004 directory plan; some targets are planned rather than currently available.

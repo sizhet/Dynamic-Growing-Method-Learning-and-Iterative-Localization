@@ -288,7 +288,7 @@ Each unresolved issue should be logged with evidence and an optional next probe;
 - `research/OPEN-RESIDUALS-AND-RELAY.md`
 - `research/MVP-VALIDATION-ROADMAP.md`
 
-These are planned companion documents; listing them here does not assert that they have already been generated.
+These are companion documents; listing them here does not assert that they have already been generated.
 
 ## Conclusion
 
