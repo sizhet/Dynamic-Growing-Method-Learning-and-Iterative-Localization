@@ -216,7 +216,7 @@ Each residual can seed a later append-only Relay Piece. Any claim correction sho
 - `../examples/EX-002-Global-to-Multi-Center-CCC.md` — conceptual structural-delta case.
 - `../examples/EX-003-Pre-Confidence-and-Low-Cost-Probing.md` — confidence, tension, and active probes.
 - `CLAIMS-AND-EVIDENCE.md` — authoritative RP-001 claim IDs and current evidence status.
-- `OPEN-RESIDUALS-AND-RELAY.md` — planned Relay handoff register.
+- `OPEN-RESIDUALS-AND-RELAY.md` — Relay handoff register.
 
 **Adjacent conceptual interfaces:** SIF (functional organization), CDE (method-graph deltas), OCSRE/WE (object and data representations), UTN (calling paths), and UIERU/Relay (transfer and evolution). These are proposed connections, not experimentally demonstrated integrations.
 

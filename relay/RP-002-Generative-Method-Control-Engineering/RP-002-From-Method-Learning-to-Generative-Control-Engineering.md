@@ -736,8 +736,6 @@ relay/
       Fig-004-Local-Autonomy-and-Coding-Mirror.png
 ```
 
-The listed companion artifacts form a **planned package**; their presence should not be assumed until generated. RP-001 remains the predecessor snapshot, with only minimal navigation and cross-reference updates.
-
 ---
 
 ## 17. Conclusions

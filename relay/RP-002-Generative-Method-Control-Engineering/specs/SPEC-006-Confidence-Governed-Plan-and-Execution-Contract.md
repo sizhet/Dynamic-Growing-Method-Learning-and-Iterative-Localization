@@ -585,6 +585,6 @@ The next step is to implement a small sandboxed conformance harness and report b
 
 ---
 
-**Planned related artifacts:** `examples/EX-004-Grammar-Constrained-Method-Generation.md`; `examples/EX-005-On-Demand-Attribute-Search-and-Local-Resolution.md`; `examples/EX-006-AI-Coding-Governance-Mirror-Lab.md`; `research/CLAIMS-AND-EVIDENCE.md`; `research/TESTABLE-HYPOTHESES.md`; `research/OPEN-RESIDUALS-AND-RELAY.md`.
+**Related artifacts:** `examples/EX-004-Grammar-Constrained-Method-Generation.md`; `examples/EX-005-On-Demand-Attribute-Search-and-Local-Resolution.md`; `examples/EX-006-AI-Coding-Governance-Mirror-Lab.md`; `research/CLAIMS-AND-EVIDENCE.md`; `research/TESTABLE-HYPOTHESES.md`; `research/OPEN-RESIDUALS-AND-RELAY.md`.
 
 *End of SPEC-006.*

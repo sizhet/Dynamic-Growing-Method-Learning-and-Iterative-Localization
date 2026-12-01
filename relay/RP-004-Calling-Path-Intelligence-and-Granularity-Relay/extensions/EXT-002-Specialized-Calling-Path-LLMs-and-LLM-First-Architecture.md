@@ -268,4 +268,4 @@ The following bibliographic pointers are provided for release-stage verification
 - [EX-002 — LLM-First and IFL-Following Lab](../examples/EX-002-LLM-First-and-IFL-Following-Lab.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Companion links and the figure refer to the planned RP-004 repository structure; some targets may not yet exist during incremental drafting.
+Companion links and the figure refer to the RP-004 repository structure; some targets may not yet exist during incremental drafting.

@@ -586,13 +586,11 @@ This extension is designed to integrate with:
 - `../RP-002-From-Method-Learning-to-Generative-Control-Engineering.md` — main research thesis and dual focal control roles.
 - `EXT-001-Grammar-Constrained-Method-Generation.md` — generation grammar, bounded search, and grammar escape.
 - `EXT-002-Method-Servo-and-On-Demand-Attribute-Localization.md` — known-attribute-anchored local search and Method Servo service.
-- `EXT-004-Method-Learning-and-AI-Coding-Governance-Mirror.md` — planned governance mirror and safety envelope.
-- `../specs/SPEC-005-On-Demand-Attribute-Index-and-Local-Autonomy.md` — planned formal local-authority contract.
-- `../specs/SPEC-006-Confidence-Governed-Plan-and-Execution-Contract.md` — planned pre-confidence and execution contract.
-- `../examples/EX-005-On-Demand-Attribute-Search-and-Local-Resolution.md` — planned localized search example.
-- `../research/TESTABLE-HYPOTHESES.md` — planned consolidated evaluation register.
-
-The references marked *planned* are not claims that those artifacts already exist. RP-001 remains the foundational six-BU architecture. RP-002 follows the **Relay Piece Modular Paradigm (RP-MP)**: a modular, versioned, testable relay increment that can be validated and integrated without rewriting its predecessor.
+- `EXT-004-Method-Learning-and-AI-Coding-Governance-Mirror.md` — governance mirror and safety envelope.
+- `../specs/SPEC-005-On-Demand-Attribute-Index-and-Local-Autonomy.md` — formal local-authority contract.
+- `../specs/SPEC-006-Confidence-Governed-Plan-and-Execution-Contract.md` — pre-confidence and execution contract.
+- `../examples/EX-005-On-Demand-Attribute-Search-and-Local-Resolution.md` — localized search example.
+- `../research/TESTABLE-HYPOTHESES.md` — consolidated evaluation register.
 
 ---
 

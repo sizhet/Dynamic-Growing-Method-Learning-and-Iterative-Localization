@@ -470,4 +470,4 @@ A successful current-case implementation would be useful. A **reusable learned m
 
 ---
 
-**Related RP-001 materials:** `../RP-001-Bottom-Up-Method-Learning-and-Capability-Transfer.md`, `EX-001-Six-Brain-Unit-Method-Learning-Loop.md`, and the planned `EX-003-Pre-Confidence-and-Low-Cost-Probing.md`.
+**Related RP-001 materials:** `../RP-001-Bottom-Up-Method-Learning-and-Capability-Transfer.md`, `EX-001-Six-Brain-Unit-Method-Learning-Loop.md`, and `EX-003-Pre-Confidence-and-Low-Cost-Probing.md`.

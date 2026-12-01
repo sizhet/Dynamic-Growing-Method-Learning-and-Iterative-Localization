@@ -192,7 +192,7 @@ Future experiments should include cross-domain reuse, multiple implementations o
 
 ## 14. Integration and relay invitation
 
-[EX-003](EX-003-Cross-Granularity-Method-Repair-Lab.md) demonstrates local repair across granularity. EX-004 adds versioned structural reuse. [EX-005](EX-005-Non-Brain-and-Hybrid-Method-Evolution-Lab.md) is the planned next lab on heterogeneous mechanisms. The engineering contracts are [SPEC-001](../specs/SPEC-001-Calling-Path-Generation-Contract.md), [SPEC-002](../specs/SPEC-002-Method-Proposal-Unit-Family-Interface.md), [SPEC-003](../specs/SPEC-003-Granularity-Relay-and-Residual-Preservation.md), and SPEC-004.
+[EX-003](EX-003-Cross-Granularity-Method-Repair-Lab.md) demonstrates local repair across granularity. EX-004 adds versioned structural reuse. [EX-005](EX-005-Non-Brain-and-Hybrid-Method-Evolution-Lab.md) is the next lab on heterogeneous mechanisms. The engineering contracts are [SPEC-001](../specs/SPEC-001-Calling-Path-Generation-Contract.md), [SPEC-002](../specs/SPEC-002-Method-Proposal-Unit-Family-Interface.md), [SPEC-003](../specs/SPEC-003-Granularity-Relay-and-Residual-Preservation.md), and SPEC-004.
 
 > Today's Calling Path may become tomorrow's Intelligence Unit. Tomorrow's Intelligence Units may generate new Calling Paths.
 

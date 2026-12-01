@@ -148,7 +148,7 @@ Maintain stable claim IDs. Future Relay Pieces may add new evidence, narrow a cl
 - `../examples/EX-001-Six-Brain-Unit-Method-Learning-Loop.md` — functional architecture and nested loops.
 - `../examples/EX-002-Global-to-Multi-Center-CCC.md` — conceptual CCC method delta.
 - `../examples/EX-003-Pre-Confidence-and-Low-Cost-Probing.md` — capability extension, tension and probing.
-- `TESTABLE-HYPOTHESES.md` — planned detailed experimental hypotheses.
+- `TESTABLE-HYPOTHESES.md` — detailed experimental hypotheses.
 - `OPEN-RESIDUALS-AND-RELAY.md` — unresolved questions and handoff opportunities.
 
 ---

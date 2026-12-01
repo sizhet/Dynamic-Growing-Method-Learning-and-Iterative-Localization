@@ -289,7 +289,7 @@ After validation, record a minimal state transition:
 }
 ```
 
-`val-004-02` is a **planned identifier** for the acceptance record produced during a future execution; do not treat it as existing experimental evidence until emitted. An archive may also store the failed `ag-001` as a distinct negative experience. Retain provenance and distinguish a method suggestion from an observed state transition.
+`val-004-02` is a **identifier** for the acceptance record produced during a future execution; do not treat it as existing experimental evidence until emitted. An archive may also store the failed `ag-001` as a distinct negative experience. Retain provenance and distinguish a method suggestion from an observed state transition.
 
 ## 10. Comparative experimental arms
 

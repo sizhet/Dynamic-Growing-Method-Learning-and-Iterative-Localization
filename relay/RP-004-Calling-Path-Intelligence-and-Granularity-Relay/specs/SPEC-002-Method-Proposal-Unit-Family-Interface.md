@@ -55,7 +55,7 @@ flowchart TD
 
 The family receives task and residual information from upstream units and returns proposals to downstream governance. It is not a replacement for the question-generation servo, implementation unit, validator, or IFL unit.
 
-See also the planned Fig-002 in `../figures/`.
+See also Fig-002 in `../figures/`.
 
 ## 4. Initial unit family
 

@@ -303,12 +303,12 @@ These are research questions, not hidden implementation obligations.
 - `../RP-003-Question-Servo-and-Method-Planning.md` — main research framing.
 - `SPEC-001-Minimum-BU-Interfaces-and-Relay-Contracts.md` — conceptual message contracts.
 - `SPEC-002-Adaptive-Servo-Search.md` — bounded search protocol.
-- `SPEC-004-SOS-Transition-Record-and-Retrieval.md` — planned SOS details.
+- `SPEC-004-SOS-Transition-Record-and-Retrieval.md` — SOS details.
 - `../extensions/EXT-001-Autonomous-Question-Generation-and-Root-Tasks.md` — autonomous roots.
 - `../extensions/EXT-002-Servo-Self-Evolution-and-Intelligence-Governance.md` — future self-evolution.
 - `../extensions/EXT-003-Positive-Negative-and-Alternating-CCC.md` — candidate constraint operations.
 - `../extensions/EXT-005-SOS-Transition-Index-and-CEVI-Transfer.md` — transfer research.
-- `../examples/EX-004-TaskGraph-to-ActionGraph-Planning-Lab.md` — planned planning experiment.
+- `../examples/EX-004-TaskGraph-to-ActionGraph-Planning-Lab.md` — planning experiment.
 - `../research/OPEN-RESIDUALS-AND-RELAY.md` — open architectural choices.
 
 ## 18. Closing principle

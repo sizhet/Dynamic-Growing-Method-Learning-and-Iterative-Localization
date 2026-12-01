@@ -117,9 +117,7 @@ AI Coding offers an executable, testable laboratory for method-learning control.
 
 **Learning mode** prioritizes candidate discovery and method improvement. **Governance mode** prioritizes delivery, permissions, auditability, and safe execution. They may share control primitives but must not share unrestricted execution authority.
 
-## 9. Planned Repository Contents
-
-The following documents are **planned**; their presence should not be inferred from this README alone.
+## 9. Repository Contents
 
 ### Core
 

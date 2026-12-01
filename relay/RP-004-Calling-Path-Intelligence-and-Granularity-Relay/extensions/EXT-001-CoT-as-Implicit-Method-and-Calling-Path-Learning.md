@@ -257,7 +257,7 @@ The next research step is not to build every specialized unit at once, but to te
 - [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Companion links refer to the planned RP-004 repository layout and may remain unresolved until those artifacts are generated.
+Companion links refer to the RP-004 repository layout and may remain unresolved until those artifacts are generated.
 
 ## References
 

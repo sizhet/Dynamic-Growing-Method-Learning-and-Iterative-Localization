@@ -195,7 +195,7 @@ For richer scheduling domains, every candidate must be checked against precedenc
 - [EXT-003 — Granularity, Perspective, and Mechanism Relay](../extensions/EXT-003-Granularity-Perspective-and-Mechanism-Relay.md)
 - [SPEC-003 — Granularity Relay and Residual Preservation](../specs/SPEC-003-Granularity-Relay-and-Residual-Preservation.md)
 - [SPEC-004 — Path–Node Packaging and Reversible Expansion](../specs/SPEC-004-Path-Node-Packaging-and-Reversible-Expansion.md)
-- [EX-004 — Path-to-Node Recursive Growth Lab](EX-004-Path-to-Node-Recursive-Growth-Lab.md) (companion planned)
+- [EX-004 — Path-to-Node Recursive Growth Lab](EX-004-Path-to-Node-Recursive-Growth-Lab.md)
 
 Suggested next relay: package the repair path as a Method Node, preserve its local-trap residuals, and test reuse under a new task composition. The scheduling algorithms are established techniques; the research contribution under investigation is their evidence-governed organization and cross-granularity learning.
 

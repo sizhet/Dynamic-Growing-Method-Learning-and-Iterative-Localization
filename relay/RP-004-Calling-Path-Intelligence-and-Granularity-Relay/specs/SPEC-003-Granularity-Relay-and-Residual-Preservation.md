@@ -224,8 +224,6 @@ CDE supplies a compatible constrained-delta and rollback perspective; CEVI suppl
 
 ![Granularity relay and recursive path-node evolution](../figures/Fig-003-Granularity-Relay-and-Recursive-Path-Node-Evolution.png)
 
-*Planned Fig-003: bidirectional granularity transitions with evidence, residual lineage, and recursive method growth.*
-
 ## 14. Open residuals and relay invitation
 
 The specification leaves open the choice of a machine-readable schema, granularity descriptor algebra, scalable correspondence storage, calibrated relay utility, and efficient invalidation of dependent evidence. Further research should compare adaptive relay with fixed-granularity search under matched budgets, including cases where relay overhead makes performance worse.
