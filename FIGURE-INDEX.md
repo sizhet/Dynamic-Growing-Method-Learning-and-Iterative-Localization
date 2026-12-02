@@ -222,7 +222,7 @@ From the repository root:
 From a document inside `research/`, `specs/`, `cases/`, or `extensions/`:
 
 ```markdown
-![Fig-004 — RIFL Localization Loop](../figures/Fig-004-RIFL-Localization-Loop.png)
+![Fig-004 — RIFL Localization Loop](figures/Fig-004-RIFL-Localization-Loop.png)
 ```
 
 Prefer descriptive alt text, a numbered caption, and a sentence explaining which *claim or contract* the diagram illustrates. Do not use an image as a substitute for a textual definition. In PDFs or presentation exports, verify that labels remain legible at the final displayed size.

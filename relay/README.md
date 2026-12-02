@@ -12,6 +12,17 @@ This directory records incremental research developments associated with **Dynam
 
 - **[RP-004 - Calling Path Intelligence and Granularity Relay](RP-004-Calling-Path-Intelligence-and-Granularity-Relay)** (2026-11-27; exploratory): Calling Path Intelligence, Granularity Relay, and Open Method Evolution. Method proposal unit families, LLM-first and IFL-following organization, reversible path–node packaging, and deterministic reference experiments.
 
+#### Conceptual Comparison of The Relays 
+
+|Function	|RP-001	|RP-002	|RP-003	|RP-004 |
+|---|---|---|---|---|
+|Problem/Residual Localization  |Object Expression	|Residual Localization	|Question Generation	|IFL
+|Method Suggestion |Method Repository	|Method Servo	|Intelligence Servo	 |Retrieval Proposal Unit
+|Method Generation	|Solution Design	|Generative Solution BU	|Two-Stage Planning	|Method Proposal Unit Family
+|Execution	|Execution BU	|Governed Execution	|ActionGraph Execution	|Sandbox Execution
+|Validation	|Validation BU	|Evidence Gate	|Independent Verification	|IFL-Following
+|Method Accumulation	|Learning Update	|Method Delta	|SOS Archive	|Path–Node Registry
+
 ## Maintenance Principles
 
 - **Append research deltas:** preserve earlier claims and identify later corrections explicitly rather than silently rewriting history.

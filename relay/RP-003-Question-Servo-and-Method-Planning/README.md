@@ -5,8 +5,9 @@
 **Status:** Research design / proposed MVP (v0.1.0)  
 **Date:** 2026-11-22  
 **Authors:** Sizhe Tan & GPT-Obot  
-**Parent series:** Method Evolution and Transfer (MET) — Relay Pieces  
-**License:** Apache-2.0 (intended repository license; see parent repository)
+**Parent series:** DGML-IFL — Dynamic and Growing Method Learning through Iterative Falsification and Localization
+**Related research foundation:** Method Evolution and Transfer (MET)  
+**License:** Apache-2.0
 
 > **Minimum Viable Structure, Maximum Observable Learning.**
 
