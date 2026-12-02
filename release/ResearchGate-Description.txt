@@ -5,6 +5,8 @@ Authors: Sizhe Tan & GPT-Obot
 License: Apache-2.0
 Research status: Specification-first framework and experimental research program; empirical validation pending.
 
+Repository: https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization
+
 RESEARCHGATE OVERVIEW
 
 How can an intelligent system learn not merely the answer to a problem, but better methods for discovering, challenging, revising, combining, and transferring solutions? DGML-IFL (Dynamic and Growing Method Learning through Iterative Falsification and Localization) investigates this question through a structural, evidence-aware research framework.
@@ -46,5 +48,7 @@ Structural Intelligence; Method Learning; Residual Localization; Iterative Falsi
 SUGGESTED CITATION
 
 Tan, S., & GPT-Obot. (2026). DGML-IFL: Dynamic and Growing Method Learning through Iterative Falsification and Localization (Version 0.1.0) [Research report]. DOI to be added after archival publication.
+
+DOI: 10.5281/zenodo.24735413
 
 Research motto: Preserve the discovery path. Verify the change. Learn only what transfers.
