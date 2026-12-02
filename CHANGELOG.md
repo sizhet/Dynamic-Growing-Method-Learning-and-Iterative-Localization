@@ -30,6 +30,19 @@ This changelog records **research-artifact development**, not measured software 
 
 ## [0.1.0] — 2026-11-19 (initial research-artifact draft)
 
+### Added — Incremental Research Relay Pieces
+
+The initial v0.1.0 public release includes the original DGML-IFL research baseline dated 2026-11-19 and four subsequent research increments:
+
+- **2026-11-20 — RP-001:** Bottom-Up Method Learning and Capability Transfer. Six-Brain-Unit architecture, multi-center CCC exploration, pre-confidence, and low-cost probing.
+- **2026-11-21 — RP-002:** Generative Method Control Engineering. Grammar-constrained method generation, Method Servo, on-demand attribute localization, and bounded local autonomy.
+- **2026-11-22 — RP-003:** Question Generation, Intelligence Servo, and Two-Stage Method Planning. MVP-oriented interfaces, adaptive search, SOS transition retrieval, and TaskGraph–ActionGraph planning.
+- **2026-11-27 — RP-004:** Calling Path Intelligence, Granularity Relay, and Open Method Evolution. Method proposal unit families, LLM-first and IFL-following organization, reversible path–node packaging, and deterministic reference experiments.
+
+These Relay Pieces extend the research baseline without retroactively replacing its original claims.
+
+The release includes limited deterministic implementation evidence. Integrated autonomous method learning, comparative LLM advantages, and persistent cross-task learning gains remain open validation objectives.
+
 ### Added — research foundations (`research/`)
 
 - `DGML-IFL-001-Research-Vision-and-Scope.md` — motivation, research questions, scope, and limits of claims.
