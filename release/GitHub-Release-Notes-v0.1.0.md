@@ -183,7 +183,7 @@ Useful reports should specify: research question, task distribution, model/tool 
 
 **Authors:** Sizhe Tan & GPT-Obot  
 **Title:** *DGML-IFL: Dynamic and Growing Method Learning through Iterative Falsification and Localization*  
-**Version:** v0.1.0 (2026-11-19)  
+**Version:** v0.1.0 (2026-12-01)  
 **License:** Apache-2.0
 
 Use the repository-root `CITATION.cff` for citation metadata and `.zenodo.json` for archive metadata. **No DOI is claimed in these notes**; add a verified DOI only after the corresponding archived release is published. Before tagging, check that the release tag, authors, title, date, archive record, and root metadata agree.
