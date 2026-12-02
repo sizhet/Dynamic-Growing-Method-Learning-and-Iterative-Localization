@@ -275,7 +275,7 @@ Before claiming replication, document the model and tool versions, random seeds 
 
 > Tan, S., & GPT-Obot. (2026). *DGML-IFL: Dynamic and Growing Method Learning through Iterative Falsification and Localization* (v0.1.0, Research Relay Piece). Research repository. DOI: pending.
 
-No DOI is asserted here. Once released and archived, update the citation to the actual registered DOI and consult `CITATION.cff` and `.zenodo.json` for canonical metadata.
+DOI: 10.5281/zenodo.24735413
 
 **License:** Apache License 2.0. See `LICENSE` in the published repository. Research claims, illustrations, and architectural hypotheses are provided without performance guarantees.
 

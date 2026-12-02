@@ -21,6 +21,7 @@ authors:
 version: 0.1.0
 date-released: '2026-12-01'
 license: Apache-2.0
+doi: 10.5281/zenodo.24735413
 keywords:
   - structural intelligence
   - method learning
