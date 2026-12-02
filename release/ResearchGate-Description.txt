@@ -15,6 +15,8 @@ A central research distinction separates a Method Graph (available methods and t
 
 DGML-IFL also studies dynamic method growth, compositional method units, evolving control planes and scoring trees, servo-branching, recursive method learning, autonomous questioning, and evidence-gated Collective Relay. Its LLM–SI implicit–explicit bridge asks whether broad, implicitly acquired LLM problem-solving capabilities can be complemented by explicit Structural Intelligence (SI) localization, provenance, validation, and reusable method contracts. A proposed Residual Intelligence Service Layer (RISL) explores how these capabilities could be exposed to other applications without assuming a universal autonomous agent.
 
+The release also includes four incremental Research Relay Pieces covering bottom-up method-learning architecture, generative method control engineering, adaptive intelligence servo and two-stage planning, and Calling Path Intelligence with reversible granularity relay. Selected deterministic reference experiments illustrate method repair, path–node packaging, and hybrid method organization. These limited demonstrations do not establish autonomous method learning, comparative LLM superiority, or persistent cross-task learning gains.
+
 THREE EXPERIMENTAL CASES
 
 1. PRD/ERD engineering meetings: Can bounded, evidence-oriented questioning uncover consequential requirements ambiguities and design defects more effectively than ordinary discussion or fixed checklists?
